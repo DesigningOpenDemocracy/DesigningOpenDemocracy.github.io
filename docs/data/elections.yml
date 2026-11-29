@@ -74,16 +74,6 @@ elections:
 
   # ---- Australia ---------------------------------------------------------
 
-  - date: 2026-11-28
-    country: AU
-    jurisdiction: Victoria
-    level: state
-    title: Victorian state election
-    date_status: fixed
-    url: https://en.wikipedia.org/wiki/2026_Victorian_state_election
-    quote: "A state general election is scheduled to be held on 28 November 2026 to elect members of the 61st Parliament of Victoria."
-    url_checked: 2026-09-02
-
   - date: 2027-03-13
     country: AU
     jurisdiction: New South Wales
@@ -180,15 +170,6 @@ elections:
     url: https://en.wikipedia.org/wiki/2028_United_States_presidential_election
     quote: "Presidential elections are scheduled to be held in the United States on November 7, 2028"
     url_checked: 2026-11-05
-
-  - date: 2026-11-28
-    country: TW
-    level: local
-    title: Taiwanese local elections
-    date_status: fixed
-    url: https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections
-    quote: "Local elections will be held in Taiwan on 28 November 2026 to elect county magistrates (city mayors), county (city) councilors, township mayors, township councilors and chiefs of villages (boroughs) in 6 municipalities and 16 counties (cities)."
-    url_checked: 2026-09-02
 
   - date: 2027-01-16
     country: NG
