@@ -12921,6 +12921,26 @@
     ],
     "last_modified": null
   },
+  "https://www.vec.vic.gov.au/voting/types-of-elections/state-elections": {
+    "checked": "2026-11-30",
+    "document_sha256": "95cc10c4b0302c35e94bd1e6158b5d5821ecfbcd2748d220819cecc0b73a93c2",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-11-30",
+        "context": {
+          "prefix": "state election? We hold state elections on the last Saturday in November every 4 years. This date is set by the Electoral Act 2002 (Vic).",
+          "sha256": "0a637d3803dc41c4c0af12603fb29c57d42373bbd7200bfc28b003ac8c9060bd",
+          "suffix": "Voting You can cast your vote at any voting centre in Victoria on election day. There are also options for: early voting p",
+          "text": "The next state election is on Saturday 30 November 2030."
+        },
+        "id": "0a637d3803dc41c4c0af12603fb29c57d42373bbd7200bfc28b003ac8c9060bd",
+        "quote": "The next state election is on Saturday 30 November 2030.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
   "https://www.wedodemocracy.dk/event/join-a-democracy-fitness-trainer-camp-in-copenhagen/": {
     "archive_checked": "2026-10-23",
     "archive_url": "http://web.archive.org/web/20260821055423/https://www.wedodemocracy.dk/event/join-a-democracy-fitness-trainer-camp-in-copenhagen/",

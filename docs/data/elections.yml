@@ -148,6 +148,16 @@ elections:
     quote: "A state election will be held on 16 March 2030 to elect the members of the 57th Parliament of South Australia."
     url_checked: 2026-09-02
 
+  - date: 2030-11-30
+    country: AU
+    jurisdiction: Victoria
+    level: state
+    title: Victorian state election
+    date_status: fixed
+    url: https://www.vec.vic.gov.au/voting/types-of-elections/state-elections
+    quote: "The next state election is on Saturday 30 November 2030."
+    url_checked: 2026-11-30
+
   # ---- Rest of the world -------------------------------------------------
   #
   # A selection, not an index — see this file's header. Ordered by date.
