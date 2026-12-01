@@ -156,6 +156,37 @@ for e in json.load(open("docs/data/events.json")):
 PY
 python util/check_elections.py
 ```
+**Then list what was just held (added 2026-12-01).** A held election is
+removed from `elections.yml` (see the replacement rule below), and the
+calendar only lists upcoming entries, so a just-held election disappears
+from everything above at exactly the moment its results become news. On
+2026-11-30 the Victorian and Taiwanese elections of 28 November were only
+remembered because the previous run's notes happened to mention them. This
+lists entries removed from the file whose polling day fell in the last 30
+days:
+```bash
+python - <<'PY'
+import subprocess, yaml, datetime as d
+t = d.date.today(); since = t - d.timedelta(days=30)
+rev = subprocess.check_output(["git", "rev-list", "-1", f"--before={since}", "HEAD"], text=True).strip()
+def load(spec):
+    data = yaml.safe_load(subprocess.check_output(["git", "show", spec], text=True))
+    return data["elections"] if isinstance(data, dict) else data
+now = {(str(e["date"]), e.get("title")) for e in load("HEAD:docs/data/elections.yml")}
+for e in load(f"{rev}:docs/data/elections.yml"):
+    if (str(e["date"]), e.get("title")) not in now and since <= d.date.fromisoformat(str(e["date"])) <= t:
+        print("held:", e["date"], e.get("country"), e.get("title"))
+PY
+```
+For each one, run a results search in Step 5 (prioritising Australian
+ones), looking for the governance-design angle rather than who won: did a
+new electoral rule change the outcome, was turnout or informality unusual,
+was the result disputed or the count delayed? Note in Working notes which
+held elections were searched and what came up, including "no results
+indexed yet", and search again next run if so. Also make sure each one
+has been replaced with that jurisdiction's next date where one is
+published.
+
 Act on what it shows:
 - **Elections** (`docs/data/elections.yml`): DOD is Australian-based, so
   Australian elections matter most (see CLAUDE.md, Election dates). Re-read
