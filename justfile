@@ -173,6 +173,11 @@ check: check-links
     {{python}} util/reorder_frontmatter.py --check
     {{python}} util/check_footnote_quotes.py
 
+# Every routine heartbeat check in one report (HEARTBEAT.md Steps 1-4; --skip-network, --out-dir)
+[group('tests & pre-push checks')]
+heartbeat-checks *args="": _deps
+    {{python}} util/heartbeat_checks.py {{args}}
+
 # Lint org page structure against CLAUDE.md conventions (--fix-hints for suggestions)
 [group('tests & pre-push checks')]
 lint-orgs *args="": _deps

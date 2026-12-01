@@ -193,6 +193,25 @@ def reset_run_pages():
 # requested every week for as long as it stayed cited.
 BLOCKED_ERRORS = {"HTTP_403", "HTTP_429", "ROBOTS_DISALLOWED"}
 
+def is_sticky_block(url, error):
+    """Whether a fetch error should be recorded as sticky `blocked` (never
+    retried until --no-cache) rather than backed off like other failures.
+
+    One exception to BLOCKED_ERRORS: a 429 from Wikipedia. Wikipedia's API
+    exists for this kind of programmatic reading (see "Sourcing from
+    Wikipedia" in CLAUDE.md), so a 429 there means "slow down", usually
+    because a shared egress IP is busy, not "scripts are unwelcome". On
+    2026-11-30 a heartbeat session's proxy drew 429s on three Wikipedia
+    election citations, and they were saved as permanently blocked until
+    removed by hand. They now go to the normal 7/14/28-day backoff
+    instead. A 403 from Wikipedia stays sticky."""
+    if error not in BLOCKED_ERRORS:
+        return False
+    if error == "HTTP_429" and "wikipedia.org" in (urlparse(url).hostname or ""):
+        return False
+    return True
+
+
 # url_status values (set only by hand, see --set-url-status) that mean the
 # live page is no use as evidence: dead (gone) or unfit (answers, but with
 # something else, like a parked domain). Evidence on such a URL is never
@@ -657,7 +676,7 @@ def check_evidence(url, evidence, cache, use_cache=True, from_pagecache=False):
         time.sleep(FETCH_DELAY)
         text, resp, error = _fetch_page_text(url, headers)
         if error:
-            if error in BLOCKED_ERRORS:
+            if is_sticky_block(url, error):
                 # Merge into whatever is already on disk for this URL (not the
                 # possibly-emptied `entry` above) — a failed re-check must never
                 # destroy a previously-successful verification's evidence data just
@@ -700,7 +719,7 @@ def check_evidence(url, evidence, cache, use_cache=True, from_pagecache=False):
             time.sleep(FETCH_DELAY)
             text, resp, error = _fetch_page_text(url, {"User-Agent": USER_AGENT})
             if error:
-                if error in BLOCKED_ERRORS:
+                if is_sticky_block(url, error):
                     # Same non-regression guard as above — merge into the entry
                     # already on disk, not the possibly-emptied local `entry`.
                     prior = cache.get(url, {})

@@ -161,7 +161,7 @@ def check_url_cached(url, session, timeout, cache, use_cache=True, today=None):
 
     status, final_url, error = check_url(url, session, timeout)
 
-    if status in (403, 429):
+    if status in (403, 429) and cf.is_sticky_block(url, f"HTTP_{status}"):
         prior = cache.get(url, {})
         cache[url] = {**prior, "blocked": f"HTTP_{status}",
                       "blocked_since": prior.get("blocked_since", date.today().isoformat())}

@@ -308,6 +308,34 @@ class CheckEvidenceBlockedCacheTests(unittest.TestCase):
         self.assertEqual(cache["https://example.org/paper"]["blocked"], "HTTP_403")
         self.assertIn("blocked_since", cache["https://example.org/paper"])
 
+    def test_wikipedia_429_is_backed_off_not_blocked(self):
+        # Wikipedia's API is meant for programmatic reading, so a 429 there
+        # means "slow down", not "scripts unwelcome": back it off rather than
+        # block it forever. Regression for 2026-11-30, when a session proxy's
+        # 429s left three election citations permanently blocked.
+        url = "https://en.wikipedia.org/wiki/2027_Kenyan_general_election"
+        cache = {}
+        with mock.patch.object(cf, "_fetch_page_text", return_value=(None, None, "HTTP_429")):
+            cf.check_evidence(url, "some evidence", cache, use_cache=True)
+        self.assertNotIn("blocked", cache[url])
+        self.assertEqual(cache[url]["failing"]["error"], "HTTP_429")
+        self.mock_queue_request.assert_not_called()
+
+    def test_wikipedia_403_still_blocks(self):
+        url = "https://fr.wikipedia.org/wiki/Exemple"
+        cache = {}
+        with mock.patch.object(cf, "_fetch_page_text", return_value=(None, None, "HTTP_403")):
+            cf.check_evidence(url, "some evidence", cache, use_cache=True)
+        self.assertEqual(cache[url]["blocked"], "HTTP_403")
+
+    def test_is_sticky_block(self):
+        self.assertTrue(cf.is_sticky_block("https://example.org/x", "HTTP_429"))
+        self.assertTrue(cf.is_sticky_block("https://example.org/x", "ROBOTS_DISALLOWED"))
+        self.assertFalse(cf.is_sticky_block("https://de.wikipedia.org/wiki/X", "HTTP_429"))
+        self.assertFalse(cf.is_sticky_block("https://example.org/x", "HTTP_500"))
+        # Only the hostname counts, not a path that mentions wikipedia.
+        self.assertTrue(cf.is_sticky_block("https://example.org/wikipedia.org", "HTTP_429"))
+
     def test_transient_error_is_not_recorded_as_blocked(self):
         cache = {}
         with mock.patch.object(cf, "_fetch_page_text", return_value=(None, None, "NETWORK_ERROR")):
