@@ -113,6 +113,16 @@ class CheckUrlCachedTests(unittest.TestCase):
         ceu.check_url_cached("https://example.org/page", session, timeout=5, cache=cache, use_cache=True)
         self.assertEqual(cache["https://example.org/page"]["blocked"], "HTTP_429")
 
+    def test_wikipedia_429_is_backed_off_not_blocked(self):
+        # See check_fragments.is_sticky_block(): a Wikipedia 429 is rate
+        # limiting, so it backs off like any failure instead of sticking.
+        url = "https://en.wikipedia.org/wiki/Example"
+        cache = {}
+        session = _FakeSession(_FakeResponse(429))
+        ceu.check_url_cached(url, session, timeout=5, cache=cache, use_cache=True)
+        self.assertNotIn("blocked", cache[url])
+        self.assertEqual(cache[url]["failing"]["error"], "HTTP_429")
+
     def test_dead_link_is_not_recorded_as_blocked(self):
         # A 404 isn't bot protection, so it must never become a sticky
         # block. Since 2026-09-28 it's recorded as a failure instead, which

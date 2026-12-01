@@ -100,6 +100,24 @@ the cadence limit is about publication noise, not about what's worth noting.
 
 ### 1. Orient
 
+**Start with one command (added 2026-12-01).** After setup and a `make
+check-links` (which writes the `docs/data/events.json` the calendar check
+reads), run:
+```bash
+python util/heartbeat_checks.py --out-dir <scratchpad>   # or: just heartbeat-checks
+```
+It runs every routine check from Steps 1-4 in order and prints one report:
+stats (saving the Step 7 snapshot), the staleness queue, the iCal sync, the
+news-intake worklist, the election lint, elections just held, the next 45
+days of the calendar, Wikidata election leads, and the structural and
+event-sourcing checks. It keeps going past a failing step and lists the
+failures at the end. It never commits and never marks the worklist
+reviewed. The sections below explain what each check is for and what to do
+with its output; the snippets in them are what the script runs. Why it
+exists: these checks were spread through this brief as separate commands,
+and runs skipped some (on 2026-11-30 the calendar window and
+`discover_elections.py` were both missed).
+
 ```bash
 python util/stats.py
 python util/stats.py --save before.json   # optional: snapshot for Step 7's diff
@@ -163,21 +181,8 @@ from everything above at exactly the moment its results become news. On
 2026-11-30 the Victorian and Taiwanese elections of 28 November were only
 remembered because the previous run's notes happened to mention them. This
 lists entries removed from the file whose polling day fell in the last 30
-days:
-```bash
-python - <<'PY'
-import subprocess, yaml, datetime as d
-t = d.date.today(); since = t - d.timedelta(days=30)
-rev = subprocess.check_output(["git", "rev-list", "-1", f"--before={since}", "HEAD"], text=True).strip()
-def load(spec):
-    data = yaml.safe_load(subprocess.check_output(["git", "show", spec], text=True))
-    return data["elections"] if isinstance(data, dict) else data
-now = {(str(e["date"]), e.get("title")) for e in load("HEAD:docs/data/elections.yml")}
-for e in load(f"{rev}:docs/data/elections.yml"):
-    if (str(e["date"]), e.get("title")) not in now and since <= d.date.fromisoformat(str(e["date"])) <= t:
-        print("held:", e["date"], e.get("country"), e.get("title"))
-PY
-```
+days (`held_elections()` in `util/heartbeat_checks.py`, which reads the
+file's git history, since a held election leaves no trace in the file).
 For each one, run a results search in Step 5 (prioritising Australian
 ones), looking for the governance-design angle rather than who won: did a
 new electoral rule change the outcome, was turnout or informality unusual,
@@ -365,6 +370,11 @@ latest-items page beats guessing phrasing:
 - [International IDEA news](https://www.idea.int/news)
 - A general wire/regional scan (Reuters, AP, AllAfrica, RFI) for the
   specific topics listed above, rather than the topics alone
+- For Australian elections, the [ABC's election coverage](https://www.abc.net.au/news/elections/)
+  (e.g. `abc.net.au/news/elections/vic-election-2026`, with per-house
+  results pages beneath it), where counts and analysis land first. The
+  maintainer follows these too. Quote the page's own text and give the
+  "% counted" and timestamp it shows, since counts move for days.
 Add to this list as new good sources are found; the point is a stable set
 of places to check every run, not a closed or exhaustive one.
 
@@ -608,6 +618,17 @@ new findings; if a run's sourcing is already fully self-evident (one item,
 one link, one claim), a one-line version is enough — this section scaling
 down to almost nothing is a sign the sourcing above was already clear, not a
 gap.
+
+**Don't add a line per run when nothing changed (added 2026-12-01).** With
+daily runs, November 2026's notes collected about 20 near-identical lines
+("News intake unchanged, nothing past the threshold, checks clean"), and
+they had to be condensed by hand before release. When a run finds nothing
+the previous run's line didn't already say, extend that line's date range
+instead ("2026-11-09 to 11-12: news intake unchanged, 0 added; all checks
+clean") rather than appending a new one. A new line is for something new:
+a post added, an entry changed, a search that turned something up, a tool
+that failed. Searches run in Step 5 still need recording on every run;
+fold them into the extended line when they found nothing.
 
 ### 7. Commit and push
 
