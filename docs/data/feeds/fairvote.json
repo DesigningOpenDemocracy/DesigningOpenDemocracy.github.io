@@ -1,8 +1,13 @@
 {
   "feed": "https://fairvote.org/feed",
-  "latest": "2026-11-24",
-  "span_days": 8,
+  "latest": "2026-12-01",
+  "span_days": 13,
   "items": [
+    {
+      "date": "2026-12-01",
+      "title": "Plurality wins in the 2026 midterms",
+      "url": "https://fairvote.org/plurality-wins-in-the-2026-midterms/"
+    },
     {
       "date": "2026-11-24",
       "title": "Results from Washington, DC’s ranked choice voting general election",
@@ -211,7 +216,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"2bccd4e6f40b91c17819c50f172eed9b\"",
-    "last_modified": "Thu, 26 Nov 2026 13:41:51 GMT"
+    "etag": "W/\"b764919a79fde4e1f81a455f154da8f4\"",
+    "last_modified": "Thu, 03 Dec 2026 22:02:13 GMT"
   }
 }

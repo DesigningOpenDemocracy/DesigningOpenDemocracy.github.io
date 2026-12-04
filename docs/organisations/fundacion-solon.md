@@ -54,10 +54,11 @@ activity:
     url: https://fundacionsolon.org
     checked: 2026-09-28
   rss:
-    date: 2026-11-05
-    note: 'Latest post: ¿Puede un municipio declararse libre de minería?'
-    url: https://fundacionsolon.org/puede-un-municipio-declararse-libre-de-mineria/
-    checked: 2026-11-06
+    date: 2026-11-27
+    note: 'Latest post: Territorios afectados por la minería rechazan el nuevo Código
+      Minero'
+    url: https://fundacionsolon.org/territorios-afectados-por-la-mineria-rechazan-el-nuevo-codigo-minero-y-denuncian-amenazas-en-sus-jurisdicciones/
+    checked: 2026-12-04
 last_checked: '2026-09-28'
 ---
 

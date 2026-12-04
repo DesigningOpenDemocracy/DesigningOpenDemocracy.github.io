@@ -56,11 +56,11 @@ activity:
     url: https://kongra-star.org/eng/
     checked: 2026-09-21
   rss:
-    date: 2026-11-19
-    note: 'Latest post: Kongra Star li ser esasê manîfestoya aştî û civaka demokratîk
-      konferansa xwe lid'
-    url: https://kongra-star.org/?p=34860
-    checked: 2026-11-20
+    date: 2026-12-02
+    note: 'Latest post: Kongra Star û Xwendekarên Zanîngeha Kobanê li dijî tundiyê
+      daxuyaniyek dan'
+    url: https://kongra-star.org/?p=35124
+    checked: 2026-12-04
 last_checked: '2026-09-21'
 ---
 

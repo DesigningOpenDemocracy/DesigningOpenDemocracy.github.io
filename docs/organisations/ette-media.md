@@ -56,10 +56,11 @@ activity:
     url: https://www.ettemedia.com/
     checked: 2026-09-16
   rss:
-    date: 2026-11-27
-    note: 'Latest post: A quick note about your ETTE membership'
-    url: https://www.ettemedia.com/a-quick-note-about-your-ette-membership-4/
-    checked: 2026-11-27
+    date: 2026-12-03
+    note: 'Latest post: The Internette: November’s online dramas and the deeper issues
+      behind them'
+    url: https://www.ettemedia.com/the-internette-november-online-drama-lance-oppenheim-taylor-swift-katseye-gta-6/
+    checked: 2026-12-04
 last_checked: '2026-09-16'
 contributors:
 - BrianKhuu

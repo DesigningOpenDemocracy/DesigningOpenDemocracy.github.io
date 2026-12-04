@@ -76,10 +76,10 @@ activity:
     note: No feed found
     checked: 2026-10-02
   scrape:
-    date: 2026-11-23
+    date: 2026-11-30
     note: Latest news page scraped
     url: https://pmg.org.za/blog/
-    checked: 2026-11-27
+    checked: 2026-12-04
 last_checked: '2026-09-20'
 ---
 

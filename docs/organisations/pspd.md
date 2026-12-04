@@ -58,10 +58,10 @@ activity:
     url: https://www.peoplepower21.org
     checked: 2026-09-19
   rss:
-    date: 2026-11-27
-    note: 'Latest post: [논평] 계획보다 7년 늦은 5G 단독모드, 이제라도 통신요금 낮춰라'
-    url: https://peoplepower21.org/stablelife/2057085
-    checked: 2026-11-27
+    date: 2026-12-04
+    note: 'Latest post: [모집] 청년공익활동가학교 31기☘️ “각자도생이 정답은 아니잖아”'
+    url: https://peoplepower21.org/youth/2056773
+    checked: 2026-12-04
 last_checked: '2026-09-19'
 ---
 

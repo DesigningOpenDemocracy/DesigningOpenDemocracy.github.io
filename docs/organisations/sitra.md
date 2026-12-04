@@ -57,11 +57,11 @@ activity:
     url: https://www.sitra.fi/en/
     checked: 2026-09-19
   rss:
-    date: 2026-11-26
-    note: 'Latest post: Uutistoimistot murroksessa – miten luotettavan tiedon edellytykset
-      turvataan tul'
-    url: https://www.sitra.fi/blogit/uutistoimistot-murroksessa-miten-luotettavan-tiedon-edellytykset-turvataan-tulevaisuudessa/
-    checked: 2026-11-27
+    date: 2026-12-03
+    note: 'Latest post: Väestöpolitiikan asiantuntijat: Suomen on yhtä aikaa vaikutettava,
+      varauduttava '
+    url: https://www.sitra.fi/uutiset/vaestopolitiikan-asiantuntijat-suomen-on-yhta-aikaa-vaikutettava-varauduttava-ja-sopeuduttava/
+    checked: 2026-12-04
 last_checked: '2026-09-19'
 ---
 

@@ -72,10 +72,10 @@ activity:
     url: https://chinademocrats.org/en
     checked: 2026-09-28
   rss:
-    date: 2026-11-27
-    note: 'Latest post: “我们所说的民主到底是什么？”——人权观察报告：莫迪的威权手册'
-    url: https://chinademocrats.org/?p=8041
-    checked: 2026-11-27
+    date: 2026-12-04
+    note: 'Latest post: 独裁者有 AI，异见者怎么办？——格莱德斯坦：开放权重模型关乎自由'
+    url: https://chinademocrats.org/?p=8100
+    checked: 2026-12-04
 last_checked: '2026-09-28'
 ---
 

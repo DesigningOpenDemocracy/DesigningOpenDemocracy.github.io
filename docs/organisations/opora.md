@@ -59,10 +59,10 @@ activity:
     checked: 2026-11-20
     note: No feed found
   scrape:
-    date: 2026-11-20
+    date: 2026-11-30
     note: Latest news page scraped
     url: https://oporaua.org/en/announce
-    checked: 2026-11-27
+    checked: 2026-12-04
 last_checked: '2026-09-28'
 ---
 

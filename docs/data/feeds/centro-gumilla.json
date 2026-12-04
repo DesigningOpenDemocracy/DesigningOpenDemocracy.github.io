@@ -1,8 +1,28 @@
 {
   "feed": "https://gumilla.org/feed",
-  "latest": "2026-11-18",
-  "span_days": 26,
+  "latest": "2026-12-01",
+  "span_days": 29,
   "items": [
+    {
+      "date": "2026-12-01",
+      "title": "Las necesarias reconciliaciones que están en proceso en Venezuela",
+      "url": "https://gumilla.org/las-necesarias-reconciliaciones-que-estan-en-proceso-en-venezuela-2/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Estudio sobre violencia comunitaria, estilos parentales y violencia intrafamiliar, encomunidades de Aragua y Carabobo aproximación psicosocial – AÑO 2026",
+      "url": "https://gumilla.org/estudio-sobre-violencia-comunitaria-estilos-parentales-y-violencia-intrafamiliar-encomunidades-de-aragua-y-carabobo-aproximacion-psicosocial-ano-2026/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Centro Gumilla participa en jornada de formación para el fortalecimiento de la acción comunitaria en Maracaibo",
+      "url": "https://gumilla.org/centro-gumilla-participa-en-jornada-de-formacion-para-el-fortalecimiento-de-la-accion-comunitaria-en-maracaibo/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Centro Gumilla fortalece el liderazgo comunitario y la corresponsabilidad ciudadana en Maracaibo",
+      "url": "https://gumilla.org/centro-gumilla-fortalece-el-liderazgo-comunitario-y-la-corresponsabilidad-ciudadana-en-maracaibo/"
+    },
     {
       "date": "2026-11-18",
       "title": "El Papa: Es mi ministerio sanar, unir a las personas y superar las polarizaciones",

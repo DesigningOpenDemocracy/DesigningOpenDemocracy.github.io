@@ -1,8 +1,38 @@
 {
   "feed": "https://www.sitra.fi/feed",
-  "latest": "2026-11-26",
-  "span_days": 23,
+  "latest": "2026-12-03",
+  "span_days": 21,
   "items": [
+    {
+      "date": "2026-12-03",
+      "title": "Väestöpolitiikan asiantuntijat: Suomen on yhtä aikaa vaikutettava, varauduttava ja sopeuduttava",
+      "url": "https://www.sitra.fi/uutiset/vaestopolitiikan-asiantuntijat-suomen-on-yhta-aikaa-vaikutettava-varauduttava-ja-sopeuduttava/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Sitran tilaama muistio: Työikäisten koulutusta syytä remontoida perusteellisesti",
+      "url": "https://www.sitra.fi/uutiset/sitran-tilaama-muistio-tyoikaisten-koulutusta-syyta-remontoida-perusteellisesti/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Kansalaispaneeleille pysyvä paikka päätöksenteossa",
+      "url": "https://www.sitra.fi/blogit/kansalaispaneeleille-pysyva-paikka-paatoksenteossa/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Sitra moninkertaistaa rahoituksensa Suomen uudistumiseen",
+      "url": "https://www.sitra.fi/uutiset/sitra-moninkertaistaa-rahoituksensa-suomen-uudistumiseen/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Neuvoloilla ja kouluilla on ainutlaatuista tietoa lasten ja nuorten hyvinvoinnista –  hajanaisuus vaikeuttaa tietojen toisiokäyttöä",
+      "url": "https://www.sitra.fi/blogit/neuvoloilla-ja-kouluilla-on-ainutlaatuista-tietoa-lasten-ja-nuorten-hyvinvoinnista-tietojen-hajanaisuus-vaikeuttaa-toisiokayttoa/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Kolme nuorten hyvinvointia vahvistavaa innovaatiota etenee kohti pysyvää käyttöä",
+      "url": "https://www.sitra.fi/uutiset/kolme-nuorten-hyvinvointia-vahvistavaa-innovaatiota-etenee-kohti-pysyvaa-kayttoa/"
+    },
     {
       "date": "2026-11-26",
       "title": "Uutistoimistot murroksessa – miten luotettavan tiedon edellytykset turvataan tulevaisuudessa?",
@@ -222,20 +252,10 @@
       "date": "2026-09-18",
       "title": "Sitran lausunto tulevaisuusvaliokunnan mietintöjen ponsista ja niiden tukemisesta",
       "url": "https://www.sitra.fi/artikkelit/sitran-lausunto-tulevaisuusvaliokunnan-ponsista/"
-    },
-    {
-      "date": "2026-09-17",
-      "title": "Poikkeuksellinen kartoitus osoittaa: Julkisen sektorin tekoälyuudistukset kannattaa suunnata laajasti toistuviin toimintoihin",
-      "url": "https://www.sitra.fi/uutiset/poikkeuksellinen-kartoitus-osoittaa-julkisen-sektorin-tekoalyuudistukset-kannattaa-suunnata-laajasti-toistuviin-toimintoihin/"
-    },
-    {
-      "date": "2026-09-16",
-      "title": "Mitä mieltä suomalaiset ovat Ursula von der Leyenin viitoittamasta suunnasta? Tässä neljä nostoa",
-      "url": "https://www.sitra.fi/blogit/mita-mielta-suomalaiset-ovat-ursula-von-der-leyenin-viitoittamasta-suunnasta-tassa-nelja-nostoa/"
     }
   ],
   "fetch": {
-    "etag": "\"3bea9e85e7a7edc8c04a1a8a9cf631c4\"",
-    "last_modified": "Fri, 27 Nov 2026 08:38:54 GMT"
+    "etag": "\"da234768edcfd2517917c20cd1f9a137\"",
+    "last_modified": "Fri, 04 Dec 2026 11:00:19 GMT"
   }
 }

@@ -62,11 +62,10 @@ activity:
     url: https://www.espaciopublico.cl
     checked: 2026-09-17
   rss:
-    date: 2026-10-26
-    note: 'Latest post: Nueva propuesta de reforma constitucional en seguridad: menos
-      de lo mismo'
-    url: https://espaciopublico.cl/nueva-propuesta-de-reforma-constitucional-en-seguridad-menos-de-lo-mismo/
-    checked: 2026-10-30
+    date: 2026-11-26
+    note: 'Latest post: ¿Tiene futuro la socialdemocracia?'
+    url: https://espaciopublico.cl/tiene-futuro-la-socialdemocracia/
+    checked: 2026-12-04
 last_checked: '2026-09-17'
 ---
 

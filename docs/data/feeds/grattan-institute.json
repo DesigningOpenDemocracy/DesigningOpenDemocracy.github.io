@@ -1,8 +1,21 @@
 {
   "feed": "https://grattan.edu.au/feed",
-  "latest": "2026-10-18",
-  "span_days": 1673,
+  "latest": "2026-11-22",
+  "span_days": 1656,
   "items": [
+    {
+      "date": "2026-11-22",
+      "title": "Act now to protect Australians from future fuel shocks",
+      "url": "https://grattan.edu.au/act-now-to-protect-australians-from-future-fuel-shocks/"
+    },
+    {
+      "date": "2026-11-08",
+      "title": "Withdraw Medicare funding from doctors who charge extreme fees",
+      "url": "https://grattan.edu.au/withdraw-medicare-funding-from-doctors-who-charge-extreme-fees/",
+      "signals": [
+        "publication"
+      ]
+    },
     {
       "date": "2026-10-18",
       "title": "Raise the GST to fund Australia’s future",
@@ -22,29 +35,10 @@
       "date": "2026-07-12",
       "title": "Shake up pharmacy policy to give patients a better deal",
       "url": "https://grattan.edu.au/shake-up-pharmacy-policy-to-give-patients-a-better-deal/"
-    },
-    {
-      "date": "2026-05-31",
-      "title": "Tough decisions needed on gas",
-      "url": "https://grattan.edu.au/tough-decisions-needed-on-gas/",
-      "signals": [
-        "publication"
-      ]
-    },
-    {
-      "date": "2026-05-19",
-      "title": "Axe car-parking rules to cut the cost of housing",
-      "url": "https://grattan.edu.au/axe-car-parking-rules-to-cut-the-cost-of-housing/"
     }
   ],
   "fetch": {
-    "etag": "W/\"b5a84df17963867f7d80ac2b904681a8\"",
-    "last_modified": "Mon, 26 Oct 2026 22:52:16 GMT"
-  },
-  "failing": {
-    "error": "NETWORK_ERROR",
-    "since": "2026-11-27",
-    "count": 1,
-    "last": "2026-11-27"
+    "etag": "W/\"60a1a5c3ad6c2b9875f63c895523d4c5\"",
+    "last_modified": "Wed, 02 Dec 2026 23:52:13 GMT"
   }
 }

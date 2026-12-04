@@ -84,7 +84,7 @@ activity:
     checked: 2026-09-19
   rss:
     note: No feed found
-    checked: 2026-10-02
+    checked: 2026-12-04
 last_checked: '2026-09-19'
 ---
 

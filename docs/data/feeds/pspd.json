@@ -1,8 +1,58 @@
 {
   "feed": "https://www.peoplepower21.org/feed",
-  "latest": "2026-11-27",
-  "span_days": 1,
+  "latest": "2026-12-04",
+  "span_days": 2,
   "items": [
+    {
+      "date": "2026-12-04",
+      "title": "[모집] 청년공익활동가학교 31기☘️ “각자도생이 정답은 아니잖아”",
+      "url": "https://peoplepower21.org/youth/2056773"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[논평] 역대 최대 공공임대주택 예산 30조 원,배분 우선 순위는 뒷전",
+      "url": "https://peoplepower21.org/stablelife/2057496"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "내란청산 서명",
+      "url": "https://peoplepower21.org/%5B%EB%A9%94%EC%9D%B8%ED%8E%B8%EC%A7%91%5D-Main%2A%2ADisplay/2030270"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "[후기] 2026년 제4차 운영위원회가 열렸습니다",
+      "url": "https://peoplepower21.org/pspd/2057443"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "[논평] 초과세수분의 지방교부세 현행대로 배분 합의 다행",
+      "url": "https://peoplepower21.org/local/2057464"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "[후기] 대화로도 세상을 바꿀 수 있을까?",
+      "url": "https://peoplepower21.org/youth/2057309"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "[성명] 생명안전기본법 시행, 안전권은 이제 현장에서 증명되어야 합니다",
+      "url": "https://peoplepower21.org/solidarity/2057494"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "[논평] 정부의 공공매입임대 추진방안, 아파트 빼고 임대료 더 낮춰야",
+      "url": "https://peoplepower21.org/stablelife/2057318"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "[논평] 재정역할 확대하면서도 공평과세 외면한 2027년 예산안·세법 개정안",
+      "url": "https://peoplepower21.org/tax/2057311"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "[내란재판 특집 판결비평⑤] 위헌적인 명령이라도 일단 따르고 몰랐다고 하면 된다?",
+      "url": "https://peoplepower21.org/judiciary/2057382"
+    },
     {
       "date": "2026-11-27",
       "title": "[중꺾정80화] 국민주권 정부의 ‘국민주권’을 찾습니다",
@@ -202,59 +252,9 @@
       "date": "2026-10-23",
       "title": "[종합] 10.29 이태원 참사 4주기 추모행사",
       "url": "https://peoplepower21.org/solidarity/2030320"
-    },
-    {
-      "date": "2026-10-23",
-      "title": "[시민평화포럼] 남북관계기본법 제정을 위한 시민사회 간담회 (11/2)",
-      "url": "https://peoplepower21.org/peace/2055041"
-    },
-    {
-      "date": "2026-10-23",
-      "title": "[성명] 오세훈 정치자금법 2심 무죄 선고 규탄한다",
-      "url": "https://peoplepower21.org/politics/2055045"
-    },
-    {
-      "date": "2026-10-23",
-      "title": "[논평] 최길수 특별감찰관, 대통령 측근 감시에 빈틈 없어야",
-      "url": "https://peoplepower21.org/government/2055039"
-    },
-    {
-      "date": "2026-10-23",
-      "title": "[논평] 금융당국, 전세대출 실태 전면 조사하고 전세대출 제도 개선방안 마련해야",
-      "url": "https://peoplepower21.org/stablelife/2055035"
-    },
-    {
-      "date": "2026-10-23",
-      "title": "[공지] 무분별한 규제완화의 종합판, 초광역특구법 철회 촉구 노동·시민사회 기자회견 개최(10/26)",
-      "url": "https://peoplepower21.org/economy/2055028"
-    },
-    {
-      "date": "2026-10-23",
-      "title": "[4주기] 외국인 유가족 방한 일정 안내(10/23~30)",
-      "url": "https://peoplepower21.org/solidarity/2055021"
-    },
-    {
-      "date": "2026-10-22",
-      "title": "[성명] 쿠팡 블랙리스트 공익제보자 송치결정 규탄한다",
-      "url": "https://peoplepower21.org/whistleblower/2054993"
-    },
-    {
-      "date": "2026-10-22",
-      "title": "[성명] 다시 영리병원 설립 불을 지피는 이재명 정부 규탄한다",
-      "url": "https://peoplepower21.org/welfare/2055003"
-    },
-    {
-      "date": "2026-10-22",
-      "title": "[공동 기자회견] 대한민국 주권 무시! 전작권 환수 방해! 브런슨 주한미군사령관 당장 해임하라!",
-      "url": "https://peoplepower21.org/peace/2054967"
-    },
-    {
-      "date": "2026-10-16",
-      "title": "[논평] 전시작전통제권은 조건 없이 환수해야 한다",
-      "url": "https://peoplepower21.org/peace/2054749"
     }
   ],
   "fetch": {
-    "etag": "\"596062832ccf0b22f7a946eac7b29c10\""
+    "etag": "\"354dfed2f3d04a97ccb1a6d279c161d8\""
   }
 }

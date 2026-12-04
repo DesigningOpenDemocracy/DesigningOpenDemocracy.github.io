@@ -1,8 +1,73 @@
 {
   "feed": "https://www.afrobarometer.org/feed",
-  "latest": "2026-11-16",
-  "span_days": 11,
+  "latest": "2026-12-03",
+  "span_days": 8,
   "items": [
+    {
+      "date": "2026-12-03",
+      "title": "Fewer Malawians believe corruption is increasing, but most fear retaliation if they report it, new Afrobarometer survey reveals",
+      "url": "https://www.afrobarometer.org/articles/fewer-malawians-believe-corruption-is-increasing-but-most-fear-retaliation-if-they-report-it-new-afrobarometer-survey-reveals/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Run-up to Nigeria’s elections marked by political detachment, distrust of electoral commission, Afrobarometer survey shows",
+      "url": "https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Afrobarometer to bring African citizens’ voices to U.S.-Africa Business Summit in Mauritius",
+      "url": "https://www.afrobarometer.org/articles/afrobarometer-to-bring-african-citizens-voices-to-u-s-africa-business-summit-in-mauritius/",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Afrobarometer portera la voix des citoyens africains  au sommet économique Etats-Unis-Afrique, à Maurice",
+      "url": "https://www.afrobarometer.org/articles/afrobarometer-portera-la-voix-des-citoyens-africains-au-sommet-economique-etats-unis-afrique-a-maurice/",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Les citoyens africains attendent de plus en plus des pays riches qu’ils prennent des mesures face au climat et qu’ils apportent leur soutien, révèle une enquête d’Afrobarometer",
+      "url": "https://www.afrobarometer.org/articles/les-citoyens-africains-attendent-de-plus-en-plus-des-pays-riches-quils-prennent-des-mesures-face-au-climat-et-quils-apportent-leur-soutien-revele-une-enquete-dafrobarometer/"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "African citizens increasingly look to wealthy countries for climate action and support, Afrobarometer survey shows",
+      "url": "https://www.afrobarometer.org/articles/african-citizens-increasingly-look-to-wealthy-countries-for-climate-action-and-support-afrobarometer-survey-shows/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Zimbabweans endorse taxation regardless of government actions, but worry that at least “some” tax revenue is lost to corruption",
+      "url": "https://www.afrobarometer.org/articles/zimbabweans-endorse-taxation-regardless-of-government-actions-but-worry-that-at-least-some-tax-revenue-is-lost-to-corruption/"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Le chômage est le problème prioritaire du pays auquel  le gouvernement devrait s’attaquer, selon les Camerounais",
+      "url": "https://www.afrobarometer.org/articles/le-chomage-est-le-probleme-prioritaire-du-pays-auquel-le-gouvernement-devrait-sattaquer-selon-les-camerounais/"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Trade experts call for practical action to make AfCFTA work for Africans",
+      "url": "https://www.afrobarometer.org/articles/trade-experts-call-for-practical-action-to-make-afcfta-work-for-africans-2/"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Des experts en commerce appellent à des mesures concrètes pour que la ZLECAf profite aux Africains",
+      "url": "https://www.afrobarometer.org/articles/des-experts-en-commerce-appellent-a-des-mesures-concretes-pour-que-la-zlecaf-profite-aux-africains/"
+    },
     {
       "date": "2026-11-16",
       "title": "Amid widespread youth unemployment, young Basotho identify joblessness as most urgent problem for government to address,  latest Afrobarometer survey shows",
@@ -190,12 +255,6 @@
     }
   ],
   "fetch": {
-    "last_modified": "Fri, 20 Nov 2026 08:00:23 GMT"
-  },
-  "failing": {
-    "error": "UNPARSEABLE",
-    "since": "2026-11-27",
-    "count": 1,
-    "last": "2026-11-27"
+    "last_modified": "Fri, 04 Dec 2026 12:14:10 GMT"
   }
 }

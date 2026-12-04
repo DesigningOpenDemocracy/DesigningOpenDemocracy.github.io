@@ -57,7 +57,7 @@ activity:
     url: http://en.cppcc.gov.cn
     checked: 2026-09-27
   rss:
-    checked: 2026-10-02
+    checked: 2026-12-04
     note: No feed found
 last_checked: '2026-09-27'
 ---

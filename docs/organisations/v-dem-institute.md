@@ -55,7 +55,7 @@ activity:
     url: https://www.v-dem.net/publications/democracy-reports/
   rss:
     note: No feed found
-    checked: 2026-10-02
+    checked: 2026-12-04
 last_checked: '2026-09-16'
 ---
 

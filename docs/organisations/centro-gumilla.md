@@ -50,11 +50,10 @@ activity:
     url: https://gumilla.org
     checked: 2026-09-26
   rss:
-    date: 2026-11-18
-    note: 'Latest post: El Papa: Es mi ministerio sanar, unir a las personas y superar
-      las polarizacione'
-    url: https://gumilla.org/el-papa-es-mi-ministerio-sanar-unir-a-las-personas-y-superar-las-polarizaciones/
-    checked: 2026-11-27
+    date: 2026-12-01
+    note: 'Latest post: Las necesarias reconciliaciones que están en proceso en Venezuela'
+    url: https://gumilla.org/las-necesarias-reconciliaciones-que-estan-en-proceso-en-venezuela-2/
+    checked: 2026-12-04
 last_checked: '2026-09-26'
 ---
 

@@ -1,8 +1,47 @@
 {
   "feed": "https://represent.us/feed",
-  "latest": "2026-11-04",
-  "span_days": 42,
+  "latest": "2026-12-01",
+  "span_days": 56,
   "items": [
+    {
+      "date": "2026-12-01",
+      "title": "Taxpayer Money Shouldn’t Profit the President’s Family",
+      "url": "https://represent.us/news/taxpayer-money-shouldnt-profit-the-presidents-family/"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Incoming Congress Should Investigate Corruption on Day 1",
+      "url": "https://represent.us/news/incoming-congress-should-investigate-corruption-on-day-1/",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Breaking the Cycle of Corruption: Congress Needs to Show Historic Leadership on Accountability",
+      "url": "https://represent.us/news/breaking-the-cycle-of-corruption-congress-needs-to-show-historic-leadership-on-accountability/",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "title": "A Letter to the 120th Congress",
+      "url": "https://represent.us/news/a-letter-to-the-120th-congress/",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Proportional Representation Would Make Gerrymandering a Thing of the Past, Explains New Video from Protect Democracy and RepresentUS",
+      "url": "https://represent.us/news/proportional-representation-would-make-gerrymandering-a-thing-of-the-past-explains-new-video-from-protect-democracy-and-representus/"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "U.S. Justice Department Isn’t Trump’s Personal Law Firm",
+      "url": "https://represent.us/news/u-s-justice-department-isnt-trumps-personal-law-firm/"
+    },
     {
       "date": "2026-11-04",
       "title": "Congress Must Make 2027 America’s Anti-Corruption Year",
@@ -95,7 +134,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"cd67cde910e01f3a31abef8bcfaafaec\"",
-    "last_modified": "Fri, 06 Nov 2026 01:08:52 GMT"
+    "etag": "W/\"c79a78301a7c367e26a2f6356674c254\"",
+    "last_modified": "Thu, 03 Dec 2026 20:15:39 GMT"
   }
 }

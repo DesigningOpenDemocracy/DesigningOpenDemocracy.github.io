@@ -57,10 +57,10 @@ activity:
       network active
     url: https://flacso.org/pa%C3%ADs/cuba
   rss:
-    date: 2026-10-28
-    note: 'Latest post: Comunicado fallecimiento de la Dra. Anny Ocoró Loango'
-    url: https://www.flacso.org/2026/10/28/comunicado-fallecimiento-de-la-dra-anny-ocoro-loango/
-    checked: 2026-11-06
+    date: 2026-11-19
+    note: 'Latest post: FLACSO celebra su Comité Directivo en Quito'
+    url: https://www.flacso.org/2026/11/19/flacso-celebra-su-comite-directivo-en-quito-2026/
+    checked: 2026-12-04
   sitemap:
     checked: 2026-09-25
     note: Sitemap found, no lastmod

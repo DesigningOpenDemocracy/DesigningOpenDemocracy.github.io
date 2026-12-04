@@ -1,8 +1,58 @@
 {
   "feed": "https://kongra-star.org/?feed=rss2",
-  "latest": "2026-11-19",
-  "span_days": 2,
+  "latest": "2026-12-02",
+  "span_days": 7,
   "items": [
+    {
+      "date": "2026-12-02",
+      "title": "Kongra Star û Xwendekarên Zanîngeha Kobanê li dijî tundiyê daxuyaniyek dan",
+      "url": "https://kongra-star.org/?p=35124"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "PKK’Ê Û HEBÛNA JINÊ DI TÊKOŞÎNÊ DE",
+      "url": "https://kongra-star.org/?p=35117"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Derbarê Pêşketinên Dawî yên li Herêma Kurdistanê",
+      "url": "https://kongra-star.org/?p=35121"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Kongra Star 48’emîn Salvegera damezirandina cejna vejînêde li jinan û gelan pîroz kir",
+      "url": "https://kongra-star.org/?p=35111"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "‘Divê mafên jinan nebin mijara nîqaşan’",
+      "url": "https://kongra-star.org/?p=35107"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Rêzefîlmên Tirkî yên dublajkirî bi zimanê Eebî… nexweşiyeke ku civakê dixe bin gefan",
+      "url": "https://kongra-star.org/?p=35056"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Peyama jinên Kobanê:Em ê ji bo bidawîkirina tundiyê bibin yek",
+      "url": "https://kongra-star.org/?p=35084"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Li Rojavayê Kurdistanê bi hezaran jin tekezî li ser berdewamiya têkoşînê kirin",
+      "url": "https://kongra-star.org/?p=35059"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Ji bo bidawîanîna li tundiyê em kêlî bi kêlî têdikoşin û daxwaza mafên jinan dikin",
+      "url": "https://kongra-star.org/?p=35051"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Ji Baskên Perperokan Ber bi Jiyana Azad ve",
+      "url": "https://kongra-star.org/?p=35046"
+    },
     {
       "date": "2026-11-19",
       "title": "“Du meşên xwendekaran li Qamişlo û Dêrikê ji bo zimanê kurdî û Zanîngeha Rojava meşiyan”",
@@ -202,66 +252,10 @@
       "date": "2026-10-18",
       "title": "Kongra Star li bajarê Amûdê destdirêjî li goristana Şehîdan hatiye kirin şermezar kir.",
       "url": "https://kongra-star.org/?p=33930"
-    },
-    {
-      "date": "2026-10-18",
-      "title": "Jinên bajarê Kobanê hunera xwe di çalakiya Lêvegra Çanda Dayikê pêşkêş kirin",
-      "url": "https://kongra-star.org/?p=33937"
-    },
-    {
-      "date": "2026-10-18",
-      "title": "Hişmendî û Ziman Divê Bi Hev Re Biguherin",
-      "url": "https://kongra-star.org/?p=33962"
-    },
-    {
-      "date": "2026-10-16",
-      "title": "Rêber Apo: Bila ev konferans zanîna jiyana azad mezin bike",
-      "url": "https://kongra-star.org/?p=33917"
-    },
-    {
-      "date": "2026-10-16",
-      "title": "Kongra Star di komcivînekê de nirxandinên Rêber Abdullah Ocalan gotûbêjkirin",
-      "url": "https://kongra-star.org/?p=33921"
-    },
-    {
-      "date": "2026-10-15",
-      "title": "Rêber Apo: Hûn jî dikarin gelek tiştan bikin",
-      "url": "https://kongra-star.org/?p=33870"
-    },
-    {
-      "date": "2026-10-15",
-      "title": "Merasîma bîranînê ya ji bo 26 şehîdan di roja duyemîn de ye",
-      "url": "https://kongra-star.org/?p=33878"
-    },
-    {
-      "date": "2026-10-15",
-      "title": "Kongra Star: Êrîşa Li Ser Wêne û Sembolên Şehîdên Jin Êrîşa li Ser Destkeftiyên Şoreşa Jine",
-      "url": "https://kongra-star.org/?p=33862"
-    },
-    {
-      "date": "2026-10-14",
-      "title": "Meclisa Jinê ya PYD: Êrîş li ser wêneyên şehîdan êrîş li ser îradeya jina azad e",
-      "url": "https://kongra-star.org/?p=33856"
-    },
-    {
-      "date": "2026-10-14",
-      "title": "Kongra Star a Hesekê: Êrîşkirina li ser wêneyên şehîdan, êrîş e li ser dîroka têkoşîna jinê û îradeya wê ya azad",
-      "url": "https://kongra-star.org/?p=33859"
-    },
-    {
-      "date": "2026-10-14",
-      "title": "Armancgirtina sembolên jinê, armancgirtina îradeya wê ya azad e",
-      "url": "https://kongra-star.org/?p=33854"
     }
   ],
   "fetch": {
-    "etag": "W/\"fb65b852a46cf3dc1fdfca2dd603743d\"",
-    "last_modified": "Thu, 19 Nov 2026 17:34:08 GMT"
-  },
-  "failing": {
-    "error": "UNPARSEABLE",
-    "since": "2026-11-27",
-    "count": 1,
-    "last": "2026-11-27"
+    "etag": "W/\"41d4e7caf9dacdb7bf8b607409323c0a\"",
+    "last_modified": "Wed, 02 Dec 2026 18:07:33 GMT"
   }
 }

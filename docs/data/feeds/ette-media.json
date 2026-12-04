@@ -1,8 +1,55 @@
 {
   "feed": "https://www.ettemedia.com/feed",
-  "latest": "2026-11-27",
-  "span_days": 11,
+  "latest": "2026-12-03",
+  "span_days": 13,
   "items": [
+    {
+      "date": "2026-12-03",
+      "title": "The Internette: November’s online dramas and the deeper issues behind them",
+      "url": "https://www.ettemedia.com/the-internette-november-online-drama-lance-oppenheim-taylor-swift-katseye-gta-6/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Why won't the mainstream media talk to socialists? We just doubled in growth in Victoria",
+      "url": "https://www.ettemedia.com/why-wont-the-mainstream-media-talk-to-socialists/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The many faces of Hasbara: targeting Wikipedia, AI and charity donors",
+      "url": "https://www.ettemedia.com/the-many-faces-of-hasbara-targeting-wikipedia-ai-and-charity-donors/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Women finding safety online: take Meta to court or flee the country",
+      "url": "https://www.ettemedia.com/women-finding-safety-online-take-meta-to-court-or-flee-the-country/",
+      "signals": [
+        "legal or legislative"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "GRACE TAME: On confronting Rupert Murdoch's nephew over his rape comments about her",
+      "url": "https://www.ettemedia.com/grace-tame-on-confronting-rupert-murdochs-nephew-over-his-rape-comments-about-her/"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Abdel-Fattah keeps winning — when will major cultural institutions learn?",
+      "url": "https://www.ettemedia.com/abdel-fattah-has-now-taken-down-three-major-cultural-institutions-not-that-youd-know-that-from-parts-of-the-media-that-seek-to-destroy-her/",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Ettention Please: Stories you might have missed this week",
+      "url": "https://www.ettemedia.com/ettention-please-stories-you-might-have-missed-this-week-nov-28/",
+      "signals": [
+        "publication"
+      ]
+    },
     {
       "date": "2026-11-27",
       "title": "A quick note about your ETTE membership",
@@ -270,50 +317,9 @@
       "date": "2026-09-29",
       "title": "War of words: How ABC 7.30’s interview approach differs widely by conflict",
       "url": "https://www.ettemedia.com/war-of-words-how-abc-7-30s-interview-approach-differs-widely-by-conflict/"
-    },
-    {
-      "date": "2026-09-26",
-      "title": "Ettention Please: the stories you might have missed this week",
-      "url": "https://www.ettemedia.com/ettention-please-the-stories-you-might-have-missed-this-week-26-september/",
-      "signals": [
-        "legal or legislative"
-      ]
-    },
-    {
-      "date": "2026-09-24",
-      "title": "The so-called ‘bot swarms’ descending on Victoria’s state election candidates",
-      "url": "https://www.ettemedia.com/the-so-called-bot-swarms-descending-on-victorias-state-election-candidates/"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "The Monthly Booklette: September edition",
-      "url": "https://www.ettemedia.com/the-monthly-booklette-september-edition/"
-    },
-    {
-      "date": "2026-09-22",
-      "title": "Quarterly Essay calls itself Australia's leading journal of politics and culture. Whose politics? Whose culture?",
-      "url": "https://www.ettemedia.com/who-writes-for-quarterly-essay/",
-      "signals": [
-        "publication"
-      ]
-    },
-    {
-      "date": "2026-09-19",
-      "title": "Ettention Please: the stories you might have missed this week",
-      "url": "https://www.ettemedia.com/ettention-please-the-stories-you-might-have-missed-this-week-september-19/"
-    },
-    {
-      "date": "2026-09-16",
-      "title": "‘Pay-for-play’: The hidden deals putting News24/Sky News first on your smart TV",
-      "url": "https://www.ettemedia.com/pay-for-play-the-hidden-deals-putting-news24-sky-news-first-on-your-smart-tv/"
-    },
-    {
-      "date": "2026-09-14",
-      "title": "Welcome to the world of hyperlocal news",
-      "url": "https://www.ettemedia.com/welcome-to-the-world-of-hyperlocal-news/"
     }
   ],
   "fetch": {
-    "etag": "W/\"f617-NnTdMYLsRGipc4Z+rVfs+dsHycQ\""
+    "etag": "W/\"1892d-1+SShsCf09joJePS8HigZGdRB/8\""
   }
 }

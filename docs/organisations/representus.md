@@ -53,10 +53,10 @@ activity:
     url: https://represent.us
     checked: 2026-09-20
   rss:
-    date: 2026-11-04
-    note: 'Latest post: Congress Must Make 2027 America’s Anti-Corruption Year'
-    url: https://represent.us/news/congress-must-make-2027-americas-anti-corruption-year/
-    checked: 2026-11-06
+    date: 2026-12-01
+    note: 'Latest post: Taxpayer Money Shouldn’t Profit the President’s Family'
+    url: https://represent.us/news/taxpayer-money-shouldnt-profit-the-presidents-family/
+    checked: 2026-12-04
 last_checked: '2026-09-20'
 ---
 

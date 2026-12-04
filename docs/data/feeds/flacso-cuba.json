@@ -1,12 +1,43 @@
 {
   "feed": "https://flacso.org/feed",
-  "latest": "2026-10-28",
-  "span_days": 84,
+  "latest": "2026-11-19",
+  "span_days": 64,
   "items": [
+    {
+      "date": "2026-11-19",
+      "title": "FLACSO celebra su Comité Directivo en Quito",
+      "url": "https://www.flacso.org/2026/11/19/flacso-celebra-su-comite-directivo-en-quito-2026/"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "VI Informe Regional del Sistema FLACSO: Cambio Climático en América Latina y el Caribe. Perspectivas desde FLACSO",
+      "url": "https://www.flacso.org/2026/11/18/vi-informe-regional-flacso/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "title": "FLACSO presenta su VI Informe Regional: Cambio Climático en América Latina y el Caribe. Perspectivas desde FLACSO",
+      "url": "https://www.flacso.org/2026/11/18/flacso-presenta-su-vi-informe-regional-cambio-climatico-en-america-latina-y-el-caribe-perspectivas-desde-flacso/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Cuaderno de Trabajo N°1 Cuaderno de Trabajo N°1: Educación Superior en América Latina y el Caribe financiamiento, transformación e innovación en disputa",
+      "url": "https://www.flacso.org/2026/11/16/cuaderno-de-trabajo-n1-cuaderno-de-trabajo-n1-educacion-superior-en-america-latina-y-el-caribe-financiamiento-transformacion-e-innovacion-en-disputa/"
+    },
     {
       "date": "2026-10-28",
       "title": "Comunicado fallecimiento de la Dra. Anny Ocoró Loango",
       "url": "https://www.flacso.org/2026/10/28/comunicado-fallecimiento-de-la-dra-anny-ocoro-loango/"
+    },
+    {
+      "date": "2026-10-26",
+      "title": "FLACSO y la UCR inauguran el III Seminario Internacional de Estudios de China Contemporánea",
+      "url": "https://www.flacso.org/2026/10/26/flacso-y-la-ucr-inauguran-el-iii-seminario-internacional-de-estudios-de-china-contemporanea/"
     },
     {
       "date": "2026-10-23",
@@ -91,6 +122,6 @@
     }
   ],
   "fetch": {
-    "last_modified": "Thu, 05 Nov 2026 21:34:19 GMT"
+    "last_modified": "Thu, 19 Nov 2026 21:52:06 GMT"
   }
 }

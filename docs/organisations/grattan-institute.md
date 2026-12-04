@@ -74,10 +74,10 @@ activity:
     url: https://grattan.edu.au
     checked: 2026-09-19
   rss:
-    date: 2026-10-18
-    note: 'Latest post: Raise the GST to fund Australia’s future'
-    url: https://grattan.edu.au/raise-the-gst-to-fund-australias-future/
-    checked: 2026-10-30
+    date: 2026-11-22
+    note: 'Latest post: Act now to protect Australians from future fuel shocks'
+    url: https://grattan.edu.au/act-now-to-protect-australians-from-future-fuel-shocks/
+    checked: 2026-12-04
 last_checked: '2026-09-19'
 ---
 

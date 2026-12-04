@@ -85,7 +85,7 @@ activity:
     url: https://liquidfeedback.com
     checked: 2026-09-14
   rss:
-    checked: 2026-10-02
+    checked: 2026-12-04
     note: No feed found
 last_checked: '2026-09-14'
 ---

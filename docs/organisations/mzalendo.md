@@ -66,10 +66,10 @@ activity:
     url: https://mzalendo.com
     checked: 2026-09-20
   sitemap:
-    date: 2026-11-25
+    date: 2026-12-01
     note: Page last modified (from sitemap)
     url: https://mzalendo.com/sitemap.xml
-    checked: 2026-11-27
+    checked: 2026-12-04
 last_checked: '2026-09-20'
 ---
 

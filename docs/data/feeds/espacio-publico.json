@@ -1,8 +1,51 @@
 {
   "feed": "https://www.espaciopublico.cl/feed",
-  "latest": "2026-10-26",
-  "span_days": 67,
+  "latest": "2026-11-26",
+  "span_days": 70,
   "items": [
+    {
+      "date": "2026-11-26",
+      "title": "¿Tiene futuro la socialdemocracia?",
+      "url": "https://espaciopublico.cl/tiene-futuro-la-socialdemocracia/"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "Las sillitas musicales y la corrupción municipal",
+      "url": "https://espaciopublico.cl/las-sillitas-musicales-y-la-corrupcion-municipal/"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "Exministros de Hacienda abordaron los desafíos económicos de la socialdemocracia en Chile",
+      "url": "https://espaciopublico.cl/exministros-de-hacienda-abordaron-los-desafios-economicos-de-la-socialdemocracia-en-chile/"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Sala cuna para renacer",
+      "url": "https://espaciopublico.cl/sala-cuna-para-renacer/"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Rebaja de penas y reinserción",
+      "url": "https://espaciopublico.cl/rebaja-de-penas-y-reinsercion/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Del compromiso internacional a la protección de salares",
+      "url": "https://espaciopublico.cl/del-compromiso-internacional-a-la-proteccion-de-salares/"
+    },
+    {
+      "date": "2026-11-08",
+      "title": "Error de inclusión, error de exclusión",
+      "url": "https://espaciopublico.cl/error-de-inclusion-error-de-exclusion/",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "title": "La batalla cultural de Quiroz",
+      "url": "https://espaciopublico.cl/la-batalla-cultural-de-quiroz/"
+    },
     {
       "date": "2026-10-26",
       "title": "Nueva propuesta de reforma constitucional en seguridad: menos de lo mismo",
@@ -148,13 +191,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"55fd24ed07b79592e20d48f215568151\"",
-    "last_modified": "Thu, 29 Oct 2026 16:04:14 GMT"
-  },
-  "failing": {
-    "error": "UNPARSEABLE",
-    "since": "2026-11-27",
-    "count": 1,
-    "last": "2026-11-27"
+    "etag": "W/\"3a379006e51bff56ab4833a4792ee44f\"",
+    "last_modified": "Fri, 27 Nov 2026 18:17:17 GMT"
   }
 }

@@ -61,7 +61,7 @@ activity:
     checked: 2026-11-27
     note: No feed found
   scrape:
-    checked: 2026-11-27
+    checked: 2026-12-04
     date: 2022-04-06
     note: Scraper only finds URL-embedded dates; page shows 2025 items
     url: https://mieuxvoter.fr/presse
