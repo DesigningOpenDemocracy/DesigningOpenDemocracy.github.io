@@ -253,7 +253,11 @@ an event on the site — and it's currently the one piece of the calendar
 pipeline with no automated owner: it isn't in the weekly
 `heartbeat-probes.yml` cron, so if this step skips it, an org's `ics_feed:`
 cache (`docs/data/events/<slug>.json`) only gets refreshed when someone
-happens to run it by hand. Cheap because only orgs with `ics_feed:` set are
+happens to run it by hand. It also reads each org's `events_page:` (a hosted
+listing such as a Humanitix host page), at most weekly per org, so running it
+every heartbeat is safe. When you notice an org running events on Humanitix or
+similar with no feed, set `events_page:` rather than relying on someone seeing
+the listing. Cheap because only orgs with `ics_feed:`/`events_page:` set are
 touched (one, as of 2026-09) — this scales with adoption, not with the
 size of the staleness queue.
 

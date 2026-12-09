@@ -345,6 +345,37 @@ def _load_synced_events(today):
     return out
 
 
+def _url_key(url):
+    """A URL reduced to what identifies the page: scheme, www., trailing slash,
+    query and fragment ignored."""
+    u = re.sub(r"^https?://(www\.)?", "", str(url or "").strip().lower())
+    return re.split(r"[?#]", u)[0].rstrip("/")
+
+
+def _drop_duplicate_synced(manual, synced):
+    """Synced events (ics_feed / events_page caches) that a curated `events:`
+    entry already covers: same org and date, and the same page (or, where
+    either has no url, the same title). Without this an event an editor wrote
+    up and a listing page also publishes would appear twice on the calendar.
+    The curated entry wins, since it carries the sourcing, note and tier."""
+    have = {}
+    for e in manual:
+        have.setdefault((e["org_slug"], e["date"]), []).append(e)
+    out = []
+    for e in synced:
+        dup = False
+        for m in have.get((e["org_slug"], e["date"]), []):
+            if e["url"] and m.get("url"):
+                dup = _url_key(e["url"]) == _url_key(m["url"])
+            else:
+                dup = e["title"].strip().lower() == m["title"].strip().lower()
+            if dup:
+                break
+        if not dup:
+            out.append(e)
+    return out
+
+
 def _load_elections(today):
     """Future polling days from docs/data/elections.yml.
 
@@ -552,7 +583,9 @@ def on_pre_build(config):
     if frontmatter is None:
         return
     today = date.today()
-    events = _load_manual_events(today) + _load_synced_events(today) + _load_elections(today)
+    manual = _load_manual_events(today)
+    events = (manual + _drop_duplicate_synced(manual, _load_synced_events(today))
+              + _load_elections(today))
     events.sort(key=lambda e: e["date"])
 
     _events.clear()

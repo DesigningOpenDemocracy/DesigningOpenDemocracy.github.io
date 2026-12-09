@@ -30,7 +30,7 @@ SKIP_FILES = {"index.md"}
 CANONICAL_TOP = [
     "title", "type", "status", "country", "website",
     "logo", "logo_bg", "banner", "contact", "summary", "concepts",
-    "location", "news_page", "rss_feed", "ics_feed", "related_orgs",
+    "location", "news_page", "rss_feed", "ics_feed", "events_page", "related_orgs",
     "events", "activity", "last_checked",
 ]
 

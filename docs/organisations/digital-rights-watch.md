@@ -31,6 +31,7 @@ location:
   name: Melbourne, Australia
   precision: city
 rss_feed: https://digitalrightswatch.org.au/index.xml
+events_page: https://events.humanitix.com/host/digital-rights-watch
 related_orgs:
 - electronic-frontiers-australia
 events:
