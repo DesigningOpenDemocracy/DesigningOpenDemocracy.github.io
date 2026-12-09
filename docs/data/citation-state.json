@@ -1718,6 +1718,90 @@
     ],
     "last_modified": "Wed, 18 Nov 2026 19:05:09 GMT"
   },
+  "https://democracydevelopers.org.au/2025/12/05/co-irv-rla/": {
+    "checked": "2026-12-09",
+    "document_sha256": "e237c80d82bec875cf923ec6bc1da494ac90f2469dd8440d8448ad4edc7c0595",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-09",
+        "context": {
+          "prefix": "We built software for transparent risk-limiting audits, which can provide publicly verifiable evidence of an accurate election result.",
+          "sha256": "867f0ba3c95149a9df5adeef2c2ba4fee3d549e62af9d407ba06c3a00494d0da",
+          "suffix": "Instant-Runoff Voting (IRV), known as preferential voting in Australia, allows voters to rank candidates in order of preference. It is the prim",
+          "text": "We have just completed working with the Colorado Elections Department to extend their open source Risk Limiting Audit software to Instant Runoff Voting (IRV)."
+        },
+        "id": "867f0ba3c95149a9df5adeef2c2ba4fee3d549e62af9d407ba06c3a00494d0da",
+        "quote": "We have just completed working with the Colorado Elections Department to extend their open source Risk Limiting Audit software to Instant Runoff Voting (IRV).",
+        "verified": true
+      },
+      {
+        "checked": "2026-12-09",
+        "context": {
+          "prefix": "miting Audits Posted on: 5 December 2025 Last updated on: 21 September 2026 Categorized in: Our Projects Written by: Vanessa Teague",
+          "sha256": "c39de976696d221b936796c4f1ffac65c5a567b8564d88d6da172330a4a8bff7",
+          "suffix": "We have just completed working with the Colorado Elections Department to extend their open source Risk Limiting Audit software to Instant Runof",
+          "text": "We built software for transparent risk-limiting audits, which can provide publicly verifiable evidence of an accurate election result."
+        },
+        "id": "c39de976696d221b936796c4f1ffac65c5a567b8564d88d6da172330a4a8bff7",
+        "quote": "We built software for transparent risk-limiting audits, which can provide publicly verifiable evidence of an accurate election result.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://democracydevelopers.org.au/2026/09/21/learn-about-australian-elections/": {
+    "checked": "2026-12-09",
+    "document_sha256": "5731553623facc9aa705ed57e56dceac8837ae1db4c9f5d390b90c39f4627894",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-09",
+        "context": {
+          "prefix": "ns Posted on: 21 September 2026 Last updated on: 21 September 2026 Categorized in: Our Projects Written by: Vanessa Teague",
+          "sha256": "2dec0e4c112252ce4cef766f449cee8d1a7290090556269d488ccfe2d047dcd2",
+          "suffix": "Try them out, then use the feedback button to let us know what you thought was good/bad/confusing. Preferential Voting: A Bir",
+          "text": "Australian elections are complicated! These projects help you learn how they work. Try them out, then use the feedback button to let us know what you thought was good/bad/confusing."
+        },
+        "id": "dc8816f21823540de10ec7fe2f0eb5cbe07043a5473661974575fbf1c84e4777",
+        "quote": "Australian elections are complicated! These projects help you learn how they work.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://democracydevelopers.org.au/about-us/": {
+    "checked": "2026-12-09",
+    "document_sha256": "7af6421a307c8bc2429beac27104457d5f52819cb578a1f6e582fe2d90e9d384",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-09",
+        "context": {
+          "prefix": "o care about the future of Australian democracy. We are also a not-for-profit charity and public company registered with ACNC. Our Vision",
+          "sha256": "c8f8e72228ed6a5d2655967e166dc3b145213835395cb45f56018cad4008d290",
+          "suffix": "Our Mission To support all Australians to engage and participate in democratic processes. The team Our board, management, tec",
+          "text": "A free and open democracy for the benefit of all Australians."
+        },
+        "id": "c8f8e72228ed6a5d2655967e166dc3b145213835395cb45f56018cad4008d290",
+        "quote": "A free and open democracy for the benefit of all Australians.",
+        "verified": true
+      },
+      {
+        "checked": "2026-12-09",
+        "context": {
+          "prefix": "on Policy Our donation refund policy is in place to ensure that we do not compromise on our mission and values when it comes to raising income.",
+          "sha256": "0812e9b2ba837a67670662aa99c3ead1fdbfce86b18dba11e00f3f3727c35f11",
+          "suffix": "Our Annual Reports are available publicly on our website. Please feel free to contact us by email at info@democracydevelopers.org.au if you hav",
+          "text": "Our donation refund policy is in place to ensure that we do not compromise on our mission and values when it comes to raising income. The names of individuals or organisations either in Australia or overseas who make a donation or multiple donations within a financial year with a combined value of over $10,000 will be published in our Annual Report. Our Annual Reports are available publicly on our website."
+        },
+        "id": "f5f775c2cbcada091ef821e69c1223c44b7895f1fce5782eaa7bc2cf8d9b6716",
+        "quote": "The names of individuals or organisations either in Australia or overseas who make a donation or multiple donations within a financial year with a combined value of over $10,000 will be published in our Annual Report.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
   "https://democracyincolour.org/about/": {
     "archive_checked": "2026-11-06",
     "archive_url": "http://web.archive.org/web/20261106112555/https://democracyincolour.org/about/",
