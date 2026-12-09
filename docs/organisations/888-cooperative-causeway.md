@@ -23,6 +23,7 @@ location:
   longitude: 144.9648
   name: Melbourne, Australia
 rss_feed: https://www.888causeway.coop/feed
+events_page: https://events.humanitix.com/host/888-co-operative-causeway
 related_orgs:
 - cooperative-bonds
 events:
