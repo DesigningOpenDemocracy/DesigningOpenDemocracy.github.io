@@ -37,6 +37,26 @@ events:
   notable: medium
   notable_reason: Election audit software delivered
   kind: news
+- date: '2025-12-08'
+  title: Ran the Workshop on Auditing and Verification for Election Security (WAVES)
+    alongside ASIACRYPT 2025
+  short_title: WAVES election security workshop
+  url: https://democracydevelopers.org.au/workshop-on-auditing-and-verification-for-election-security-waves/
+  quote: WAVES will take place on Monday December 8, 2025 at Monash College, Room
+    8.09 (8th floor) 750 Collins St, Docklands VIC 3008.
+  proof_level: high
+  url_checked: '2026-12-09'
+  kind: gathering
+- date: '2026-01-21'
+  title: Presented "Encouraging democratic participation with software" at Everything
+    Open 2026
+  short_title: Everything Open 2026 talk
+  url: https://2026.everythingopen.au/schedule/presentation/19/
+  quote: I'll give an overview of what Democracy Developers is building to explain
+    - and encourage participation in - Australian democracy.
+  proof_level: high
+  url_checked: '2026-12-09'
+  kind: gathering
 - date: '2026-09-21'
   title: Published interactive explainers of Australian preferential voting and Senate
     counting
@@ -76,12 +96,17 @@ results and explaining how Australian counting works.
   built to help people see what happens to votes[^dd-learn]
 - **Find and contact your representatives** — P-PEL, an electorate lookup that
   asks for only the data it needs rather than revealing where a user lives
-- **Research and consulting** — listed on its site as a further project area
+- **Research and consulting** — technical analysis of electronic voting and
+  counting for government and the public, openly available research, and
+  open source development. In December 2025 it ran WAVES, a practical workshop
+  on election verification and public trust held with the ASIACRYPT 2025
+  conference; its outputs are public on GitLab[^dd-research]
 
 ## Key people
 
 - **[Vanessa Teague](https://en.wikipedia.org/wiki/Vanessa_Teague)** — chairperson
-  and founder. The organisation's own profile describes her as an Adjunct
+  and founder; her speaker biography for Everything Open 2026 says she founded
+  the organisation in 2023.[^dd-founded] The organisation's own profile describes her as an Adjunct
   Professor at UNSW specialising in cryptographic protocols for a free and
   democratic society, with research on security problems in e-voting and
   e-counting systems and on auditing complex elections.[^dd-vt]
@@ -108,3 +133,5 @@ year, in Australia or overseas.[^dd-donate] Annual reports are public.
 [^dd-learn]: "Australian elections are complicated! These projects help you learn how they work." [Learn about Australian elections](https://democracydevelopers.org.au/2026/09/21/learn-about-australian-elections/), Democracy Developers.
 [^dd-donate]: "The names of individuals or organisations either in Australia or overseas who make a donation or multiple donations within a financial year with a combined value of over $10,000 will be published in our Annual Report." [About us](https://democracydevelopers.org.au/about-us/), Democracy Developers.
 [^dd-vt]: "Chairperson & Founder Vanessa is an Adjunct Professor at UNSW specialising in cryptographic protocols that support a free and democratic society." [Prof Vanessa Teague](https://democracydevelopers.org.au/2025/01/22/vanessa-teague/), Democracy Developers.
+[^dd-founded]: "In 2023 she founded Democracy Developers Ltd, an Australian not-for-profit that builds open-source software for supporting democracy." [Encouraging democratic participation with software](https://2026.everythingopen.au/schedule/presentation/19/), Everything Open 2026 speaker biography.
+[^dd-research]: "We recently ran a Workshop on Auditing and Verification for Election Security in association with AsiaCrypt 2025." [Research and Consulting](https://democracydevelopers.org.au/research-and-consulting/), Democracy Developers.

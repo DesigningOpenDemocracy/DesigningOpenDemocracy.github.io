@@ -1,4 +1,36 @@
 {
+  "https://2026.everythingopen.au/schedule/presentation/19/": {
+    "checked": "2026-12-09",
+    "document_sha256": "51441e97ea51a4a2548dbe6b5859c32bd35f289edd8f40d0bd0ae9b26996ddae",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-09",
+        "context": {
+          "prefix": "acy Developers Ltd, an Australian not-for-profit that builds open-source software for supporting democracy. Abstract",
+          "sha256": "cccb4e5e720e252a0355bea2c5640800a38e3a16249033450b9afeac715b8721",
+          "suffix": "This will be part demo and part interactive session inviting the audience to suggest improvements or alternatives. We'll discuss - explaining e",
+          "text": "I'll give an overview of what Democracy Developers is building to explain - and encourage participation in - Australian democracy. This will be part demo and part interactive session inviting the audience to suggest improvements or alternatives."
+        },
+        "id": "7a5a1f345ba71b9fd4862e976fcb19e15cbb3b2cd03d6d3e15f1e272e288f832",
+        "quote": "I'll give an overview of what Democracy Developers is building to explain - and encourage participation in - Australian democracy.",
+        "verified": true
+      },
+      {
+        "checked": "2026-12-09",
+        "context": {
+          "prefix": "ing systems in New South Wales, Western Australia and Switzerland. She lives and works on Wurundjeri land in Southeastern Australia (near Melbourne).",
+          "sha256": "805e9bba5b26472e9a11555e12afd54b3ee8d4be3c52221c7ff449563797d548",
+          "suffix": "Abstract I'll give an overview of what Democracy Developers is building to explain - and encourage participation in",
+          "text": "Vanessa Teague's research focuses primarily on cryptographic methods for achieving security and privacy, particularly for issues of public interest such as election integrity and the protection of government data. She was part of the team (with Chris Culnane and Ben Rubinstein) who discovered the easy re-identification of doctors and patients in the Medicare/PBS open dataset released by the Australian Department of Health. She has co-designed numerous protocols for improved election integrity in e-voting systems, and co-discovered serious weaknesses in the cryptography of deployed e-voting systems in New South Wales, Western Australia and Switzerland. She lives and works on Wurundjeri land in Southeastern Australia (near Melbourne). In 2023 she founded Democracy Developers Ltd, an Australian not-for-profit that builds open-source software for supporting democracy."
+        },
+        "id": "dfbc2d36b93780425c54842c252c628677904998ca63657d3fb80088b624c61f",
+        "quote": "In 2023 she founded Democracy Developers Ltd, an Australian not-for-profit that builds open-source software for supporting democracy.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
   "https://actualite.cd/2026/08/13/rdc-tshisekedi-demande-une-nouvelle-deliberation-de-la-loi-sur-lorganisation-du": {
     "archive_checked": "2026-09-25",
     "archive_url": "http://web.archive.org/web/20260816045341/https://actualite.cd/2026/08/13/rdc-tshisekedi-demande-une-nouvelle-deliberation-de-la-loi-sur-lorganisation-du",
@@ -1817,6 +1849,46 @@
         },
         "id": "f5f775c2cbcada091ef821e69c1223c44b7895f1fce5782eaa7bc2cf8d9b6716",
         "quote": "The names of individuals or organisations either in Australia or overseas who make a donation or multiple donations within a financial year with a combined value of over $10,000 will be published in our Annual Report.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://democracydevelopers.org.au/research-and-consulting/": {
+    "checked": "2026-12-09",
+    "document_sha256": "22143f45ced5a23c5e6e7bbb32bb9497122f6ec3709715320aff4e63c601a767",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-09",
+        "context": {
+          "prefix": "conduct and support high quality openly available research into electronic forms of democratic participation, their security and effectiveness.",
+          "sha256": "548a2badfe03523543596d2e1c417d0165e3f2503461318a1f5c36db92b1e1b1",
+          "suffix": "WAVES was a practically-focused workshop aiming to improve the situation for election verification and public trust in Australia and internationally.",
+          "text": "We recently ran a Workshop on Auditing and Verification for Election Security in association with AsiaCrypt 2025. WAVES was a practically-focused workshop aiming to improve the situation for election verification and public trust in Australia and internationally. The outputs are openly available on Gitlab."
+        },
+        "id": "a184f8e0de14d6dc43f9962cb127da8945a253481e0d6397757950f1f81b63b2",
+        "quote": "We recently ran a Workshop on Auditing and Verification for Election Security in association with AsiaCrypt 2025.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://democracydevelopers.org.au/workshop-on-auditing-and-verification-for-election-security-waves/": {
+    "checked": "2026-12-09",
+    "document_sha256": "4bff1d519b9bc38119deefd3e62c7384c98ae03ff1bcec8d55ebbdbbaac2b945",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-09",
+        "context": {
+          "prefix": "is a practically-focused workshop aiming to improve the situation for election verification and public trust in Australia and internationally.",
+          "sha256": "19f900cbd54240322c9b6bb0808a7958707ccdab4115c37c20e9e3cb1536086a",
+          "suffix": "Map Each problem presentation will be followed by a working session that may focus on developing: technical solutions which could be o",
+          "text": "WAVES will take place on Monday December 8, 2025 at Monash College, Room 8.09 (8th floor) 750 Collins St, Docklands VIC 3008. Map"
+        },
+        "id": "2cae747c15fa5c2fe3f950ec1d3cccb1d2fe2d7d1aae1f2a38108473ffde0ccc",
+        "quote": "WAVES will take place on Monday December 8, 2025 at Monash College, Room 8.09 (8th floor) 750 Collins St, Docklands VIC 3008.",
         "verified": true
       }
     ],
