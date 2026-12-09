@@ -75,6 +75,19 @@ events:
   proof_level: high
   end_date: '2018-12-06'
   kind: news
+- date: '2026-12-09'
+  title: Hosting its 10th birthday party with a "Burning Platforms" panel at Fringe
+    Common Rooms, Victorian Trades Hall
+  short_title: Digital Rights Watch 10th Birthday Party
+  url: https://events.humanitix.com/digital-rights-watch-10th-birthday-party
+  quote: Join the Digital Rights Watch board, staff, alumni, friends and special guests
+    for a night of lively conversation, good company and birthday celebrations at
+    Fringe Common Rooms, Victorian Trades Hall, on Wednesday 9 December.
+  proof_level: high
+  url_checked: '2026-12-09'
+  time: '18:00'
+  end_time: '21:00'
+  kind: gathering
 activity:
   dod:
     date: 2026-09-19

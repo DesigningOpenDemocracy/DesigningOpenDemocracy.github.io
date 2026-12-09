@@ -1806,12 +1806,12 @@
     "archive_checked": "2026-11-20",
     "archive_sha256": "4d2bc8a133e4b242d1614875685d2c4dc0a2ad72ff1882e002619d7edb378bbf",
     "archive_url": "http://web.archive.org/web/20261120111528/https://digitalrightswatch.org.au/2018/05/14/the-state-of-digital-rights/",
-    "checked": "2026-11-20",
+    "checked": "2026-12-09",
     "document_sha256": "4d2bc8a133e4b242d1614875685d2c4dc0a2ad72ff1882e002619d7edb378bbf",
-    "etag": "W/\"e5e950c1e7cd3822b02dbb7245d2de95-ssl\"",
+    "etag": "W/\"eb1769a08082568a3a9bdc266e76a67b-ssl\"",
     "evidence": [
       {
-        "checked": "2026-11-20",
+        "checked": "2026-12-09",
         "context": {
           "prefix": "te The State of Digital Rights Posted on May 13, 2018 by Digital Rights Watch",
           "sha256": "9934dccc264679d6e2c8f0c774eeacf0700771de84ecd029250c2cee993b3052",
@@ -1829,12 +1829,12 @@
     "archive_checked": "2026-11-27",
     "archive_sha256": "fac7b0c5dc6ac82f8eb7e5c0df7459f3000097c77a6929115f63c3afce80a043",
     "archive_url": "http://web.archive.org/web/20251126063416/https://digitalrightswatch.org.au/2018/10/03/slow-down-stop-and-listen-consumers-human-rights-groups-industry-telcos-and-technology-companies-join-forces-to-sound-alarm-at-governments-spyware-legislation/",
-    "checked": "2026-11-27",
+    "checked": "2026-12-09",
     "document_sha256": "cf229607f04d77fd6a0e44f7ed5eaa574c88bee52d020cfca6a5749469cbaa91",
-    "etag": "W/\"b8b4609b530d83e3a6b9e5ec7484a224-ssl\"",
+    "etag": "W/\"d8600a3518c98f6939281fe667110156-ssl\"",
     "evidence": [
       {
-        "checked": "2026-11-27",
+        "checked": "2026-12-09",
         "context": {
           "prefix": "Slow down, stop and listen Posted on October 2, 2018 by Digital Rights Watch",
           "sha256": "5348539bb8d44fef1114fcbbfc3894eb19fb0686e0b684f390a91571a372cdff",
@@ -1846,18 +1846,24 @@
         "verified": true
       }
     ],
+    "failing": {
+      "count": 1,
+      "error": "NETWORK_ERROR",
+      "last": "2026-12-09",
+      "since": "2026-12-09"
+    },
     "last_modified": null
   },
   "https://digitalrightswatch.org.au/about/": {
     "archive_checked": "2026-10-30",
     "archive_sha256": "d1d9b76e3c97d40e32e1dcba8f4b38cde09df3de8b4c040aa90dfd70f273cf3b",
     "archive_url": "http://web.archive.org/web/20261023155010/https://digitalrightswatch.org.au/about/",
-    "checked": "2026-10-30",
-    "document_sha256": "d1d9b76e3c97d40e32e1dcba8f4b38cde09df3de8b4c040aa90dfd70f273cf3b",
-    "etag": "\"2bab8e08b541f6d29237d5779d52ec40-ssl-df\"",
+    "checked": "2026-12-09",
+    "document_sha256": "27466efc70ab9ac5142f20efd1dba448ce8b4822d9714e9ee2c0b584ee82a1e6",
+    "etag": "W/\"38ba4bba04b384b7252ce5fbaf8b20e8-ssl\"",
     "evidence": [
       {
-        "checked": "2026-10-30",
+        "checked": "2026-12-09",
         "context": {
           "prefix": "this vision \u2013 to ensure fairness, freedoms and fundamental rights for all people who engage in the digital world. Our mission is to ensure that",
           "sha256": "8d15b406f8b645bd26f20c2b3247c07d975088c611365bc3f44b2694ed182d9b",
@@ -3184,6 +3190,12 @@
         "verified": true
       }
     ],
+    "failing": {
+      "count": 1,
+      "error": "HTTP_429",
+      "last": "2026-12-09",
+      "since": "2026-12-09"
+    },
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Elections_in_Sweden": {
@@ -5457,6 +5469,26 @@
         },
         "id": "0128ca7aaf406dbc2e1236a400f23a7633b7b00585390889ba52e91aee8be4e0",
         "quote": "Designing Open Democracy is hosting a casual cross-party watch party for the 2026 Victorian state election.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://events.humanitix.com/digital-rights-watch-10th-birthday-party": {
+    "checked": "2026-12-09",
+    "document_sha256": "645e504c8d0d667683fd927de10ec9e091a3b2eda63c18e649c84e901aaf53a5",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-09",
+        "context": {
+          "prefix": "e Close icon Close Description Digital Rights Watch is turning 10, and you're invited to celebrate with us!",
+          "sha256": "8156784b7961db8daacefd75962e7260fe17a6caf2838fcf8e31472f0b9133a3",
+          "suffix": "We'll kick things off with a \u2018Burning Platforms\u2019, live panel featuring Lizzie O'Shea, Samantha Floreani, Peter Lewis, Dan Stinton and spe",
+          "text": "Join the Digital Rights Watch board, staff, alumni, friends and special guests for a night of lively conversation, good company and birthday celebrations at Fringe Common Rooms, Victorian Trades Hall, on Wednesday 9 December."
+        },
+        "id": "8156784b7961db8daacefd75962e7260fe17a6caf2838fcf8e31472f0b9133a3",
+        "quote": "Join the Digital Rights Watch board, staff, alumni, friends and special guests for a night of lively conversation, good company and birthday celebrations at Fringe Common Rooms, Victorian Trades Hall, on Wednesday 9 December.",
         "verified": true
       }
     ],
