@@ -174,6 +174,24 @@ class MergeTests(unittest.TestCase):
             self.assertEqual(se._cached(os.path.join(d, "none.json")), [])
 
 
+class ShouldWriteTests(unittest.TestCase):
+    def test_events_always_written(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.assertTrue(se.should_write([{"date": "2026-12-20", "title": "T"}],
+                                            os.path.join(d, "new.json")))
+
+    def test_empty_not_written_when_no_file_exists(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.assertFalse(se.should_write([], os.path.join(d, "new.json")))
+
+    def test_empty_overwrites_an_existing_file_to_clear_old_events(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "old.json")
+            with open(p, "w") as f:
+                f.write('[{"date": "2020-01-01", "title": "Gone"}]')
+            self.assertTrue(se.should_write([], p))
+
+
 class CalendarDedupeTests(unittest.TestCase):
     def e(self, slug="drw", d="2026-12-09", title="Party", url="https://events.humanitix.com/p"):
         return {"org_slug": slug, "date": d, "title": title, "url": url}
