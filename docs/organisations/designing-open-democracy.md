@@ -27,6 +27,7 @@ location:
   longitude: 144.9631
   name: Melbourne, Australia
   precision: city
+events_page: https://events.humanitix.com/host/designing-open-democracy
 events:
 - date: '2016-12-19'
   title: Held its first meetup

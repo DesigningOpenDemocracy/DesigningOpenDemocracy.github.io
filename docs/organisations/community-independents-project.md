@@ -22,6 +22,7 @@ location:
   name: Melbourne, Australia
   precision: city
 rss_feed: https://www.communityindependentsproject.org/blog/rss.xml
+events_page: https://events.humanitix.com/host/61fa0c394d041b0bd0bba54f
 events:
 - date: '2022-08-01'
   title: 'Hosted the second national Community Independents Convention ("Empowered

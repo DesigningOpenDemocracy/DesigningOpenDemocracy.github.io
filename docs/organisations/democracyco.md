@@ -23,6 +23,7 @@ location:
   name: Adelaide, Australia
   precision: city
 rss_feed: https://www.democracyco.com.au/feed/
+events_page: https://events.humanitix.com/host/democracyco
 events:
 - date: '2016-11-11'
   title: Facilitated the SA Nuclear Fuel Cycle Citizens' Jury on storing international

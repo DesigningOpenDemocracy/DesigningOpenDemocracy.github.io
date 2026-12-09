@@ -23,6 +23,7 @@ location:
   name: Adelaide, Australia
   precision: city
 rss_feed: https://cafsa.org.au/feed
+events_page: https://events.humanitix.com/host/citizen-assemblies-for-south-australia
 events:
 - date: '2023-01-01'
   title: Established in Adelaide as an incorporated association

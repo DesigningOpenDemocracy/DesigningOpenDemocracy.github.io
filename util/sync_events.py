@@ -200,6 +200,14 @@ def merge_events(*lists):
     return out
 
 
+def should_write(events, out_path):
+    """Whether to write an org's cache file. An empty list is only worth
+    writing over an existing file (to clear events that have since passed or
+    been removed); creating a new file holding `[]` just adds clutter, since
+    the calendar treats a missing cache the same as an empty one."""
+    return bool(events) or os.path.exists(out_path)
+
+
 def _cached(path):
     """Events already cached for an org that are still upcoming, or []."""
     try:
@@ -296,7 +304,7 @@ def main():
         if args.dry_run:
             for e in events:
                 print(f"    {e['date']}  {e['title']}")
-        else:
+        elif should_write(events, out_path):
             with open(out_path, "w", encoding="utf-8") as f:
                 json.dump(events, f, ensure_ascii=False, indent=2)
 

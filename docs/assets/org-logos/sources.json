@@ -335,6 +335,13 @@
     "source": "https://democracy-app.de/apple-touch-icon.png",
     "title": "DEMOCRACY Deutschland"
   },
+  "democracy-developers": {
+    "license": "Fair use",
+    "note": "site asset, auto-detected img-logo",
+    "path": "democracy-developers.png",
+    "source": "https://democracydevelopers.org.au/wp-content/uploads/2026/09/logo-curved.png",
+    "title": "Democracy Developers"
+  },
   "democracy-earth": {
     "license": "Fair use",
     "note": "logo icon, from democracy.earth assets",
