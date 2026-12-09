@@ -78,6 +78,14 @@ results and explaining how Australian counting works.
   asks for only the data it needs rather than revealing where a user lives
 - **Research and consulting** — listed on its site as a further project area
 
+## Key people
+
+- **[Vanessa Teague](https://en.wikipedia.org/wiki/Vanessa_Teague)** — chairperson
+  and founder. The organisation's own profile describes her as an Adjunct
+  Professor at UNSW specialising in cryptographic protocols for a free and
+  democratic society, with research on security problems in e-voting and
+  e-counting systems and on auditing complex elections.[^dd-vt]
+
 ## Governance and transparency
 
 Its constitution is published on its website, and its donation policy commits it
@@ -99,3 +107,4 @@ year, in Australia or overseas.[^dd-donate] Annual reports are public.
 [^dd-rla]: "We built software for transparent risk-limiting audits, which can provide publicly verifiable evidence of an accurate election result." [Risk Limiting Audits](https://democracydevelopers.org.au/2025/12/05/co-irv-rla/), Democracy Developers.
 [^dd-learn]: "Australian elections are complicated! These projects help you learn how they work." [Learn about Australian elections](https://democracydevelopers.org.au/2026/09/21/learn-about-australian-elections/), Democracy Developers.
 [^dd-donate]: "The names of individuals or organisations either in Australia or overseas who make a donation or multiple donations within a financial year with a combined value of over $10,000 will be published in our Annual Report." [About us](https://democracydevelopers.org.au/about-us/), Democracy Developers.
+[^dd-vt]: "Chairperson & Founder Vanessa is an Adjunct Professor at UNSW specialising in cryptographic protocols that support a free and democratic society." [Prof Vanessa Teague](https://democracydevelopers.org.au/2025/01/22/vanessa-teague/), Democracy Developers.

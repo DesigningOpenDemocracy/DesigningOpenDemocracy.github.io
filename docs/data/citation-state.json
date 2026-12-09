@@ -1718,6 +1718,26 @@
     ],
     "last_modified": "Wed, 18 Nov 2026 19:05:09 GMT"
   },
+  "https://democracydevelopers.org.au/2025/01/22/vanessa-teague/": {
+    "checked": "2026-12-09",
+    "document_sha256": "0f0b69a0e028b018aea61248a1a7e19613b914d52c08f138588ec81924fe787e",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-09",
+        "context": {
+          "prefix": "Posted on: 22 January 2025 Last updated on: 13 August 2026 Categorized in: The Board Written by: Vanessa Teague Chairperson & Founder",
+          "sha256": "2bf022c0f9ce573887884779ea2efc80ddeaeafcd424aac8f613e750c49f1cb5",
+          "suffix": "She works on openly available research and software for supporting democratic decision making and empowering ordinary people to make choices about th",
+          "text": "Chairperson & Founder Vanessa is an Adjunct Professor at UNSW specialising in cryptographic protocols that support a free and democratic society. She works on openly available research and software for supporting democratic decision making and empowering ordinary people to make choices about their own data. Vanessa has researched security problems in e-voting and e-counting systems and has developed new tools and techniques for auditing complex elections."
+        },
+        "id": "808fbd6a426ebe9f41d7fcc040b5399ee4fd5eedf95a856c5b11ba0bb0e386bd",
+        "quote": "Chairperson & Founder Vanessa is an Adjunct Professor at UNSW specialising in cryptographic protocols that support a free and democratic society.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
   "https://democracydevelopers.org.au/2025/12/05/co-irv-rla/": {
     "checked": "2026-12-09",
     "document_sha256": "e237c80d82bec875cf923ec6bc1da494ac90f2469dd8440d8448ad4edc7c0595",
