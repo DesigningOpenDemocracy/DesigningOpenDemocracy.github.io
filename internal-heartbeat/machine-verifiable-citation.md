@@ -76,6 +76,7 @@ validator* will reject it, since `csl-data.json` sets
 | `convergence` | DOD extension, a wrapper object (mirrors `evidence[].context`'s shape: the wrapper names what's hashed and why, the value inside says how). `{"sha256": "<sha256(URL)>"}`, full 64-char lowercase hex. Always present, even though it is byte-identical to `id` in DOD's own file — see "id vs the sha256 field". |
 | Standard CSL-JSON (`type`, `URL`, `title`, `accessed`, `archive`, `archive_location`) | Interoperable with Zotero, Pandoc, citeproc. `archive`/`archive_location` are standard CSL fields — a Wayback Machine snapshot (or equivalent) of the page at the time it was cited, so a reader can inspect what the citation originally pointed to even if the live page has changed or disappeared. |
 | `url-status` | DOD extension. `dead` \| `unfit`; absent means live. Set by hand, never inferred — a parked domain returns HTTP 200, so this is not machine-detectable. |
+| `archive-unavailable` | *Spec-only, not built.* Why an item has no snapshot — see "Why an item has no snapshot". |
 
 **Per-claim fields** (one entry per quote, nested under `evidence`):
 
@@ -87,7 +88,8 @@ validator* will reject it, since `csl-data.json` sets
 | `quote` | Yes | Verbatim excerpt from the source. Gate tier — must match the live page to keep the citation green. |
 | `last-verified` | No | ISO date of last confirmation that `quote` matched the live page. |
 | `verified-by` | No | Identity string of the verifier (e.g. `"DOD-Bot/1.0"`). Present = mechanically verified, absent = human claim. |
-| `status` | No | `"MATCH"` (confirmed on page), `"MISMATCH"` (no longer present — citation broken), `"AMBIGUOUS"` (found but not unique — add `context` to disambiguate). Absent = not yet verified. |
+| `status` | No | `"MATCH"` (confirmed on page), `"MISMATCH"` (the quote was not found on the live page when last checked — the page may have been edited, so this says nothing about whether the claim was ever true; see "What a MISMATCH does and doesn't mean"), `"AMBIGUOUS"` (found but not unique — add `context` to disambiguate). Absent = not yet verified. |
+| `archive-status` / `archive-last-verified` | No | *Spec-only, not built.* Whether the quote matched in the archived snapshot, separately from the live `status` — see "Archive-side quote check". |
 | `context` | No | Disambiguation anchor. Any combination of these optional fields: |
 
 **`context` fields** (all optional, any subset valid):
@@ -383,7 +385,7 @@ obvious when a signal exists but nothing consults it (see the MISMATCH
 gap in Appendix B, which is exactly a populated cell being ignored by
 code that only reads the row above it).
 
-| Level | **Identity** — "what is this?" | **Integrity, gate** — "is the citation broken?" | **Integrity, review** — "did something shift around it?" |
+| Level | **Identity** — "what is this?" | **Integrity, gate** — "does the citation need fixing?" | **Integrity, review** — "did something shift around it?" |
 |---|---|---|---|
 | **Resource** (item) | `convergence.sha256` = hash of `URL` | `url-status`: `dead` \| `unfit` | `document.sha256` = hash of extracted page text |
 | **Claim** (`evidence[]`) | `convergence.sha256` = hash of normalized `quote` | `status`: `MISMATCH` | `context.sha256` = hash of containing paragraph |
@@ -399,16 +401,20 @@ the same resource or the same claim.
 
 **Integrity fields are checks**, and they come in two severities:
 
-- **Gate** — the citation is broken; fix or remove it. A `MISMATCH`
-  means the cited sentence is no longer on the page. A `url-status` of
-  `dead`/`unfit` means the resource itself is gone or replaced.
+- **Gate** — a person needs to look, and the citation should be fixed,
+  re-pointed or removed if the claim no longer holds. A `MISMATCH` means
+  the cited sentence was not on the live page at the last check, usually
+  because the page was edited (see "What a MISMATCH does and doesn't
+  mean"). A `url-status` of `dead`/`unfit` means the resource itself is
+  gone or replaced. "Gate" names how urgently a human should act, not a
+  finding that the citation was wrong or dishonest.
 - **Review** — the cited thing survived, but its surroundings moved.
   Not a failure; a prompt for a human to check whether the framing still
   supports the claim. `context.sha256` changing while `quote` still
   matches is the canonical case: the page was edited *around* the claim.
 
 A reader or bot checking `citations.json` can therefore distinguish
-"this citation is dead" from "this page was edited but the cited
+"this page no longer says it" (or "this citation is dead") from "this page was edited but the cited
 sentence is intact" — and, with the level axis, distinguish *which*
 level died: the whole resource, or one claim within a resource that is
 otherwise perfectly healthy.
@@ -462,6 +468,91 @@ of `archive_url`/`archive_location` — a snapshot can be found (so
 content fails, which must read as "not yet hashed," not "no archive
 exists," so a later successful run can fill it in without contradicting
 anything already recorded.
+
+### What a MISMATCH does and doesn't mean
+
+Raised 2026-12-10 by a reply on the CSL forum thread for this concept
+(https://discourse.citationstyles.org/t/concept-machine-verifiable-citations/2055),
+which pointed out that a format recording only a live verdict invites
+reading a later live mismatch on a wiki as fabrication, when it is
+ordinary editing. The format never claimed otherwise, but its field table
+called a `MISMATCH` "citation broken", which reads like exactly that
+accusation, so the wording was changed and the limits are stated here.
+
+A `status` of `MISMATCH` records one fact: **the normalized quote was not
+found in the live page's extracted text at `last-verified`.** It does not
+mean the quote was never on that page, that the citer misquoted it, or
+that the source is unreliable. The usual causes, from most to least
+common in this corpus, are a page edited after the claim was cited, a
+quote copied with different punctuation or spacing, text that moved
+behind a script or tab the fetch doesn't render, and only rarely a quote
+that was wrong when written. The live verdict cannot tell these apart,
+and a live-only verdict is **verifiable, not authoritative**: it shows
+what a page said when the verifier looked, nothing more. Anything that
+presents a `MISMATCH` to a reader should say "the page no longer
+contains this text" and not "this citation is false".
+
+What does separate the cases is an archive-side check, next.
+
+### Archive-side quote check (spec-only, not built)
+
+Today the archive is checked only for integrity: `archived_document.sha256`
+says the snapshot is unchanged since it was hashed (see above). Nothing
+records whether the **quote** was in the snapshot, so a live `MISMATCH`
+with a snapshot on file cannot be told apart from "the quote was never
+there". Proposed per-claim fields, set by the same `--save-to-wayback`
+pass that already fetches the snapshot's raw `id_` replay and extracts
+its text the way a live fetch does:
+
+| Field | Purpose |
+|---|---|
+| `archive-status` | `"MATCH"` \| `"MISMATCH"` \| `"AMBIGUOUS"`, using the same matcher as live `status`, run over the snapshot's text. Absent = not checked (no snapshot, or the fetch failed). |
+| `archive-last-verified` | ISO date this check last ran. |
+
+Read the two statuses together:
+
+| Live `status` | `archive-status` | Reading |
+|---|---|---|
+| `MATCH` | `MATCH` | Healthy: the quote is on the page now and was in the snapshot. |
+| `MISMATCH` | `MATCH` | The page has changed since the snapshot. The quote was real when archived. **Ordinary editing; the archive is the proof.** |
+| `MATCH` | `MISMATCH` | The page now says it but the snapshot doesn't. Usually the snapshot predates the claim. Review. |
+| `MISMATCH` | `MISMATCH` | The quote is in neither copy. The strongest review signal this format can give, but still not proof of fabrication: the snapshot may have been taken after an edit, or the wording may differ. A human decides. |
+
+Limits worth stating up front. The snapshot is taken when
+`--save-to-wayback` runs, not when the claim was written, so `MATCH` shows
+the quote was on the page at the snapshot's timestamp (carried in
+`archive_location`) and not at the moment of citing. Like
+`document.sha256` it stays verdict-only, with no page text stored, for
+the same copyright reason. And it makes no claim that the source is
+*right*, only about what it said.
+
+### Why an item has no snapshot (spec-only, not built)
+
+An item with no `archive`/`archive_location` currently says nothing about
+why. Measured 2026-12-10 against `citation-state.json`: of 522 URLs, 90
+had no `archive_url`; for **68 of those 90 the cache records no reason at
+all**, 13 were `blocked` (403/429 or robots.txt), 8 were `failing`
+(backing off), and 1 was both blocked and marked `dead`. The 68 are not
+all "not yet archived": `archive_checked` is written only when a snapshot
+is found (`check_fragments.py` sets it alongside `archive_url`), so a Save
+Page Now attempt that failed leaves no trace, and "never tried" and
+"tried and failed" are indistinguishable.
+
+Proposed item-level field, a read-only projection like the other state
+fields:
+
+| Field | Purpose |
+|---|---|
+| `archive-unavailable` | Present only when there is no snapshot. `{"reason": "<value>", "since": "<ISO date>"}`. Reasons: `not-attempted`, `attempt-failed`, `origin-blocked` (the origin answers 403/429 or disallows us in robots.txt, and archive.org fetches the same origin, so a retry will likely fail the same way), `marked-dead`, `marked-unfit`. |
+
+`origin-blocked`, `marked-dead` and `marked-unfit` can be derived today
+from `blocked` and `url_status`. `not-attempted` vs `attempt-failed`
+cannot, so building this needs one new cache field recording a failed
+attempt (a `util/backoff.py` record under a new key, so a failing archive
+retries on the same 7/14/28/56/90-day schedule as everything else).
+Absence of the field means a snapshot exists. A consumer must not read
+"no snapshot" as "nothing to verify against": the live verdict still
+stands, and a human-imported snapshot (`manual_verified`) still counts.
 
 ## Minimal viable implementation
 
@@ -1089,6 +1180,27 @@ only if a concrete downstream consumer actually needs it.
   `util/merge_citation_state.py` (also newer than the branch) now moves
   `archive_url`/`archive_checked`/`archive_sha256` as a unit, so a merge
   can't pair one side's snapshot with the other side's hash.
+- **2026-12-10:** Responded to the first outside reply on the CSL forum
+  thread (https://discourse.citationstyles.org/t/concept-machine-verifiable-citations/2055),
+  which made two points and asked one question. Documentation only, no
+  code or export change. (1) Reworded `MISMATCH` from "citation broken" to
+  "quote not found on the live page at last check", added "What a
+  MISMATCH does and doesn't mean", and renamed the signal map's gate
+  column from "is the citation broken?" to "does the citation need
+  fixing?": a live-only verdict is verifiable, not authoritative, and a
+  page edited since citing is ordinary editing. (2) Specified, but did not
+  build, a per-claim archive-side quote check (`archive-status`,
+  `archive-last-verified`), so live and archive verdicts are separate
+  fields and the combination distinguishes "page edited since" from "never
+  there". (3) Specified, but did not build, an item-level
+  `archive-unavailable` reason for items with no snapshot, after finding
+  that 68 of the 90 snapshot-less URLs in the cache had no recorded reason
+  because failed archive attempts leave no trace. Open from the same reply
+  and **not** taken up: nesting all extension fields under one
+  vendor-namespaced key. The 2026-08-23 decision against `custom`
+  (Appendix D) was about CSL's shared `custom` drawer; a single
+  DOD-namespaced key is a different proposal, and would be a breaking
+  change to the export, so it needs a decision before any work.
 
 ---
 
