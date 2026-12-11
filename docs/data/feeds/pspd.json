@@ -1,8 +1,58 @@
 {
   "feed": "https://www.peoplepower21.org/feed",
-  "latest": "2026-12-04",
-  "span_days": 2,
+  "latest": "2026-12-11",
+  "span_days": 1,
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "[연속기고④] 공익제보자 주변인까지 겨냥한 무차별 보복소송이라는 ‘법적 폭력’을 멈춰야 할 때",
+      "url": "https://peoplepower21.org/whistleblower/2057821"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "[논평] 신뢰 잃은 한준호 후보자, 장관 자격 있나",
+      "url": "https://peoplepower21.org/government/2057815"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "[공지] 지속가능한 온라인 유통정책 토론회",
+      "url": "https://peoplepower21.org/stablelife/2057831"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "[공동성명] 병역거부자 두부(김민형) 유죄판결에 대한 시민사회 입",
+      "url": "https://peoplepower21.org/peace/%ed%8f%89%ed%99%94%ec%a0%95%ec%b1%85/2057829"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "시민과세계 49호 발간(2026년 하반기호)",
+      "url": "https://peoplepower21.org/research/2057770"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "[토론회 공지] 인공지능기본법과 노동·조세재정 정책 과제 모색 토론회 개최",
+      "url": "https://peoplepower21.org/publiclaw/2057790"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "[성명] 대법원은 이상민의 내란죄 유죄를 확정하라",
+      "url": "https://peoplepower21.org/government/2057776"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "[논평] 제대로 된 검증 없이 미국에 ‘묻지마 송금’ 해선 안 돼",
+      "url": "https://peoplepower21.org/solidarity/2057805"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "[논평] 대법원장 탄핵안 가결, 자초했지만 불행한 일",
+      "url": "https://peoplepower21.org/judiciary/2057808"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "[공동성명] 지방재정 정상화, 논의를 넘어 이행으로",
+      "url": "https://peoplepower21.org/tax/2057841"
+    },
     {
       "date": "2026-12-04",
       "title": "[모집] 청년공익활동가학교 31기☘️ “각자도생이 정답은 아니잖아”",
@@ -202,59 +252,9 @@
       "date": "2026-11-12",
       "title": "[기자회견] 22대 국회는 차별금지/평등법 조속히 제정하라",
       "url": "https://peoplepower21.org/solidarity/2056393"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "[논평] 형사소송법 개정해 내란 판결문 실명본 공개해야",
-      "url": "https://peoplepower21.org/government/2055441"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "정기국회에서 보복소송 금지, 책임감면 의무화 등 공익신고자 보호법 개정안 처리돼야",
-      "url": "https://peoplepower21.org/whistleblower/2055397"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "[월간 브리핑] 10월의 참여연대 총정리 ⚡️",
-      "url": "https://peoplepower21.org/pspd/2055438"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "[성명] 예술 창작물에 대한 저열한 정치공세를 멈춰라",
-      "url": "https://peoplepower21.org/publiclaw/2055391"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "[기자회견] 공짜노동 강요하는 쿠팡 택배 계약서, 공정위에 불공정약관 심사 청구!",
-      "url": "https://peoplepower21.org/stablelife/2055352"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "[기자간담회] 개인정보 피해 회복 절차의 문제점 및 개선방향 제안",
-      "url": "https://peoplepower21.org/economy/2055277"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "[공지] ‘금지AI’ 규제 마련 위한 인공지능기본법 개정 토론회",
-      "url": "https://peoplepower21.org/publiclaw/2055319"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "[4주기] 10.29 이태원 참사 4주기 기억식 개최",
-      "url": "https://peoplepower21.org/solidarity/2055395"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "2027년 보건복지 예산안 총정리 : 8개 분야 한눈에 보기",
-      "url": "https://peoplepower21.org/welfare/2055342"
-    },
-    {
-      "date": "2026-10-23",
-      "title": "[종합] 10.29 이태원 참사 4주기 추모행사",
-      "url": "https://peoplepower21.org/solidarity/2030320"
     }
   ],
   "fetch": {
-    "etag": "\"354dfed2f3d04a97ccb1a6d279c161d8\""
+    "etag": "\"269be9edf7ec71d2e5c468b1fe9a0095-gzip\""
   }
 }

@@ -1,8 +1,31 @@
 {
   "feed": "https://www.ettemedia.com/feed",
-  "latest": "2026-12-03",
-  "span_days": 13,
+  "latest": "2026-12-08",
+  "span_days": 15,
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "Attack dog or absent: News Corp tactics towards Grace Tame in numbers",
+      "url": "https://www.ettemedia.com/attack-dog-or-absent-news-corp-tactics-towards-grace-tame-in-numbers/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "The First Nations journalist driving change from the inside",
+      "url": "https://www.ettemedia.com/the-first-nations-journalist-driving-change-from-the-inside/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "JONATHAN HOLMES: The role of Media Watch, diversity v objectivity and why Gaza is ‘highly contested’",
+      "url": "https://www.ettemedia.com/yt-video-qlyvrtghri4/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Ettention Please: Stories you might have missed this week",
+      "url": "https://www.ettemedia.com/ettention-please-stories-you-might-have-missed-this-week-5-dec/"
+    },
     {
       "date": "2026-12-03",
       "title": "The Internette: November’s online dramas and the deeper issues behind them",
@@ -294,32 +317,9 @@
       "signals": [
         "legal or legislative"
       ]
-    },
-    {
-      "date": "2026-10-03",
-      "title": "Ettention Please: the stories you might have missed this week",
-      "url": "https://www.ettemedia.com/ettention-please-the-stories-you-might-have-missed-this-week-oct-3/"
-    },
-    {
-      "date": "2026-10-01",
-      "title": "\"Orange Brick Wall”: The regional journalists getting shut out by One Nation",
-      "url": "https://www.ettemedia.com/orange-brick-wall-the-regional-journalists-getting-shut-out-by-one-nation/"
-    },
-    {
-      "date": "2026-09-30",
-      "title": "EXCLUSIVE: ABC 7.30’s interview bias unpacked",
-      "url": "https://www.ettemedia.com/podcast-exclusive-abc-730s-interview-bias-exposed-and-explained-6abb22aacaf81e3c24e45a9c/",
-      "routine": [
-        "podcast or video episode"
-      ]
-    },
-    {
-      "date": "2026-09-29",
-      "title": "War of words: How ABC 7.30’s interview approach differs widely by conflict",
-      "url": "https://www.ettemedia.com/war-of-words-how-abc-7-30s-interview-approach-differs-widely-by-conflict/"
     }
   ],
   "fetch": {
-    "etag": "W/\"1892d-1+SShsCf09joJePS8HigZGdRB/8\""
+    "etag": "W/\"1867e-yZSB3vfUtnhwxHX8k9ZiCdxJDTs\""
   }
 }

@@ -22,6 +22,7 @@ location:
   longitude: -46.6333
   name: São Paulo, Brazil
   precision: city
+rss_feed: https://www.institutoupdate.org.br/feed
 events:
 - date: '2018-01-01'
   title: Founded in São Paulo as a regional platform for political innovation and
@@ -66,10 +67,10 @@ activity:
     url: https://www.institutoupdate.org.br
     checked: 2026-09-17
   rss:
-    checked: 2026-10-02
-    date: 2026-08-09
+    date: 2026-12-11
     note: RSS feed active
     url: https://www.institutoupdate.org.br/feed
+    checked: 2026-12-11
 last_checked: '2026-09-17'
 ---
 

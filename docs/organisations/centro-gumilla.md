@@ -50,10 +50,11 @@ activity:
     url: https://gumilla.org
     checked: 2026-09-26
   rss:
-    date: 2026-12-01
-    note: 'Latest post: Las necesarias reconciliaciones que están en proceso en Venezuela'
-    url: https://gumilla.org/las-necesarias-reconciliaciones-que-estan-en-proceso-en-venezuela-2/
-    checked: 2026-12-04
+    date: 2026-12-09
+    note: 'Latest post: ¿Qué significa hoy la excelencia en comunicación? La Escuela
+      de Comunicación Soc'
+    url: https://gumilla.org/que-significa-hoy-la-excelencia-en-comunicacion-la-escuela-de-comunicacion-social-de-la-ucab-cumple-65-anos/
+    checked: 2026-12-11
 last_checked: '2026-09-26'
 ---
 

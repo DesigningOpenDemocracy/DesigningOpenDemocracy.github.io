@@ -56,11 +56,11 @@ activity:
     url: https://www.ettemedia.com/
     checked: 2026-09-16
   rss:
-    date: 2026-12-03
-    note: 'Latest post: The Internette: November’s online dramas and the deeper issues
-      behind them'
-    url: https://www.ettemedia.com/the-internette-november-online-drama-lance-oppenheim-taylor-swift-katseye-gta-6/
-    checked: 2026-12-04
+    date: 2026-12-08
+    note: 'Latest post: Attack dog or absent: News Corp tactics towards Grace Tame
+      in numbers'
+    url: https://www.ettemedia.com/attack-dog-or-absent-news-corp-tactics-towards-grace-tame-in-numbers/
+    checked: 2026-12-11
 last_checked: '2026-09-16'
 contributors:
 - BrianKhuu

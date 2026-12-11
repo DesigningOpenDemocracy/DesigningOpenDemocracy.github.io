@@ -141,7 +141,7 @@ activity:
     date: 2026-12-02
     note: Latest news page scraped
     url: https://www.democracy-international.org/news
-    checked: 2026-12-04
+    checked: 2026-12-11
 last_checked: '2026-09-28'
 ---
 

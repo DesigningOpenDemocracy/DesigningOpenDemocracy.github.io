@@ -72,10 +72,10 @@ activity:
     url: https://chinademocrats.org/en
     checked: 2026-09-28
   rss:
-    date: 2026-12-04
-    note: 'Latest post: 独裁者有 AI，异见者怎么办？——格莱德斯坦：开放权重模型关乎自由'
-    url: https://chinademocrats.org/?p=8100
-    checked: 2026-12-04
+    date: 2026-12-06
+    note: 'Latest post: 黎安友评《中国为什么需要民主》'
+    url: https://chinademocrats.org/?p=8131
+    checked: 2026-12-11
 last_checked: '2026-09-28'
 ---
 

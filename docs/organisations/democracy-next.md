@@ -63,10 +63,10 @@ activity:
     url: https://www.demnext.org
     checked: 2026-09-21
   scrape:
-    date: 2026-06-24
+    date: 2026-12-06
     note: Latest news page scraped
     url: https://www.demnext.org/news
-    checked: 2026-12-04
+    checked: 2026-12-11
   sitemap:
     date: 2026-11-20
     note: Page last modified (from sitemap)

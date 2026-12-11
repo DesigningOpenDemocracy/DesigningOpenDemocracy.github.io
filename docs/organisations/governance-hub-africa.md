@@ -55,7 +55,7 @@ activity:
     url: https://governancehubafrica.org
     checked: 2026-09-17
   rss:
-    checked: 2026-10-02
+    checked: 2026-12-11
     note: No feed found
 last_checked: '2026-09-17'
 ---

@@ -59,10 +59,11 @@ activity:
     url: https://fairvote.org/alaska-approves-ranked-choice-voting-for-third-time-in-a-row/
     checked: 2026-11-20
   rss:
-    date: 2026-12-01
-    note: 'Latest post: Plurality wins in the 2026 midterms'
-    url: https://fairvote.org/plurality-wins-in-the-2026-midterms/
-    checked: 2026-12-04
+    date: 2026-12-11
+    note: 'Latest post: Analysis: Ranked choice voting fosters more voter voice in
+      Multnomah County and '
+    url: https://fairvote.org/analysis-rcv-fosters-more-voter-voice-in-multnomah-county-and-portland-or/
+    checked: 2026-12-11
 last_checked: '2026-11-20'
 ---
 

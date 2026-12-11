@@ -58,10 +58,10 @@ activity:
     url: https://www.peoplepower21.org
     checked: 2026-09-19
   rss:
-    date: 2026-12-04
-    note: 'Latest post: [모집] 청년공익활동가학교 31기☘️ “각자도생이 정답은 아니잖아”'
-    url: https://peoplepower21.org/youth/2056773
-    checked: 2026-12-04
+    date: 2026-12-11
+    note: 'Latest post: [공지] 지속가능한 온라인 유통정책 토론회'
+    url: https://peoplepower21.org/stablelife/2057831
+    checked: 2026-12-11
 last_checked: '2026-09-19'
 ---
 

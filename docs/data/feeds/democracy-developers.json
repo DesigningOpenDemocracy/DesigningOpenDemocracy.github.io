@@ -1,0 +1,21 @@
+{
+  "feed": "https://democracydevelopers.org.au/feed/",
+  "latest": "2026-09-21",
+  "span_days": 600,
+  "items": [
+    {
+      "date": "2026-09-21",
+      "title": "Learn about Australian elections",
+      "url": "https://democracydevelopers.org.au/2026/09/21/learn-about-australian-elections/"
+    },
+    {
+      "date": "2026-08-13",
+      "title": "Find and contact your representatives",
+      "url": "https://democracydevelopers.org.au/2026/08/13/find-and-contact-mps/"
+    }
+  ],
+  "fetch": {
+    "etag": "\"c2133e8593d6f0d426303dd29b1aaf29-gzip\"",
+    "last_modified": "Wed, 23 Sep 2026 04:53:49 GMT"
+  }
+}

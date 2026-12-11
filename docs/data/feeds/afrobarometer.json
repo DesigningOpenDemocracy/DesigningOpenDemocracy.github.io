@@ -1,8 +1,59 @@
 {
   "feed": "https://www.afrobarometer.org/feed",
-  "latest": "2026-12-03",
+  "latest": "2026-12-11",
   "span_days": 8,
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "Zimbabweans back gender-equality legislation for the workplace, latest Afrobarometer data reveals",
+      "url": "https://www.afrobarometer.org/articles/zimbabweans-back-gender-equality-legislation-for-the-workplace-latest-afrobarometer-data-reveals/",
+      "signals": [
+        "legal or legislative"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Majority of Kenyans dissatisfied with the way their democracy is functioning, concerned that it is under threat",
+      "url": "https://www.afrobarometer.org/articles/majority-of-kenyans-dissatisfied-with-the-way-their-democracy-is-functioning-concerned-that-it-is-under-threat/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Les Gabonais citent l’imposition de peines sévères comme la stratégie la plus efficace contre la toxicomanie",
+      "url": "https://www.afrobarometer.org/articles/les-gabonais-citent-limposition-de-peines-severes-comme-la-strategie-la-plus-efficace-contre-la-toxicomanie/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Afrobarometer, SAPNAC partner to strengthen parliamentary action against corruption",
+      "url": "https://www.afrobarometer.org/articles/afrobarometer-sapnac-partner-to-strengthen-parliamentary-action-against-corruption/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Afrobarometer et SAPNAC s’associent pour renforcer l’action parlementaire contre la corruption",
+      "url": "https://www.afrobarometer.org/articles/afrobarometer-et-sapnac-sassocient-pour-renforcer-laction-parlementaire-contre-la-corruption/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Journée internationale de lutte contre la corruption :  La corruption dans les services publics progresse en Afrique  et frappe plus les pauvres, les jeunes et les hommes",
+      "url": "https://www.afrobarometer.org/articles/journee-internationale-de-lutte-contre-la-corruption-la-corruption-dans-les-services-publics-progresse-en-afrique-et-frappe-plus-les-pauvres-les-jeunes-et-les-hommes/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "International Anti-Corruption Day: Bribery in public services increases, hits poor, young, and male Africans hardest",
+      "url": "https://www.afrobarometer.org/articles/international-anti-corruption-day-bribery-in-public-services-increases-hits-poor-young-and-male-africans-hardest/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "AB Update November 2026",
+      "url": "https://www.afrobarometer.org/articles/ab-update-november-2026/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Zimbabweans call for earlier and clearer warnings to cope with extreme weather events, new Afrobarometer study shows",
+      "url": "https://www.afrobarometer.org/articles/zimbabweans-call-for-earlier-and-clearer-warnings-to-cope-with-extreme-weather-events-new-afrobarometer-study-shows/",
+      "signals": [
+        "publication"
+      ]
+    },
     {
       "date": "2026-12-03",
       "title": "Fewer Malawians believe corruption is increasing, but most fear retaliation if they report it, new Afrobarometer survey reveals",
@@ -255,6 +306,6 @@
     }
   ],
   "fetch": {
-    "last_modified": "Fri, 04 Dec 2026 12:14:10 GMT"
+    "last_modified": "Fri, 11 Dec 2026 11:52:56 GMT"
   }
 }

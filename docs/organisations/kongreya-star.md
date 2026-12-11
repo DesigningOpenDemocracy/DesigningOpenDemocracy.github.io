@@ -56,11 +56,10 @@ activity:
     url: https://kongra-star.org/eng/
     checked: 2026-09-21
   rss:
-    date: 2026-12-02
-    note: 'Latest post: Kongra Star û Xwendekarên Zanîngeha Kobanê li dijî tundiyê
-      daxuyaniyek dan'
-    url: https://kongra-star.org/?p=35124
-    checked: 2026-12-04
+    date: 2026-12-10
+    note: 'Latest post: Li Qamişloyê pêşangeha destkariyan piştî 2 rojan bi dawî bû'
+    url: https://kongra-star.org/?p=35146
+    checked: 2026-12-11
 last_checked: '2026-09-21'
 ---
 

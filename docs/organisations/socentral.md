@@ -59,10 +59,10 @@ activity:
     url: https://www.socentral.no
     checked: 2026-09-19
   sitemap:
-    date: 2026-10-19
+    date: 2026-12-08
     note: Page last modified (from sitemap)
     url: https://www.socentral.no/sitemap.xml
-    checked: 2026-11-27
+    checked: 2026-12-11
 last_checked: '2026-09-19'
 ---
 

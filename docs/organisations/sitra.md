@@ -57,11 +57,11 @@ activity:
     url: https://www.sitra.fi/en/
     checked: 2026-09-19
   rss:
-    date: 2026-12-03
-    note: 'Latest post: Väestöpolitiikan asiantuntijat: Suomen on yhtä aikaa vaikutettava,
-      varauduttava '
-    url: https://www.sitra.fi/uutiset/vaestopolitiikan-asiantuntijat-suomen-on-yhta-aikaa-vaikutettava-varauduttava-ja-sopeuduttava/
-    checked: 2026-12-04
+    date: 2026-12-09
+    note: 'Latest post: Hyvinvointialue voi menettää rahaa, jos asukkaat pidetään
+      terveinä – rahoitusmal'
+    url: https://www.sitra.fi/uutiset/hyvinvointialue-voi-nykyisellaan-menettaa-rahaa-jos-asukkaat-pidetaan-terveina-rahoitusmalliin-11-muutosehdotusta/
+    checked: 2026-12-11
 last_checked: '2026-09-19'
 ---
 

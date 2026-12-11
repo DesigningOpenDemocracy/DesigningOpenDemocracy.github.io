@@ -1,8 +1,18 @@
 {
   "feed": "https://fairvote.org/feed",
-  "latest": "2026-12-01",
-  "span_days": 13,
+  "latest": "2026-12-11",
+  "span_days": 23,
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "Analysis: Ranked choice voting fosters more voter voice in Multnomah County and Portland, OR",
+      "url": "https://fairvote.org/analysis-rcv-fosters-more-voter-voice-in-multnomah-county-and-portland-or/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "2026 ranked choice voting elections break voter turnout records",
+      "url": "https://fairvote.org/2026-ranked-choice-voting-elections-break-voter-turnout-records/"
+    },
     {
       "date": "2026-12-01",
       "title": "Plurality wins in the 2026 midterms",
@@ -59,11 +69,6 @@
       "signals": [
         "publication"
       ]
-    },
-    {
-      "date": "2026-11-16",
-      "title": "Analysis: Ranked choice voting fosters more voter voice in Multnomah County and Portland, OR",
-      "url": "https://fairvote.org/analysis-rcv-fosters-more-voter-voice-in-multnomah-county-and-portland-or/"
     },
     {
       "date": "2026-11-14",
@@ -216,7 +221,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"b764919a79fde4e1f81a455f154da8f4\"",
-    "last_modified": "Thu, 03 Dec 2026 22:02:13 GMT"
+    "etag": "W/\"69dbcccd66bb009b5389c4fef9215427\"",
+    "last_modified": "Fri, 11 Dec 2026 16:38:24 GMT"
   }
 }

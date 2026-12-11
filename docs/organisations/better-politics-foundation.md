@@ -26,10 +26,10 @@ activity:
       current as of September 2026
     url: https://www.betterpolitics.foundation/
   sitemap:
-    date: 2026-11-26
+    date: 2026-12-01
     note: Page last modified (from sitemap)
     url: https://www.betterpolitics.foundation/sitemap.xml
-    checked: 2026-11-27
+    checked: 2026-12-11
 last_checked: '2026-09-16'
 ---
 

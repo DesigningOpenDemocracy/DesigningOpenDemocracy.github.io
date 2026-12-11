@@ -72,6 +72,11 @@ activity:
     note: Site live; latest project post 21 Sep 2026 (Learn about Australian elections)
     url: https://democracydevelopers.org.au
     checked: 2026-12-09
+  rss:
+    date: 2026-09-21
+    note: 'Latest post: Learn about Australian elections'
+    url: https://democracydevelopers.org.au/2026/09/21/learn-about-australian-elections/
+    checked: 2026-12-11
 last_checked: '2026-12-09'
 ---
 

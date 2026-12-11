@@ -1,8 +1,13 @@
 {
   "feed": "https://gumilla.org/feed",
-  "latest": "2026-12-01",
-  "span_days": 29,
+  "latest": "2026-12-09",
+  "span_days": 36,
   "items": [
+    {
+      "date": "2026-12-09",
+      "title": "¿Qué significa hoy la excelencia en comunicación? La Escuela de Comunicación Social de la UCAB cumple 65 años",
+      "url": "https://gumilla.org/que-significa-hoy-la-excelencia-en-comunicacion-la-escuela-de-comunicacion-social-de-la-ucab-cumple-65-anos/"
+    },
     {
       "date": "2026-12-01",
       "title": "Las necesarias reconciliaciones que están en proceso en Venezuela",
@@ -15,13 +20,18 @@
     },
     {
       "date": "2026-11-30",
-      "title": "Centro Gumilla participa en jornada de formación para el fortalecimiento de la acción comunitaria en Maracaibo",
-      "url": "https://gumilla.org/centro-gumilla-participa-en-jornada-de-formacion-para-el-fortalecimiento-de-la-accion-comunitaria-en-maracaibo/"
-    },
-    {
-      "date": "2026-11-30",
       "title": "Centro Gumilla fortalece el liderazgo comunitario y la corresponsabilidad ciudadana en Maracaibo",
       "url": "https://gumilla.org/centro-gumilla-fortalece-el-liderazgo-comunitario-y-la-corresponsabilidad-ciudadana-en-maracaibo/"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Crónicas desde la catástrofe, el libro que reúne las voces de quienes vivieron los sismos del 24 de junio",
+      "url": "https://gumilla.org/cronicas-desde-la-catastrofe-el-libro-que-reune-las-voces-de-quienes-vivieron-los-sismos-del-24-de-junio/"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Centro Gumilla participa en jornada de formación para el fortalecimiento de la acción comunitaria en Maracaibo",
+      "url": "https://gumilla.org/centro-gumilla-participa-en-jornada-de-formacion-para-el-fortalecimiento-de-la-accion-comunitaria-en-maracaibo/"
     },
     {
       "date": "2026-11-18",
@@ -155,11 +165,6 @@
       "date": "2026-06-26",
       "title": "CEV convoca Jornada Nacional de Oración y activa red de solidaridad tras los terremotos en Venezuela",
       "url": "https://gumilla.org/cev-activa-red-de-solidaridad-tras-terremotos/"
-    },
-    {
-      "date": "2026-06-08",
-      "title": "RASI llama a fortalecer la democratización y la institucionalidad para la paz en Venezuela",
-      "url": "https://gumilla.org/rasi-llama-a-fortalecer-la-democratizacion-y-la-institucionalidad-para-la-paz-en-venezuela/"
     }
   ]
 }

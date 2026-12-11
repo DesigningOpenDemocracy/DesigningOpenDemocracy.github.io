@@ -80,7 +80,7 @@ activity:
     date: 2026-11-30
     note: Latest news page scraped
     url: https://www.crossroadsconversation.com.au/events
-    checked: 2026-12-04
+    checked: 2026-12-11
   sitemap:
     date: 2026-11-08
     note: Page last modified (from sitemap)

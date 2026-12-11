@@ -66,10 +66,10 @@ activity:
     url: https://en.idi.org.il
     checked: 2026-09-28
   sitemap:
-    date: 2026-11-27
+    date: 2026-12-11
     note: Page last modified (from sitemap)
     url: https://www.idi.org.il/sitemap.xml
-    checked: 2026-11-27
+    checked: 2026-12-11
 last_checked: '2026-09-28'
 ---
 

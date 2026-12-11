@@ -62,11 +62,11 @@ activity:
     url: https://www.afrobarometer.org
     checked: 2026-09-19
   rss:
-    date: 2026-12-03
-    note: 'Latest post: Fewer Malawians believe corruption is increasing, but most
-      fear retaliation if t'
-    url: https://www.afrobarometer.org/articles/fewer-malawians-believe-corruption-is-increasing-but-most-fear-retaliation-if-they-report-it-new-afrobarometer-survey-reveals/
-    checked: 2026-12-04
+    date: 2026-12-11
+    note: 'Latest post: Les Gabonais citent l’imposition de peines sévères comme la
+      stratégie la plus ef'
+    url: https://www.afrobarometer.org/articles/les-gabonais-citent-limposition-de-peines-severes-comme-la-strategie-la-plus-efficace-contre-la-toxicomanie/
+    checked: 2026-12-11
 last_checked: '2026-09-19'
 ---
 

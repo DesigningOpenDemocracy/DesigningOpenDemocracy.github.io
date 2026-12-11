@@ -59,6 +59,9 @@ activity:
       National Congress (May 2026) and ongoing disaster-relief coordination.
     url: https://mattran.org.vn
     checked: 2026-09-15
+  rss:
+    note: No feed found
+    checked: 2026-12-11
   sitemap:
     date: 2026-10-02
     note: Page last modified (from sitemap)

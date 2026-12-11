@@ -1,8 +1,33 @@
 {
   "feed": "https://kongra-star.org/?feed=rss2",
-  "latest": "2026-12-02",
-  "span_days": 7,
+  "latest": "2026-12-10",
+  "span_days": 14,
   "items": [
+    {
+      "date": "2026-12-10",
+      "title": "Li Qamişloyê pêşangeha destkariyan piştî 2 rojan bi dawî bû",
+      "url": "https://kongra-star.org/?p=35146"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Kongra Star: Misogerkirina mafên zimanê kurdî erk û berpirsyariyeke civakî û neteweyî ye",
+      "url": "https://kongra-star.org/?p=35140"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Di serdema kapîtalîzmê de nûjenbûna Çanda Satî",
+      "url": "https://kongra-star.org/?p=35137"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Em ê qet rê nedin kes kerameta me binpê bike",
+      "url": "https://kongra-star.org/?p=35133"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Dayika Şemsa bi ruhê xwe yê welatparêz ji bo şoreşê bû xwedî kedeke pir mezin",
+      "url": "https://kongra-star.org/?p=35130"
+    },
     {
       "date": "2026-12-02",
       "title": "Kongra Star û Xwendekarên Zanîngeha Kobanê li dijî tundiyê daxuyaniyek dan",
@@ -227,35 +252,10 @@
       "date": "2026-10-22",
       "title": "Saziya Xizmetên Civakî û Pêşxistina Jinan “Na ji fişeka bêserûber re” amadekariya kampanya",
       "url": "https://kongra-star.org/?p=34006"
-    },
-    {
-      "date": "2026-10-22",
-      "title": "Nazdar Derwê:ji bo bi serxistina pêvajoya aşitiyê, divê herkes bi baldarî tevbigere",
-      "url": "https://kongra-star.org/?p=34009"
-    },
-    {
-      "date": "2026-10-21",
-      "title": "Li bajarê Kobanê 69 şehîdên HPG Û YJA STARê hatin bi bîranîn",
-      "url": "https://kongra-star.org/?p=34004"
-    },
-    {
-      "date": "2026-10-20",
-      "title": "Kongra Star 34emîn salvegera şehadeta fermandare Bêrîtan bi bîr anî",
-      "url": "https://kongra-star.org/?p=33975"
-    },
-    {
-      "date": "2026-10-19",
-      "title": "Kongra Star daxwaza avakirina komîteyek serbixwe ya ji bo Werîşe Muradî kir",
-      "url": "https://kongra-star.org/?p=33971"
-    },
-    {
-      "date": "2026-10-18",
-      "title": "Kongra Star li bajarê Amûdê destdirêjî li goristana Şehîdan hatiye kirin şermezar kir.",
-      "url": "https://kongra-star.org/?p=33930"
     }
   ],
   "fetch": {
-    "etag": "W/\"41d4e7caf9dacdb7bf8b607409323c0a\"",
-    "last_modified": "Wed, 02 Dec 2026 18:07:33 GMT"
+    "etag": "W/\"9bb8058d2ea1e7e0b344a7d9b3cc3c35\"",
+    "last_modified": "Thu, 10 Dec 2026 15:28:11 GMT"
   }
 }

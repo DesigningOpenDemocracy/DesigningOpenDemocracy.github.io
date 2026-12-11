@@ -1,8 +1,23 @@
 {
   "feed": "https://www.sitra.fi/feed",
-  "latest": "2026-12-03",
-  "span_days": 21,
+  "latest": "2026-12-09",
+  "span_days": 22,
   "items": [
+    {
+      "date": "2026-12-09",
+      "title": "Hyvinvointialue voi menettää rahaa, jos asukkaat pidetään terveinä – rahoitusmalliin 11 muutosehdotusta",
+      "url": "https://www.sitra.fi/uutiset/hyvinvointialue-voi-nykyisellaan-menettaa-rahaa-jos-asukkaat-pidetaan-terveina-rahoitusmalliin-11-muutosehdotusta/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Pienistä asioista ei kannata kiistellä, mutta isoja on syytä puntaroida",
+      "url": "https://www.sitra.fi/artikkelit/pienista-asioista-ei-kannata-kiistella-mutta-isoja-on-syyta-puntaroida/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Sitran lausunto valtioneuvoston tulevaisuusselonteon toisesta osasta: Nuoret tulevaisuuden tekijöinä",
+      "url": "https://www.sitra.fi/artikkelit/sitran-lausunto-valtioneuvoston-tulevaisuusselonteon-toisesta-osasta-nuoret-tulevaisuuden-tekijoina/"
+    },
     {
       "date": "2026-12-03",
       "title": "Väestöpolitiikan asiantuntijat: Suomen on yhtä aikaa vaikutettava, varauduttava ja sopeuduttava",
@@ -237,25 +252,10 @@
       "date": "2026-09-24",
       "title": "Fyysinen tekoäly avaa uusia mahdollisuuksia Suomen teollisuudelle – kansalliset toimijat yhdistävät voimansa",
       "url": "https://www.sitra.fi/uutiset/fyysinen-tekoaly-avaa-uusia-mahdollisuuksia-suomen-teollisuudelle-kansalliset-toimijat-yhdistavat-voimansa/"
-    },
-    {
-      "date": "2026-09-23",
-      "title": "Tekoäly siirtyy koneisiin ja tehtaille – mitä se tarkoittaa Suomelle?",
-      "url": "https://www.sitra.fi/blogit/tekoaly-siirtyy-koneisiin-ja-tehtaille-mita-se-tarkoittaa-suomelle/"
-    },
-    {
-      "date": "2026-09-23",
-      "title": "Sitra järjestää keväällä 2027 kaksi tulevaisuuskoulutusta nuorille – haku on auki 1.10.–26.10.",
-      "url": "https://www.sitra.fi/uutiset/sitra-jarjestaa-kevaalla-2027-kaksi-tulevaisuuskoulutusta-nuorille-haku-on-auki-1-10-26-10/"
-    },
-    {
-      "date": "2026-09-18",
-      "title": "Sitran lausunto tulevaisuusvaliokunnan mietintöjen ponsista ja niiden tukemisesta",
-      "url": "https://www.sitra.fi/artikkelit/sitran-lausunto-tulevaisuusvaliokunnan-ponsista/"
     }
   ],
   "fetch": {
-    "etag": "\"da234768edcfd2517917c20cd1f9a137\"",
-    "last_modified": "Fri, 04 Dec 2026 11:00:19 GMT"
+    "etag": "\"5a0206d35e500b6d5edcf63100c3ae7b\"",
+    "last_modified": "Fri, 11 Dec 2026 02:01:04 GMT"
   }
 }
