@@ -21,7 +21,7 @@ location:
   longitude: 144.9631
   name: Melbourne, Australia
   precision: city
-rss_feed: https://folio.org.au/events/RSS
+rss_feed: https://www.folio.org.au/events/RSS
 events:
 - date: 2022-10-19
   title: Public integrity, trust and democracy
@@ -91,18 +91,51 @@ events:
   notable_reason: Global dialogue marking International Day of Democracy
   kind: gathering
   location: Virtual
+- date: 2026-11-04
+  title: Victoria Votes — how might we keep our young people and communities safe
+    from crime?
+  url: https://www.folio.org.au/event-6891735
+  quote: Crime has emerged as one of the defining issues of the 2026 Victorian state
+    election.
+  proof_level: high
+  url_checked: '2026-12-12'
+  time: '18:00'
+  end_time: '19:30'
+  kind: gathering
+  location: Virtual
+- date: 2026-11-25
+  title: Victoria Votes — how might we pay down our debt without sacrificing our future?
+  url: https://www.folio.org.au/event-6916932
+  quote: Debt has become one of the defining issues of the 2026 Victorian state election.
+  proof_level: high
+  url_checked: '2026-12-12'
+  time: '18:00'
+  end_time: '20:30'
+  kind: gathering
+  location: Sanders Place, Richmond VIC
+- date: 2026-12-12
+  title: End of Year Soirée
+  url: https://www.folio.org.au/event-6933034
+  quote: we'd love you to join our end of year celebration at Morris House on Saturday,
+    12 December 2026, from 2pm to 4pm.
+  proof_level: high
+  url_checked: '2026-12-12'
+  time: '14:00'
+  end_time: '16:00'
+  kind: gathering
+  location: Morris House, 120 Exhibition Street, Melbourne
 activity:
   manual:
     checked: 2026-08-09
     date: 2026-08-09
     note: 'Confirmed active via own website: past events list runs to 29 Jul 2026'
   dod:
-    date: 2026-09-19
-    note: Site back up (www.folio.org.au reachable; apex folio.org.au returned 503);
-      Sept 24 virtual event confirmed live with registration open
-    url: https://www.folio.org.au
-    checked: 2026-09-19
-last_checked: '2026-09-19'
+    date: 2026-12-12
+    note: Site reachable at www.folio.org.au; events page lists a 12 Dec 2026 End
+      of Year Soirée and two Victoria Votes conversations (4 and 25 Nov)
+    url: https://www.folio.org.au/events
+    checked: 2026-12-12
+last_checked: '2026-12-12'
 ---
 
 Folio Collective (trading as "Folio") is a Melbourne-based, member-supported forum that runs a recurring program of small-group public conversations — "Folio Conversations" — pairing diverse citizens with invited expert "Conversation Leaders" to discuss civic and democratic issues.[^home] Folio describes its purpose plainly: "Democracy evolves one conversation at a time. Let's have better conversations, more often."[^home] It positions itself as an independent, non-partisan, not-for-profit social enterprise that exists "to strengthen democracy through connected, citizen-led dialogue."[^event-state-of-nature]

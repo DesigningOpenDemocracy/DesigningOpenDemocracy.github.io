@@ -10342,12 +10342,12 @@
   "https://www.folio.org.au/event-4941291": {
     "archive_checked": "2026-12-04",
     "archive_url": "http://web.archive.org/web/20260821044733/https://www.folio.org.au/event-4941291",
-    "checked": "2026-12-04",
+    "checked": "2026-12-12",
     "document_sha256": "d5597fc74b49abbd5925d93ebcb56dd97d62762c50c3e579f3573558db0f46b8",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-12-04",
+        "checked": "2026-12-12",
         "context": {
           "prefix": "rs that the trust bubble has burst, with the Edelman survey revealing sharp declines in trust across the board. We are extremely fortunate to have",
           "sha256": "1df16e4aa765339cade7c5c150a36c5238dd0bdf91958ca7d409a27b54e6858a",
@@ -10362,12 +10362,12 @@
     "last_modified": null
   },
   "https://www.folio.org.au/event-5773784": {
-    "checked": "2026-09-16",
+    "checked": "2026-12-12",
     "document_sha256": "7f84c2c4503dcba9e4bde2bf95d7e4623e0c1ae3e9beb89b7bf080306b4902d1",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-09-16",
+        "checked": "2026-12-12",
         "context": {
           "prefix": "t Islander peoples. While the outcome is clear, what did the Voice Referendum reveal about our democratic institutions and culture?",
           "sha256": "5382a717ca1f49c3cfd26722588fe036be02e41d9083e4c1d69f69c792a7d8ca",
@@ -10385,12 +10385,12 @@
     "archive_checked": "2026-12-04",
     "archive_sha256": "d6bbecae611fec099aa5992a7c4933ff9992ebc03be527dae834bf87f3ccea37",
     "archive_url": "http://web.archive.org/web/20261115203211/https://www.folio.org.au/event-6840311",
-    "checked": "2026-12-04",
+    "checked": "2026-12-12",
     "document_sha256": "cf122bc7263ca851aa49d2ea5f37ce7e37273e2d8662772b2189c186fd58eb42",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-12-04",
+        "checked": "2026-12-12",
         "context": {
           "prefix": "e room. Should we be celebrating democracy today \u2014 flaws and all \u2014 or reimagining it for tomorrow? Or both? To help us explore these questions,",
           "sha256": "7878ac352a94997ec5c96c4d4bfff79593e1b83e78a62e62d1a40eb77fa7ebb7",
@@ -10495,6 +10495,66 @@
         },
         "id": "19faf3c5730ec747107c623d09aa7db35a5fd2cf1e8b263abe683dcb9819a27e",
         "quote": "we\u2019re joined by Lisa Witter and Josh Lerner, two leading democratic innovators",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://www.folio.org.au/event-6891735": {
+    "checked": "2026-12-12",
+    "document_sha256": "3d408b6d9db213f45286150fd14a1f6242d9759b655d109c3b94af088b6312a0",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-12",
+        "context": {
+          "prefix": "",
+          "sha256": "7d92cbe36ff21d3aee0452c17fc9e3f858bd25465a1d78991b4a270acfe755b5",
+          "suffix": "Polls consistently rank it among voters\u2019 top three concerns, alongside the cost of living. Youth crime in particular has been a recurring focus",
+          "text": "Crime has emerged as one of the defining issues of the 2026 Victorian state election."
+        },
+        "id": "7d92cbe36ff21d3aee0452c17fc9e3f858bd25465a1d78991b4a270acfe755b5",
+        "quote": "Crime has emerged as one of the defining issues of the 2026 Victorian state election.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://www.folio.org.au/event-6916932": {
+    "checked": "2026-12-12",
+    "document_sha256": "f776cfc29289512a1af44f5ca3977cd5fa06d5d5857dfe21710e369aef461770",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-12",
+        "context": {
+          "prefix": "",
+          "sha256": "be570075aec57f7e8ae3fd219f625c68ed02d17b1c588567de3e3996d1fd2527",
+          "suffix": "Victoria\u2019s finances are stretched. Over the past decade, net debt has climbed to $161 billion in 2025-26, more than New South Wales and Queensl",
+          "text": "Debt has become one of the defining issues of the 2026 Victorian state election."
+        },
+        "id": "be570075aec57f7e8ae3fd219f625c68ed02d17b1c588567de3e3996d1fd2527",
+        "quote": "Debt has become one of the defining issues of the 2026 Victorian state election.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://www.folio.org.au/event-6933034": {
+    "checked": "2026-12-12",
+    "document_sha256": "5d85ed844a58b460edddc320b417b3923eb96930bf54ea90ca05990321885a59",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-12",
+        "context": {
+          "prefix": "it helps people get used to one another' \u2014 Kwame Anthony Appiah Folio Collective is wrapping up another year of conversations that matter, and",
+          "sha256": "9f7938f1058c274942af39539b8b883e6c92b25379af5023bd166b70f109e875",
+          "suffix": "Pull up a chair and raise a glass to the year that was, with good company and even better conversation. We will also give you a taste of unAsse",
+          "text": "Folio Collective is wrapping up another year of conversations that matter, and we'd love you to join our end of year celebration at Morris House on Saturday, 12 December 2026, from 2pm to 4pm."
+        },
+        "id": "913a1265747dcf7af20da8defa48d48410e82c408ffb7b16d2fb2ec7b5a4913f",
+        "quote": "we'd love you to join our end of year celebration at Morris House on Saturday, 12 December 2026, from 2pm to 4pm.",
         "verified": true
       }
     ],
