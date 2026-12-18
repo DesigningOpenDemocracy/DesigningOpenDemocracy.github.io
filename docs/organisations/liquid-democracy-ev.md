@@ -60,10 +60,10 @@ activity:
     url: https://liqd.net/en/
     checked: 2026-09-14
   scrape:
-    date: 2026-11-06
+    date: 2026-12-17
     note: Latest news page scraped
     url: https://liqd.net/en/blog/
-    checked: 2026-12-11
+    checked: 2026-12-18
   sitemap:
     date: 2026-11-26
     note: Page last modified (from sitemap)

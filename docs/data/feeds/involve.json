@@ -1,8 +1,23 @@
 {
   "feed": "https://www.involve.org.uk/rss.xml",
-  "latest": "2026-10-07",
-  "span_days": 308,
+  "latest": "2026-11-25",
+  "span_days": 197,
   "items": [
+    {
+      "date": "2026-11-25",
+      "title": "What if people were involved in creating safety rules for AI?",
+      "url": "https://www.involve.org.uk/our-work/our-projects/what-if-people-were-involved-creating-safety-rules-ai"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "How can councils involve people in energy projects when time and budgets are tight?",
+      "url": "https://www.involve.org.uk/our-work/our-projects/how-can-councils-involve-people-energy-projects-when-time-and-budgets-are"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "How do communities rebuilt trust after civil unrest?",
+      "url": "https://www.involve.org.uk/our-work/our-projects/how-do-communities-rebuilt-trust-after-civil-unrest"
+    },
     {
       "date": "2026-10-07",
       "title": "UK public invited to send ideas to improve daily life",
@@ -19,7 +34,10 @@
     {
       "date": "2026-10-06",
       "title": "What if people came together to decide how money is distributed for their National Park?",
-      "url": "https://www.involve.org.uk/our-work/our-projects/what-if-people-came-together-decide-how-money-distributed-their-national-park"
+      "url": "https://www.involve.org.uk/our-work/our-projects/what-if-people-came-together-decide-how-money-distributed-their-national-park",
+      "signals": [
+        "funding"
+      ]
     },
     {
       "date": "2026-08-07",
@@ -41,7 +59,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"1795159463\"",
-    "last_modified": "Fri, 20 Nov 2026 07:24:23 GMT"
+    "etag": "W/\"1797455310\"",
+    "last_modified": "Wed, 16 Dec 2026 21:08:30 GMT"
   }
 }

@@ -62,11 +62,11 @@ activity:
     url: https://www.afrobarometer.org
     checked: 2026-09-19
   rss:
-    date: 2026-12-11
-    note: 'Latest post: Les Gabonais citent l’imposition de peines sévères comme la
-      stratégie la plus ef'
-    url: https://www.afrobarometer.org/articles/les-gabonais-citent-limposition-de-peines-severes-comme-la-strategie-la-plus-efficace-contre-la-toxicomanie/
-    checked: 2026-12-11
+    date: 2026-12-17
+    note: 'Latest post: La Chine et la France sont perçues par les Ivoiriens comme
+      les principaux modèle'
+    url: https://www.afrobarometer.org/articles/la-chine-et-la-france-sont-percues-par-les-ivoiriens-comme-les-principaux-modeles-de-developpement-de-la-cote-divoire/
+    checked: 2026-12-18
 last_checked: '2026-09-19'
 ---
 

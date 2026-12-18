@@ -52,10 +52,11 @@ activity:
     url: https://www.idea.int
     checked: 2026-09-20
   rss:
-    date: 2026-11-19
-    note: 'Latest post: %AutoEntityLabel: 14f825ef-f4fa-4633-a7ff-90a720f6e2c7%'
-    url: https://www.idea.int/node/162293
-    checked: 2026-11-20
+    date: 2026-12-15
+    note: 'Latest post: Digital Campaigning Resources in Asia and the Pacific: Pervasive
+      Use, Piecemeal '
+    url: https://www.idea.int/publications/catalogue/html/digital-campaigning-resources-asia-and-pacific-pervasive-use-piecemeal
+    checked: 2026-12-18
 last_checked: '2026-09-20'
 ---
 

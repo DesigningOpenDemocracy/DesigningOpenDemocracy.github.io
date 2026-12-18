@@ -23,6 +23,7 @@ location:
   longitude: 174.7762
   name: Wellington, New Zealand
   precision: city
+rss_feed: https://www.mcguinnessinstitute.org/feed
 events:
 - date: '2004-01-01'
   title: Founded by Wendy McGuinness as the Sustainable Future Institute
@@ -73,8 +74,10 @@ activity:
       not previously recorded, added to contact:.
     url: https://www.mcguinnessinstitute.org
   rss:
-    checked: 2026-10-02
-    note: No feed found
+    date: 2026-11-29
+    note: 'Latest post: Prime Minister’s summer reading list 2026/27'
+    url: https://www.mcguinnessinstitute.org/prime-ministers-summer-reading-list/prime-ministers-summer-reading-list-2026-27/
+    checked: 2026-12-18
 last_checked: '2026-09-17'
 ---
 

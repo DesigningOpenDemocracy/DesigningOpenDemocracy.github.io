@@ -56,11 +56,10 @@ activity:
     url: https://www.ettemedia.com/
     checked: 2026-09-16
   rss:
-    date: 2026-12-08
-    note: 'Latest post: Attack dog or absent: News Corp tactics towards Grace Tame
-      in numbers'
-    url: https://www.ettemedia.com/attack-dog-or-absent-news-corp-tactics-towards-grace-tame-in-numbers/
-    checked: 2026-12-11
+    date: 2026-12-17
+    note: 'Latest post: Bondi terror attack, one year on + 2026 the year of AI anxiety'
+    url: https://www.ettemedia.com/yt-video-ozh92fw5xx0/
+    checked: 2026-12-18
 last_checked: '2026-09-16'
 contributors:
 - BrianKhuu

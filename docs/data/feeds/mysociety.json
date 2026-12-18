@@ -1,8 +1,56 @@
 {
   "feed": "https://www.mysociety.org/feed",
-  "latest": "2026-11-19",
-  "span_days": 72,
+  "latest": "2026-12-16",
+  "span_days": 43,
   "items": [
+    {
+      "date": "2026-12-16",
+      "title": "Just Say No: Rolling Back on the Local Government Transparency Code",
+      "url": "https://www.mysociety.org/2026/12/16/just-say-no-rolling-back-on-the-local-government-transparency-code/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Delivering, defending and building the right to know: lessons from around the world",
+      "url": "https://www.mysociety.org/2026/12/03/delivering-defending-and-building-the-right-to-know-lessons-from-around-the-world/",
+      "routine": [
+        "event reminder"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "What’s missing from AI transparency?",
+      "url": "https://www.mysociety.org/2026/12/02/whats-missing-from-ai-transparency/",
+      "signals": [
+        "launch",
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Better transparency strengthens official audits",
+      "url": "https://www.mysociety.org/2026/12/02/better-transparency-strengthens-official-audits/",
+      "signals": [
+        "launch"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Looking to support democratic engagement and prevent democratic backsliding?",
+      "url": "https://www.mysociety.org/2026/12/01/looking-to-support-democratic-engagement-and-prevent-democratic-backsliding/",
+      "mentions": [
+        "Democracy Club"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Locating FixMyStreet reports by specific assets and reference numbers",
+      "url": "https://www.mysociety.org/2026/12/01/locating-fixmystreet-reports-by-specific-assets-and-reference-numbers/"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Is Artificial Intelligence undermining Freedom of Information?",
+      "url": "https://www.mysociety.org/2026/11/23/is-artificial-intelligence-undermining-freedom-of-information/"
+    },
     {
       "date": "2026-11-19",
       "title": "This FixMyStreet report really got things changed",
@@ -107,7 +155,7 @@
     }
   ],
   "fetch": {
-    "etag": "\"d16596c52b0182a5df2ed7957cbabe09\"",
-    "last_modified": "Thu, 19 Nov 2026 10:01:16 GMT"
+    "etag": "\"6da49b29d55c4a2e9d14a7a04fb5a182\"",
+    "last_modified": "Wed, 16 Dec 2026 16:04:45 GMT"
   }
 }

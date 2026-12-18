@@ -66,10 +66,10 @@ activity:
     url: https://consuldemocracy.org
     checked: 2026-09-19
   rss:
-    date: 2026-11-18
-    note: 'Latest post: Consul Meet-up: São Paulo'
-    url: https://consuldemocracy.org/2026/11/consul-meet-up-sao-paulo/
-    checked: 2026-11-20
+    date: 2026-11-23
+    note: 'Latest post: Feature Update: LLMs in Consul!'
+    url: https://consuldemocracy.org/2026/11/feature-update-llms-in-consul/
+    checked: 2026-12-18
 last_checked: '2026-09-19'
 ---
 

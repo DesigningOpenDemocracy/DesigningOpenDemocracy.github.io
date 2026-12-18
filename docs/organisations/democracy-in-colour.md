@@ -61,11 +61,11 @@ activity:
     url: https://democracyincolour.org
     checked: 2026-09-27
   rss:
-    date: 2026-10-20
-    note: 'Latest post: Democracy in Colour stands with Helen Haines MP, calls for
-      unity against violenc'
-    url: https://democracyincolour.org/democracy-in-colour-stands-with-helen-haines-mp-calls-for-unity-against-violence/
-    checked: 2026-11-20
+    date: 2026-12-09
+    note: 'Latest post: DeCo calls on the Federal Government to act with urgency following
+      First Nations'
+    url: https://democracyincolour.org/deco-calls-on-the-federal-government-to-act-with-urgency-following-first-nations-racism-inquiry/
+    checked: 2026-12-18
 last_checked: '2026-09-27'
 ---
 

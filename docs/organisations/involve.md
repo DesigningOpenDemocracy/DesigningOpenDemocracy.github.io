@@ -72,10 +72,11 @@ activity:
     url: https://www.involve.org.uk
     checked: 2026-09-19
   rss:
-    date: 2026-10-07
-    note: 'Latest post: UK public invited to send ideas to improve daily life'
-    url: https://www.involve.org.uk/news-opinion/news/uk-public-invited-send-ideas-improve-daily-life
-    checked: 2026-11-20
+    date: 2026-11-25
+    note: 'Latest post: What if people were involved in creating safety rules for
+      AI?'
+    url: https://www.involve.org.uk/our-work/our-projects/what-if-people-were-involved-creating-safety-rules-ai
+    checked: 2026-12-18
 last_checked: '2026-09-19'
 ---
 

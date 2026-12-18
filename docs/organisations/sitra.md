@@ -57,11 +57,11 @@ activity:
     url: https://www.sitra.fi/en/
     checked: 2026-09-19
   rss:
-    date: 2026-12-09
-    note: 'Latest post: Hyvinvointialue voi menettää rahaa, jos asukkaat pidetään
-      terveinä – rahoitusmal'
-    url: https://www.sitra.fi/uutiset/hyvinvointialue-voi-nykyisellaan-menettaa-rahaa-jos-asukkaat-pidetaan-terveina-rahoitusmalliin-11-muutosehdotusta/
-    checked: 2026-12-11
+    date: 2026-12-17
+    note: 'Latest post: Sitra nimitti kolme johtajaa: Olli Kärkkäinen ja Nora Elers
+      siirtyvät Sitraan, K'
+    url: https://www.sitra.fi/blog/2026/12/17/sitra-nimitti-kolme-johtajaa-olli-karkkainen-ja-nora-elers-siirtyvat-sitraan-kalle-nieminen-strategiajohtajaksi/
+    checked: 2026-12-18
 last_checked: '2026-09-19'
 ---
 

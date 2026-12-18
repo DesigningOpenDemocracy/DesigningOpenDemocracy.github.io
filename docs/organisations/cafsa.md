@@ -62,7 +62,7 @@ activity:
     date: 2026-10-27
     note: 'Latest post: CAfSA News no. 9  November 2026'
     url: https://cafsa.org.au/cafsa-news-no-9-november-2026/?utm_source=rss&utm_medium=rss&utm_campaign=cafsa-news-no-9-november-2026
-    checked: 2026-11-20
+    checked: 2026-12-18
 last_checked: '2026-09-26'
 ---
 

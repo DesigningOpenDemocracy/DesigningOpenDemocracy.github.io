@@ -1,8 +1,13 @@
 {
   "feed": "https://consuldemocracy.org/feed",
-  "latest": "2026-11-18",
-  "span_days": 223,
+  "latest": "2026-11-23",
+  "span_days": 215,
   "items": [
+    {
+      "date": "2026-11-23",
+      "title": "Feature Update: LLMs in Consul!",
+      "url": "https://consuldemocracy.org/2026/11/feature-update-llms-in-consul/"
+    },
     {
       "date": "2026-11-18",
       "title": "Consul Meet-up: São Paulo",
@@ -46,18 +51,10 @@
       "date": "2026-06-22",
       "title": "Made with Consul: Madrid",
       "url": "https://consuldemocracy.org/2026/06/made-with-consul-madrid/"
-    },
-    {
-      "date": "2026-06-10",
-      "title": "CONSUL wins WSIS Champion Award 2026",
-      "url": "https://consuldemocracy.org/2026/06/consul-wins-wsis-champion-award-2026/",
-      "signals": [
-        "award or recognition"
-      ]
     }
   ],
   "fetch": {
-    "etag": "W/\"1a7633bbe01671c19c547c5432a7b2e4\"",
-    "last_modified": "Wed, 18 Nov 2026 11:51:25 GMT"
+    "etag": "W/\"d10ddf4ddc94c4868889af477a7fbfdb\"",
+    "last_modified": "Mon, 14 Dec 2026 14:25:15 GMT"
   }
 }

@@ -58,10 +58,10 @@ activity:
     url: https://www.peoplepower21.org
     checked: 2026-09-19
   rss:
-    date: 2026-12-11
-    note: 'Latest post: [공지] 지속가능한 온라인 유통정책 토론회'
-    url: https://peoplepower21.org/stablelife/2057831
-    checked: 2026-12-11
+    date: 2026-12-18
+    note: 'Latest post: 대미 전략투자 2차 송금 중단 촉구 시민사회 기자회견 개최'
+    url: https://peoplepower21.org/solidarity/2058250
+    checked: 2026-12-18
 last_checked: '2026-09-19'
 ---
 

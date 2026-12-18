@@ -111,12 +111,12 @@ activity:
     date: 2026-09-29
     note: 'Latest post: News & Insights | McKinnon'
     url: https://mckinnon.co/insights
-    checked: 2026-12-11
+    checked: 2026-12-18
   sitemap:
-    date: 2026-11-27
+    date: 2026-12-17
     note: Page last modified (from sitemap)
     url: https://mckinnon.co/sitemap.xml
-    checked: 2026-11-27
+    checked: 2026-12-18
 last_checked: '2026-09-19'
 ---
 

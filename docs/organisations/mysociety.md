@@ -95,10 +95,11 @@ activity:
     url: https://www.mysociety.org
     checked: 2026-09-20
   rss:
-    date: 2026-11-19
-    note: 'Latest post: This FixMyStreet report really got things changed'
-    url: https://www.mysociety.org/2026/11/19/this-fixmystreet-report-really-got-things-changed/
-    checked: 2026-11-20
+    date: 2026-12-16
+    note: 'Latest post: Just Say No: Rolling Back on the Local Government Transparency
+      Code'
+    url: https://www.mysociety.org/2026/12/16/just-say-no-rolling-back-on-the-local-government-transparency-code/
+    checked: 2026-12-18
 last_checked: '2026-09-20'
 ---
 

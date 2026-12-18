@@ -64,7 +64,7 @@ activity:
     url: https://www.codeforaustralia.org
     checked: 2026-09-27
   sitemap:
-    checked: 2026-11-27
+    checked: 2026-12-18
     date: 2024-06-28
     note: Page last modified (from sitemap)
 last_checked: '2026-09-27'

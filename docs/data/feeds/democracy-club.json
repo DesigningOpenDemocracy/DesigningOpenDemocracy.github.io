@@ -1,8 +1,18 @@
 {
   "feed": "https://democracyclub.org.uk/blog/feed/",
-  "latest": "2026-10-15",
-  "span_days": 134,
+  "latest": "2026-12-16",
+  "span_days": 138,
   "items": [
+    {
+      "date": "2026-12-16",
+      "title": "Join our board in 2027",
+      "url": "https://democracyclub.org.uk/blog/2026/12/16/join-our-board-in-2027/"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "Removing unauthenticated access from our APIs",
+      "url": "https://democracyclub.org.uk/blog/2026/11/20/removing-unauthenticated-access-from-our-apis/"
+    },
     {
       "date": "2026-10-15",
       "title": "English council boundary reviews on WhoCanIVoteFor",
@@ -28,14 +38,9 @@
       "signals": [
         "publication"
       ]
-    },
-    {
-      "date": "2026-06-03",
-      "title": "2026 elections user feedback",
-      "url": "https://democracyclub.org.uk/blog/2026/06/03/2026-elections-user-feedback/"
     }
   ],
   "fetch": {
-    "last_modified": "Thu, 12 Nov 2026 11:28:03 GMT"
+    "last_modified": "Wed, 16 Dec 2026 14:57:23 GMT"
   }
 }

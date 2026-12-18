@@ -20,6 +20,7 @@ location:
   longitude: 151.2093
   name: Sydney, Australia
   precision: city
+rss_feed: https://www.lamestream.com.au/rss
 events:
 - date: '2025-04-27'
   title: Launched as an independent podcast/newsletter by journalists Osman Faruqi
@@ -56,6 +57,12 @@ activity:
       podcast/YouTube/RSS all active.
     url: https://www.lamestream.com.au/
     checked: 2026-09-16
+  rss:
+    date: 2026-12-18
+    note: 'Latest post: Royal Commission: Criticism of Israel not anti-Semitic, Jillian
+      Segal’s demands '
+    url: https://www.lamestream.com.au/royal-commission-criticism-of-israel-not-anti-semitic-jillian-segals-demands-rejected/
+    checked: 2026-12-18
   sitemap:
     date: 2026-11-27
     note: Page last modified (from sitemap)

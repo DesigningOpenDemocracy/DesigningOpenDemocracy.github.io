@@ -1,8 +1,58 @@
 {
   "feed": "https://kongra-star.org/?feed=rss2",
-  "latest": "2026-12-10",
-  "span_days": 14,
+  "latest": "2026-12-17",
+  "span_days": 4,
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "Kongra Star 163 hezar û 403 îmze komkirin",
+      "url": "https://kongra-star.org/?p=35441"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Destûrkirina zimanê Kurdî bingeha parastina nasname û mafên nifşên pêşerojê ye",
+      "url": "https://kongra-star.org/?p=35409"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Kampanyaya  daxwaza destûrîkirina zimanê kurdî qonaxa komkirina imzeyan bi dawî anî",
+      "url": "https://kongra-star.org/?p=35379"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "“Naskirin û destûrkirina zimanê kurdî mafekî rewa û bingehîn ê gelê kurd e”",
+      "url": "https://kongra-star.org/?p=35327"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Kongra Star: Divê dîlgirtiyên girtîgeha Efrînê werin berdan",
+      "url": "https://kongra-star.org/?p=35318"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Kongra Star kampanyaya îmzekirinê ji bo parastina zimanê Kurdî didomîne",
+      "url": "https://kongra-star.org/?p=35306"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Li Til Temirê kampanyaya imzeyan bo destûrîkirina zimanê Kurdî dest pê kir",
+      "url": "https://kongra-star.org/?p=35253"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Li Pêşangeha Pirtûkan nîqaşên li ser zimanê Kurdî di destûrê de",
+      "url": "https://kongra-star.org/?p=35303"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Li Dirbêsiyê bi meşeke girseyî daxwaza mafê xwe yê zimanê dayikê kirin",
+      "url": "https://kongra-star.org/?p=35270"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Kongra Star li Hesekê dewreyeke perwerdeyî ya 10 rojan li ser entegrasyona demokratîk destpêkir",
+      "url": "https://kongra-star.org/?p=35240"
+    },
     {
       "date": "2026-12-10",
       "title": "Li Qamişloyê pêşangeha destkariyan piştî 2 rojan bi dawî bû",
@@ -202,60 +252,10 @@
       "date": "2026-10-29",
       "title": "Jı Kongra Star ya bajarê Qamişlo li dijî madeyên hişbirê banga hişyariyê li civakê kir",
       "url": "https://kongra-star.org/?p=34222"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Bi pêşengiya jinan wê qonaxeke ji nû ve avakirinê pêkan be",
-      "url": "https://kongra-star.org/?p=34215"
-    },
-    {
-      "date": "2026-10-28",
-      "title": "Kongra Star a bajarê Qamişlo Konferansa xwe li darxist",
-      "url": "https://kongra-star.org/?p=34138"
-    },
-    {
-      "date": "2026-10-28",
-      "title": "Kongra Star a bajarê Dirbêsiyê xebatên 2 salan nirxandin",
-      "url": "https://kongra-star.org/?p=34174"
-    },
-    {
-      "date": "2026-10-27",
-      "title": "​Kongra Star êrişên li ser vegeriyayên Girê Spî şermezar kir",
-      "url": "https://kongra-star.org/?p=34134"
-    },
-    {
-      "date": "2026-10-27",
-      "title": "​Kongra Star êrişên li ser vegeriyayên Girê Spî şermezar kir",
-      "url": "https://kongra-star.org/?p=34132"
-    },
-    {
-      "date": "2026-10-26",
-      "title": "“Bi vîna jina azad em ê kar bikin û bi serkevin”",
-      "url": "https://kongra-star.org/?p=34105"
-    },
-    {
-      "date": "2026-10-25",
-      "title": "Li bajarê Kobanê şehîd Bêrîtan hat bibîranîn",
-      "url": "https://kongra-star.org/?p=34084"
-    },
-    {
-      "date": "2026-10-25",
-      "title": "Kongra Star şehîd Bêrîtan bibîranîn",
-      "url": "https://kongra-star.org/?p=34066"
-    },
-    {
-      "date": "2026-10-25",
-      "title": "Bêrîtan di dîroka têkoşîna jinên Kurd de bû  sembola îradeya azad a jinê",
-      "url": "https://kongra-star.org/?p=34054"
-    },
-    {
-      "date": "2026-10-22",
-      "title": "Saziya Xizmetên Civakî û Pêşxistina Jinan “Na ji fişeka bêserûber re” amadekariya kampanya",
-      "url": "https://kongra-star.org/?p=34006"
     }
   ],
   "fetch": {
-    "etag": "W/\"9bb8058d2ea1e7e0b344a7d9b3cc3c35\"",
-    "last_modified": "Thu, 10 Dec 2026 15:28:11 GMT"
+    "etag": "W/\"74f5b412a836a59d6905e41ada9eae62\"",
+    "last_modified": "Thu, 17 Dec 2026 14:50:44 GMT"
   }
 }

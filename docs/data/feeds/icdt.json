@@ -1,8 +1,23 @@
 {
   "feed": "https://chinademocrats.org/?feed=rss2",
-  "latest": "2026-12-06",
-  "span_days": 16,
+  "latest": "2026-12-12",
+  "span_days": 19,
   "items": [
+    {
+      "date": "2026-12-12",
+      "title": "林秦 | 全球民主人权事件（2026第三季度）",
+      "url": "https://chinademocrats.org/?p=7953"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "北京的“分屏”：布鲁金斯学者访华归来，看中国的自信与不安",
+      "url": "https://chinademocrats.org/?p=8167"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "“恐惧与恩惠”：印度修宪扩议会与选区重划的政治",
+      "url": "https://chinademocrats.org/?p=8171"
+    },
     {
       "date": "2026-12-06",
       "title": "黎安友评《中国为什么需要民主》",
@@ -240,28 +255,10 @@
       "date": "2026-10-01",
       "title": "人民币国际化是不是踢到铁板了？",
       "url": "https://chinademocrats.org/?p=7268"
-    },
-    {
-      "date": "2026-09-29",
-      "title": "共产党从旧习俗死敌，摇身一变成了旧习俗拥护者",
-      "url": "https://chinademocrats.org/?p=7233"
-    },
-    {
-      "date": "2026-09-29",
-      "title": "全球每年约9000亿美元慈善，为何几乎不用来支持民主自由？",
-      "url": "https://chinademocrats.org/?p=7241",
-      "mentions": [
-        "Economist Intelligence Unit"
-      ]
-    },
-    {
-      "date": "2026-09-28",
-      "title": "不是崩溃，而是慢慢下沉：中国经济模式为何失灵",
-      "url": "https://chinademocrats.org/?p=7217"
     }
   ],
   "fetch": {
-    "etag": "\"dc4173ce826965f735c74ffa822d6cee\"",
-    "last_modified": "Thu, 10 Dec 2026 21:06:05 GMT"
+    "etag": "\"ccc7c1f4c089393d8a0a234b719f23e0\"",
+    "last_modified": "Fri, 18 Dec 2026 02:12:28 GMT"
   }
 }

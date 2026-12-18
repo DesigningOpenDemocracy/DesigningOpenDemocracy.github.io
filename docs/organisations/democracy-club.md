@@ -54,15 +54,15 @@ activity:
     url: https://democracyclub.org.uk
     checked: 2026-09-21
   rss:
-    date: 2026-11-12
-    note: 'Latest post: 2026 elections user feedback'
-    url: https://democracyclub.org.uk/blog/2026/06/03/2026-elections-user-feedback/
-    checked: 2026-11-20
+    date: 2026-12-16
+    note: 'Latest post: Join our board in 2027'
+    url: https://democracyclub.org.uk/blog/2026/12/16/join-our-board-in-2027/
+    checked: 2026-12-18
   scrape:
-    date: 2026-11-23
+    date: 2026-12-16
     note: Latest news page scraped
     url: https://democracyclub.org.uk/blog/
-    checked: 2026-12-11
+    checked: 2026-12-18
 last_checked: '2026-09-21'
 ---
 

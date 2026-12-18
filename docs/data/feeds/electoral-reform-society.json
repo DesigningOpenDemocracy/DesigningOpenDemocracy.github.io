@@ -1,8 +1,73 @@
 {
   "feed": "https://www.electoral-reform.org.uk/feed/",
-  "latest": "2026-11-09",
-  "span_days": 42,
+  "latest": "2026-12-17",
+  "span_days": 14,
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "Prime Minister calls time on the House of Lords with plan for an elected Senate",
+      "url": "https://electoral-reform.org.uk/prime-minister-rightly-calls-time-on-the-house-of-lords-with-plan-for-an-elected-senate/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Four milestones that made 2026 a historic year for democratic reform",
+      "url": "https://electoral-reform.org.uk/four-milestones-that-made-2026-a-historic-year-for-democratic-reform/",
+      "signals": [
+        "election or referendum"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "The top 5 most-read ERS articles from 2026",
+      "url": "https://electoral-reform.org.uk/the-top-5-most-read-ers-articles-from-2026/",
+      "signals": [
+        "election or referendum"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "What happened at the 2026 English local elections?",
+      "url": "https://electoral-reform.org.uk/what-happened-at-the-2026-english-local-elections/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "November’s political polls: Has the Burnham Bounce stalled?",
+      "url": "https://electoral-reform.org.uk/novembers-political-polls-has-the-burnham-bounce-stalled/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Good Votes in Every Postcode? New ERS report on 2026 English local elections",
+      "url": "https://electoral-reform.org.uk/good-votes-in-every-postcode-new-ers-report-on-2026-english-local-elections/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "2026 at the ERS: Our year campaigning for change",
+      "url": "https://electoral-reform.org.uk/2026-at-the-ers-our-year-campaigning-for-change/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Local By Default: Why Scotland should rethink how it delivers public services",
+      "url": "https://electoral-reform.org.uk/local-by-default-why-scotland-should-rethink-how-it-delivers-public-services/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "New donation figures make the case for capping political donations",
+      "url": "https://electoral-reform.org.uk/new-donation-figures-make-the-case-for-capping-political-donations/",
+      "routine": [
+        "fundraising"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "How do voting systems shape women’s participation and representation?",
+      "url": "https://electoral-reform.org.uk/how-do-voting-systems-shape-womens-participation-and-representation/"
+    },
     {
       "date": "2026-11-09",
       "title": "How did the political parties do in October’s polls?",
@@ -129,7 +194,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"93fdb4dda04bb463803949c53040dbc7\"",
-    "last_modified": "Thu, 19 Nov 2026 17:19:55 GMT"
+    "etag": "W/\"a80020b47aebb0ee7aea421fbd9a871f\"",
+    "last_modified": "Thu, 17 Dec 2026 17:27:03 GMT"
   }
 }

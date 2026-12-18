@@ -1,3 +1,57 @@
 {
-  "probed": "2026-10-02"
+  "feed": "https://www.mcguinnessinstitute.org/feed",
+  "latest": "2026-11-29",
+  "span_days": 264,
+  "items": [
+    {
+      "date": "2026-11-29",
+      "title": "Prime Minister’s summer reading list 2026/27",
+      "url": "https://www.mcguinnessinstitute.org/prime-ministers-summer-reading-list/prime-ministers-summer-reading-list-2026-27/"
+    },
+    {
+      "date": "2026-10-29",
+      "title": "Observations from the OECD Government Foresight Community Annual Meeting",
+      "url": "https://www.mcguinnessinstitute.org/oecd/observations-from-the-oecd-government-foresight-community-annual-meeting/"
+    },
+    {
+      "date": "2026-10-29",
+      "title": "Introducing our new patron: Sally Washington",
+      "url": "https://www.mcguinnessinstitute.org/patrons/introducing-our-new-patron-sally-washington/",
+      "signals": [
+        "launch"
+      ]
+    },
+    {
+      "date": "2026-08-27",
+      "title": "Meet Our 2026 Winter Intern: Caitlin Wain",
+      "url": "https://www.mcguinnessinstitute.org/internship/meet-our-2026-winter-intern-caitlin-wain/"
+    },
+    {
+      "date": "2026-08-17",
+      "title": "Tom Barraclough on AI and digital infrastructure",
+      "url": "https://www.mcguinnessinstitute.org/civicsnz/tom-barraclough-on-ai-and-digital-infrastructure/"
+    },
+    {
+      "date": "2026-08-02",
+      "title": "Introducing our new patron: Dan Wildy",
+      "url": "https://www.mcguinnessinstitute.org/project-securitynz/introducing-our-new-patron-dan-wildy/",
+      "signals": [
+        "launch"
+      ]
+    },
+    {
+      "date": "2026-07-31",
+      "title": "Reflections from attending the Enhanced Engagement Activity 2026, hosted by the Five Power Defence Arrangements in Penang",
+      "url": "https://www.mcguinnessinstitute.org/project-securitynz/reflections-from-the-five-power-defence-arrangements-in-penang/"
+    },
+    {
+      "date": "2026-06-30",
+      "title": "St Patrick’s College visit to the Beehive: A CivicsNZ experience",
+      "url": "https://www.mcguinnessinstitute.org/civicsnz/st-patricks-college-visit-to-the-beehive-a-civicsnz-experience/"
+    }
+  ],
+  "fetch": {
+    "etag": "W/\"4f3092f5ad197a1f088c9a720905d0bb\"",
+    "last_modified": "Fri, 18 Dec 2026 00:16:28 GMT"
+  }
 }

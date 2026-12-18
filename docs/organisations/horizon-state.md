@@ -104,7 +104,7 @@ activity:
     checked: 2026-09-19
   sitemap:
     note: Sitemap found, no lastmod
-    checked: 2026-11-27
+    checked: 2026-12-18
 last_checked: '2026-09-19'
 ---
 

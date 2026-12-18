@@ -67,11 +67,10 @@ activity:
     url: https://www.sortitionfoundation.org/become_a_member_australia
     checked: 2026-09-15
   rss:
-    date: 2026-11-09
-    note: 'Latest post: Who Should Decide Which Civil Society Organisations Receive
-      Public Funding? This'
-    url: http://www.sortitionfoundation.org/hungary_civil_society_developed_its_own_proposals
-    checked: 2026-11-20
+    date: 2026-12-17
+    note: 'Latest post: Could you be our Greater Manchester Community Organiser?'
+    url: http://www.sortitionfoundation.org/job_community_organiser_2027
+    checked: 2026-12-18
   scrape:
     checked: 2026-06-08
     hint: bot_blocked

@@ -1,8 +1,16 @@
 {
   "feed": "https://decidim.org/blog/feed.xml",
-  "latest": "2026-07-06",
-  "span_days": 195,
+  "latest": "2026-12-15",
+  "span_days": 281,
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "2026 in a wrap!",
+      "url": "https://decidim.org/blog/2026-12-15-2026-in-a-wrap/",
+      "signals": [
+        "flagship event"
+      ]
+    },
     {
       "date": "2026-07-06",
       "title": "Decidim and the New York City Civic Engagement Commission formalise Partnership with a Memorandum of Understanding",
@@ -20,7 +28,7 @@
     }
   ],
   "fetch": {
-    "etag": "\"6afedf7f-fbb5\"",
-    "last_modified": "Thu, 19 Nov 2026 11:37:35 GMT"
+    "etag": "\"6b22c9e1-105a4\"",
+    "last_modified": "Wed, 16 Dec 2026 17:26:57 GMT"
   }
 }

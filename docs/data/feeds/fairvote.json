@@ -1,8 +1,39 @@
 {
   "feed": "https://fairvote.org/feed",
-  "latest": "2026-12-11",
-  "span_days": 23,
+  "latest": "2026-12-15",
+  "span_days": 25,
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "Plurality wins in the 2026 midterms",
+      "url": "https://fairvote.org/plurality-wins-in-the-2026-midterms/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Hyattsville, MD will vote on ranked choice voting in May 2027",
+      "url": "https://fairvote.org/hyattsville-md-will-vote-on-ranked-choice-voting-in-may-2027/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "FairVote news update: Dec. 15, 2026",
+      "url": "https://fairvote.org/fairvote-news-update-dec-15-2026/",
+      "routine": [
+        "newsletter or roundup"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Turnout drops 83% in Austin runoffs",
+      "url": "https://fairvote.org/turnout-drops-83-in-austin-runoffs/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Louisiana runoff turnout drops 41%",
+      "url": "https://fairvote.org/louisiana-runoff-turnout-drops-41/"
+    },
     {
       "date": "2026-12-11",
       "title": "Analysis: Ranked choice voting fosters more voter voice in Multnomah County and Portland, OR",
@@ -14,9 +45,9 @@
       "url": "https://fairvote.org/2026-ranked-choice-voting-elections-break-voter-turnout-records/"
     },
     {
-      "date": "2026-12-01",
-      "title": "Plurality wins in the 2026 midterms",
-      "url": "https://fairvote.org/plurality-wins-in-the-2026-midterms/"
+      "date": "2026-12-09",
+      "title": "Analysis: Ranked choice voting delivers better city elections",
+      "url": "https://fairvote.org/analysis-ranked-choice-voting-delivers-better-city-elections/"
     },
     {
       "date": "2026-11-24",
@@ -36,11 +67,6 @@
         "event reminder",
         "newsletter or roundup"
       ]
-    },
-    {
-      "date": "2026-11-20",
-      "title": "Analysis: Ranked choice voting delivers better city elections",
-      "url": "https://fairvote.org/analysis-ranked-choice-voting-delivers-better-city-elections/"
     },
     {
       "date": "2026-11-19",
@@ -221,7 +247,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"69dbcccd66bb009b5389c4fef9215427\"",
-    "last_modified": "Fri, 11 Dec 2026 16:38:24 GMT"
+    "etag": "W/\"3772678e30d63666e08fdfadbfe4b95c\"",
+    "last_modified": "Wed, 16 Dec 2026 22:09:35 GMT"
   }
 }

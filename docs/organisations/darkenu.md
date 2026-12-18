@@ -66,7 +66,7 @@ activity:
     url: https://darkenu.org.il/en
     checked: 2026-09-27
   rss:
-    checked: 2026-10-02
+    checked: 2026-12-18
     note: No feed found
 last_checked: '2026-09-27'
 ---

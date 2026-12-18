@@ -111,10 +111,11 @@ activity:
     url: https://www.newdemocracy.com.au
     checked: 2026-09-21
   rss:
-    date: 2026-10-27
-    note: 'Latest post: France has a radical idea for fixing its debt crisis'
-    url: https://www.newdemocracy.com.au/2026/10/27/france-has-a-radical-idea-for-fixing-its-debt-crisis/?utm_source=rss&utm_medium=rss&utm_campaign=france-has-a-radical-idea-for-fixing-its-debt-crisis
-    checked: 2026-11-20
+    date: 2026-12-13
+    note: 'Latest post: Insiders: When loyalty to the team is at the expense of the
+      public good'
+    url: https://www.newdemocracy.com.au/2026/12/14/insiders-when-loyalty-to-the-team-is-at-the-expense-of-the-public-good/?utm_source=rss&utm_medium=rss&utm_campaign=insiders-when-loyalty-to-the-team-is-at-the-expense-of-the-public-good
+    checked: 2026-12-18
 last_checked: '2026-09-21'
 ---
 

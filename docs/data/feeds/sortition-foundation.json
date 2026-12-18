@@ -1,8 +1,38 @@
 {
   "feed": "https://www.sortitionfoundation.org/updates.rss",
-  "latest": "2026-11-09",
-  "span_days": 705,
+  "latest": "2026-12-17",
+  "span_days": 679,
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "We need a House of Citizens, not a Senate",
+      "url": "http://www.sortitionfoundation.org/we_need_a_house_of_citizens_not_a_senate"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Could you be our Greater Manchester Community Organiser?",
+      "url": "http://www.sortitionfoundation.org/job_community_organiser_2027",
+      "signals": [
+        "deliberative process"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "title": "November news from around the movement",
+      "url": "http://www.sortitionfoundation.org/november-news-2026",
+      "signals": [
+        "deliberative process",
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "title": "An Autumn of activity organising for a Greater Manchester Citizens' Assembly",
+      "url": "http://www.sortitionfoundation.org/greater_manchester_citizens_assembly_autumn",
+      "signals": [
+        "deliberative process"
+      ]
+    },
     {
       "date": "2026-11-09",
       "title": "Who Should Decide Which Civil Society Organisations Receive Public Funding? This Time, in Hungary, Civil Society Developed Its Own Proposals",
@@ -55,23 +85,9 @@
       "date": "2026-09-16",
       "title": "Greater democracy for Greater Manchester: pressure is building!",
       "url": "http://www.sortitionfoundation.org/greater_democracy_for_greater_manchester"
-    },
-    {
-      "date": "2026-06-18",
-      "title": "We're looking for a new Independent Director",
-      "url": "http://www.sortitionfoundation.org/new_independent_director_2026",
-      "signals": [
-        "deliberative process"
-      ],
-      "routine": [
-        "job ad"
-      ],
-      "mentions": [
-        "Electoral Reform Society"
-      ]
     }
   ],
   "fetch": {
-    "etag": "W/\"774669eca831d8172c06c615e4cf714f\""
+    "etag": "W/\"0d0ad8d2b4883822bdea45cdcac06847\""
   }
 }

@@ -1,4 +1,108 @@
 {
-  "probed": "2026-10-02",
-  "sitemap": "https://www.lamestream.com.au/sitemap.xml"
+  "feed": "https://www.lamestream.com.au/rss",
+  "latest": "2026-12-18",
+  "span_days": 26,
+  "items": [
+    {
+      "date": "2026-12-18",
+      "title": "Royal Commission: Criticism of Israel not anti-Semitic, Jillian Segal’s demands rejected",
+      "url": "https://www.lamestream.com.au/royal-commission-criticism-of-israel-not-anti-semitic-jillian-segals-demands-rejected/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Maryam just became Australia's youngest ever MP. Here's what she plans to do",
+      "url": "https://www.lamestream.com.au/maryam-just-became-australias-youngest-ever-mp-heres-what-she-plans-to-do/"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Why Is Albanese Grovelling to AI and Trump? Plus, Lebanon Faces Civil War and Bondi’s Unanswered Questions",
+      "url": "https://www.lamestream.com.au/episode-why-is-albanese-grovelling-to-ai-and-trump-plus-lebanon-face/"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "The Cyber Attack Apocalypse Is Here. Plus, Did Labor Just Lose The Next Election?",
+      "url": "https://www.lamestream.com.au/episode-the-cyber-attack-apocalypse-is-here-plus-did-labor-just-lose/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The ABC’s Big Shake-Up Has Already Begun",
+      "url": "https://www.lamestream.com.au/the-abcs-big-shake-up-has-already-begun/",
+      "signals": [
+        "organisational change"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The 2026 Ls of the Year",
+      "url": "https://www.lamestream.com.au/the-2026-ls-of-the-year/",
+      "signals": [
+        "award or recognition"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Media Racism Exposed, Australia’s Dying TV Networks, and Why AOC Won’t Be President (Yet)",
+      "url": "https://www.lamestream.com.au/episode-media-racism-exposed-australias-dying-tv-networks-and-why-ao/",
+      "signals": [
+        "legal or legislative",
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "The Shocking Racism Inquiry Findings You Shouldn’t Miss",
+      "url": "https://www.lamestream.com.au/the-shocking-racism-inquiry-findings-you-shouldnt-miss/",
+      "signals": [
+        "legal or legislative",
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Panic, Division and Drama Hits Federal Labor. Plus, Jensen Huang's Senate Grilling",
+      "url": "https://www.lamestream.com.au/episode-panic-division-and-drama-hits-federal-labor-plus-jensen-huan/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Who Votes One Nation? And How 'Inner-City' Are the New Greens? Decoding the Election Results",
+      "url": "https://www.lamestream.com.au/who-votes-one-nation-and-how-inner-city-are-the-new-greens-decoding-the-election-results/",
+      "signals": [
+        "election or referendum"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "How the Greens Won Big, Who Voted One Nation, and is Labor Cooked? Plus, ASIO's Media Blitz",
+      "url": "https://www.lamestream.com.au/episode-how-the-greens-won-big-who-voted-one-nation-and-is-labor-coo/"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "The Election That Just Broke Australia's Political System",
+      "url": "https://www.lamestream.com.au/episode-the-election-that-just-broke-australias-political-system/"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Australian Politics Is Breaking Apart. Here Are 5 Charts That Show What That Looks Like",
+      "url": "https://www.lamestream.com.au/australian-politics-is-breaking-apart-here-are-5-charts-that-show-what-that-looks-like/"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "A Guide to Vic’s Wild Election, AI’s Sex and Spy Scandal, and Australia’s Climate Summit Fail",
+      "url": "https://www.lamestream.com.au/episode-a-guide-to-vics-wild-election-ais-sex-and-spy-scandal/",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "title": "Our Plan to Fix Cricket’s Never-Ending Scandal. Plus, Are Albo and Trump Really BFFs?",
+      "url": "https://www.lamestream.com.au/episode-our-plan-to-fix-crickets-never-ending-scandal-plus-are-albo/"
+    }
+  ],
+  "fetch": {
+    "etag": "W/\"dc09-DJKS2gRKC+gNo5pP++hQzF9vGuI\""
+  }
 }

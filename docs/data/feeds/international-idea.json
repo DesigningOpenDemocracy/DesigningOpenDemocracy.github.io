@@ -1,8 +1,53 @@
 {
   "feed": "https://www.idea.int/rss.xml",
-  "latest": "2026-11-19",
-  "span_days": 548,
+  "latest": "2026-12-15",
+  "span_days": 574,
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "Digital Campaigning Resources in Asia and the Pacific: Pervasive Use, Piecemeal Regulation",
+      "url": "https://www.idea.int/publications/catalogue/html/digital-campaigning-resources-asia-and-pacific-pervasive-use-piecemeal",
+      "signals": [
+        "publication"
+      ],
+      "mentions": [
+        "Association for Democratic Reforms"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "ans_9388_1474436747",
+      "url": "https://www.idea.int/node/162465"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "%AutoEntityLabel: cbfacb99-9dee-412f-b208-9cb9905b14ae%",
+      "url": "https://www.idea.int/node/162461",
+      "signals": [
+        "legal or legislative"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "%AutoEntityLabel: ae215ab9-8bbe-4718-bf59-e67e065ba3a1%",
+      "url": "https://www.idea.int/node/162463"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "%AutoEntityLabel: 4e9ab71f-f09b-46a4-8b24-f9a666743e95%",
+      "url": "https://www.idea.int/node/162462",
+      "signals": [
+        "legal or legislative"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "%AutoEntityLabel: 0727d587-9309-47aa-9636-50957ed1cae2%",
+      "url": "https://www.idea.int/node/162464",
+      "signals": [
+        "legal or legislative"
+      ]
+    },
     {
       "date": "2026-11-19",
       "title": "%AutoEntityLabel: f6d88456-dea9-4019-af62-592a3e91f8ff%",

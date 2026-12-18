@@ -56,10 +56,10 @@ activity:
     url: https://kongra-star.org/eng/
     checked: 2026-09-21
   rss:
-    date: 2026-12-10
-    note: 'Latest post: Li Qamişloyê pêşangeha destkariyan piştî 2 rojan bi dawî bû'
-    url: https://kongra-star.org/?p=35146
-    checked: 2026-12-11
+    date: 2026-12-17
+    note: 'Latest post: Kongra Star 163 hezar û 403 îmze komkirin'
+    url: https://kongra-star.org/?p=35441
+    checked: 2026-12-18
 last_checked: '2026-09-21'
 ---
 

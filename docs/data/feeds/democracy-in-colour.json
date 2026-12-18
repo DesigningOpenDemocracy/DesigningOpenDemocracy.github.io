@@ -1,8 +1,22 @@
 {
   "feed": "https://democracyincolour.org/feed",
-  "latest": "2026-10-20",
-  "span_days": 225,
+  "latest": "2026-12-09",
+  "span_days": 238,
   "items": [
+    {
+      "date": "2026-12-09",
+      "title": "DeCo calls on the Federal Government to act with urgency following First Nations racism inquiry",
+      "url": "https://democracyincolour.org/deco-calls-on-the-federal-government-to-act-with-urgency-following-first-nations-racism-inquiry/",
+      "signals": [
+        "legal or legislative",
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Victoria’s new Parliament must uphold Treaty and act on racism",
+      "url": "https://democracyincolour.org/victorias-new-parliament-must-uphold-treaty-and-act-on-racism/"
+    },
     {
       "date": "2026-10-20",
       "title": "Democracy in Colour stands with Helen Haines MP, calls for unity against violence",
@@ -44,7 +58,7 @@
     }
   ],
   "fetch": {
-    "etag": "\"901f8a0f868cb6df0e843f47d013f56f\"",
-    "last_modified": "Fri, 20 Nov 2026 00:00:51 GMT"
+    "etag": "\"5dac326520a40f216564a4dff2bd4402\"",
+    "last_modified": "Thu, 17 Dec 2026 05:10:45 GMT"
   }
 }

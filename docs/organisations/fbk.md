@@ -72,10 +72,10 @@ activity:
     note: No feed found
   scrape:
     hint: no_markup
-    checked: 2026-11-20
+    checked: 2026-12-18
     note: News page found, no machine-readable date
   sitemap:
-    checked: 2026-11-20
+    checked: 2026-12-18
     note: Sitemap found, no lastmod
 last_checked: '2026-09-16'
 ---

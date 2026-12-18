@@ -1,8 +1,13 @@
 {
   "feed": "https://www.newdemocracy.com.au/feed",
-  "latest": "2026-10-27",
-  "span_days": 322,
+  "latest": "2026-12-13",
+  "span_days": 369,
   "items": [
+    {
+      "date": "2026-12-13",
+      "title": "Insiders: When loyalty to the team is at the expense of the public good",
+      "url": "https://www.newdemocracy.com.au/2026/12/14/insiders-when-loyalty-to-the-team-is-at-the-expense-of-the-public-good/"
+    },
     {
       "date": "2026-10-27",
       "title": "France has a radical idea for fixing its debt crisis",
@@ -37,6 +42,6 @@
     }
   ],
   "fetch": {
-    "last_modified": "Thu, 19 Nov 2026 14:44:18 GMT"
+    "last_modified": "Mon, 14 Dec 2026 03:35:58 GMT"
   }
 }

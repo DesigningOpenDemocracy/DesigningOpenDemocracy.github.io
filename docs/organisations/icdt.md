@@ -72,10 +72,10 @@ activity:
     url: https://chinademocrats.org/en
     checked: 2026-09-28
   rss:
-    date: 2026-12-06
-    note: 'Latest post: 黎安友评《中国为什么需要民主》'
-    url: https://chinademocrats.org/?p=8131
-    checked: 2026-12-11
+    date: 2026-12-12
+    note: 'Latest post: “恐惧与恩惠”：印度修宪扩议会与选区重划的政治'
+    url: https://chinademocrats.org/?p=8171
+    checked: 2026-12-18
 last_checked: '2026-09-28'
 ---
 

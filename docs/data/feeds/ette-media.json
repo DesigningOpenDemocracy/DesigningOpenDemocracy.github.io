@@ -1,8 +1,28 @@
 {
   "feed": "https://www.ettemedia.com/feed",
-  "latest": "2026-12-08",
-  "span_days": 15,
+  "latest": "2026-12-17",
+  "span_days": 21,
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "Bondi terror attack, one year on + 2026 the year of AI anxiety",
+      "url": "https://www.ettemedia.com/yt-video-ozh92fw5xx0/"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "\"Alice\" has now given up her anonymity to help CHANGE  consent gap laws after Russell Brand JAILED",
+      "url": "https://www.ettemedia.com/yt-video-1z9syvb0pmy/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Ettention Please: Stories you might have missed this week",
+      "url": "https://www.ettemedia.com/ettention-please-stories-you-might-have-missed-this-week-dec-12/",
+      "signals": [
+        "legal or legislative",
+        "mobilisation",
+        "publication"
+      ]
+    },
     {
       "date": "2026-12-08",
       "title": "Attack dog or absent: News Corp tactics towards Grace Tame in numbers",
@@ -296,30 +316,9 @@
       "signals": [
         "legal or legislative"
       ]
-    },
-    {
-      "date": "2026-10-07",
-      "title": "The Ette x Lamestream collab you've been waiting for",
-      "url": "https://www.ettemedia.com/podcast-finally-the-ette-x-lamestream-collab-is-here-6ac4abd443e4f10ff2beab3e/",
-      "routine": [
-        "podcast or video episode"
-      ]
-    },
-    {
-      "date": "2026-10-05",
-      "title": "The Internette: this month’s online dramas and the deeper issues behind them",
-      "url": "https://www.ettemedia.com/internette-cornell-7-lesbian-bar-mamamia-outloud-podcast-drama/"
-    },
-    {
-      "date": "2026-10-03",
-      "title": "ONLY FRAN: The USA v The ICC explained",
-      "url": "https://www.ettemedia.com/podcast-only-fran-the-usa-v-the-icc-explained-6abf480499c0dcb8c5933553/",
-      "signals": [
-        "legal or legislative"
-      ]
     }
   ],
   "fetch": {
-    "etag": "W/\"1867e-yZSB3vfUtnhwxHX8k9ZiCdxJDTs\""
+    "etag": "W/\"15502-zDogVf9qV389RpP4KlTy1XEFA+A\""
   }
 }

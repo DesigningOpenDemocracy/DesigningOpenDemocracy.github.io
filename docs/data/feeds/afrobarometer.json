@@ -1,8 +1,31 @@
 {
   "feed": "https://www.afrobarometer.org/feed",
-  "latest": "2026-12-11",
+  "latest": "2026-12-17",
   "span_days": 8,
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "La Chine et la France sont perçues par les Ivoiriens comme les principaux modèles de développement de la Côte d’Ivoire",
+      "url": "https://www.afrobarometer.org/articles/la-chine-et-la-france-sont-percues-par-les-ivoiriens-comme-les-principaux-modeles-de-developpement-de-la-cote-divoire/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Fewer Basotho believe corruption is rising, but most fear retaliation if they report it, new Afrobarometer study shows",
+      "url": "https://www.afrobarometer.org/articles/fewer-basotho-believe-corruption-is-rising-but-most-fear-retaliation-if-they-report-it-new-afrobarometer-study-shows/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "2026 Gaborone Democracy Lab highlights Africa’s youth democratic dividend and the urgency of democratic renewal",
+      "url": "https://www.afrobarometer.org/articles/2026-gaborone-democracy-lab-highlights-africas-youth-democratic-dividend-and-the-urgency-of-democratic-renewal/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Kenyans rate their economy poorly, say the country is heading in the wrong direction",
+      "url": "https://www.afrobarometer.org/articles/kenyans-rate-their-economy-poorly-say-the-country-is-heading-in-the-wrong-direction/"
+    },
     {
       "date": "2026-12-11",
       "title": "Zimbabweans back gender-equality legislation for the workplace, latest Afrobarometer data reveals",
@@ -295,17 +318,9 @@
       "signals": [
         "publication"
       ]
-    },
-    {
-      "date": "2026-09-15",
-      "title": "International Day of Democracy: Demand for democracy weakens across Africa, new Afrobarometer report shows",
-      "url": "https://www.afrobarometer.org/articles/international-day-of-democracy-demand-for-democracy-weakens-across-africa-new-afrobarometer-report-shows/",
-      "signals": [
-        "publication"
-      ]
     }
   ],
   "fetch": {
-    "last_modified": "Fri, 11 Dec 2026 11:52:56 GMT"
+    "last_modified": "Thu, 17 Dec 2026 16:51:24 GMT"
   }
 }

@@ -73,13 +73,13 @@ activity:
     url: https://www.rgb.rw
     checked: 2026-09-15
   rss:
-    checked: 2026-10-02
+    checked: 2026-12-18
     note: No feed found
   scrape:
     date: 2026-11-12
     note: Latest news page scraped
     url: https://www.rgb.rw/updates/news
-    checked: 2026-12-11
+    checked: 2026-12-18
 last_checked: '2026-09-15'
 ---
 
