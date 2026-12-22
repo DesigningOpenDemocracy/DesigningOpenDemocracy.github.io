@@ -8252,6 +8252,38 @@
     ],
     "last_modified": null
   },
+  "https://slamnews.com.au/about/": {
+    "checked": "2026-12-22",
+    "document_sha256": "12aaf98be1ae94dfc77eee6825a24e358c50508f4155fd1b35079cdb16c12acc",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-22",
+        "context": {
+          "prefix": "Search Subscribe 0 About Us About Slam! News News that makes sense.",
+          "sha256": "f0162e67a9a8472774e7bc38651f48bd99e23e1961b7a5d4b28f5002fef5ab36",
+          "suffix": "Watch On YouTube Meet The Team 500,000+ Australians reached every month 2025",
+          "text": "Slam! News is an independent, Australian-owned media outlet explaining politics, elections and the economy in plain English, made for a generation that wants the facts without the spin."
+        },
+        "id": "f0162e67a9a8472774e7bc38651f48bd99e23e1961b7a5d4b28f5002fef5ab36",
+        "quote": "Slam! News is an independent, Australian-owned media outlet explaining politics, elections and the economy in plain English, made for a generation that wants the facts without the spin.",
+        "verified": true
+      },
+      {
+        "checked": "2026-12-22",
+        "context": {
+          "prefix": "ustralians who want to understand what\u2019s happening in their country. Subscribe On YouTube Trusted by design",
+          "sha256": "6b1ec0701514f50fc932907545cdc848104e01ed2b5c0e8b5b4dbe3fd4cbebab",
+          "suffix": "We show our sources and correct our mistakes in the open. Get involved Come Along For The",
+          "text": "Slam! News Australia is bound by the Standards of Practice of the Australian Press Council and is a member of the Local & Independent News Association. We show our sources and correct our mistakes in the open."
+        },
+        "id": "1b327673c178988457ff9abe0fae9cd95d300088f1dbd59af51bd74c5e14dda3",
+        "quote": "Slam! News Australia is bound by the Standards of Practice of the Australian Press Council and is a member of the Local & Independent News Association.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
   "https://solve.mit.edu/solutions/51507": {
     "archive_checked": "2026-11-20",
     "archive_sha256": "5e32133927b9f40284d58bc2cf5428cedffefc95dfd1632ed8fd18e275253250",
