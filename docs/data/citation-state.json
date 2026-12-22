@@ -8280,6 +8280,38 @@
         "id": "1b327673c178988457ff9abe0fae9cd95d300088f1dbd59af51bd74c5e14dda3",
         "quote": "Slam! News Australia is bound by the Standards of Practice of the Australian Press Council and is a member of the Local & Independent News Association.",
         "verified": true
+      },
+      {
+        "checked": "2026-12-22",
+        "context": {
+          "prefix": "ustralians who want to understand what\u2019s happening in their country. Subscribe On YouTube Trusted by design",
+          "sha256": "6b1ec0701514f50fc932907545cdc848104e01ed2b5c0e8b5b4dbe3fd4cbebab",
+          "suffix": "and is a member of the Local & Independent News Association. We show our sources and correct our mistakes in the open.",
+          "text": "Slam! News Australia is bound by the Standards of Practice of the Australian Press Council and is a member of the Local & Independent News Association. We show our sources and correct our mistakes in the open."
+        },
+        "id": "c388c5cc5278c5e845ddfa6a1f66db4c8c491c1063dba284401547b7a89a6345",
+        "quote": "Slam! News Australia is bound by the Standards of Practice of the Australian Press Council",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://slamnews.com.au/disclosures/": {
+    "checked": "2026-12-22",
+    "document_sha256": "68162bc80e10dd3c2bd892818ec8dda73aec0915ca30fb01fc9bf4c59a49b264",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-22",
+        "context": {
+          "prefix": "airly promote with these organisations. Do These Positions Impact Our Editorial? No, our financial interests do not impact our reporting.",
+          "sha256": "6c8e5bdd4469d955628874fd17bff12b722e46545b3e50967b8e019a36a9ad94",
+          "suffix": "When stories may be substantially connected or potentially impact the positions we hold, we strive to make active disclosures in our reporting, and g",
+          "text": "No, our financial interests do not impact our reporting. TDMG adheres to a strict separation of our business and editorial components. When stories may be substantially connected or potentially impact the positions we hold, we strive to make active disclosures in our reporting, and go through a stringent process to ensure the content we provide does not inadvertently benefit us."
+        },
+        "id": "db119d544549f1dadfc9806d2727cd4c72929ef94957adff1af03d570f51350a",
+        "quote": "TDMG adheres to a strict separation of our business and editorial components.",
+        "verified": true
       }
     ],
     "last_modified": null

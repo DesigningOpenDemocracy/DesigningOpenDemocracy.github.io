@@ -37,7 +37,9 @@ last_checked: '2026-12-22'
 
 Slam! News calls itself ["an independent, Australian-owned media outlet explaining politics, elections and the economy in plain English"](https://slamnews.com.au/about/), aimed at young Australians. It is run by Thought Digest Media Group and publishes weekly explainers on Australia and New Zealand, a long-form history series, podcasts and election-night livestreams.[^about]
 
-It says it is ["bound by the Standards of Practice of the Australian Press Council"](https://slamnews.com.au/about/) and is a member of the Local & Independent News Association.[^standards]
+The Local & Independent News Association [lists it among its members](https://lina.org.au/members/).[^lina] It also says it is ["bound by the Standards of Practice of the Australian Press Council"](https://slamnews.com.au/about/).[^standards]
+
+It publishes [a log of investments and disclosures](https://slamnews.com.au/disclosures/), covering organisations it has had connections with and interests its staff have volunteered, including past political party memberships.[^disclosures]
 
 ## What it covers
 
@@ -63,4 +65,6 @@ This sits close to [Constitutional Clarion](constitutional-clarion.md) and [Ette
 
 [^about]: "Slam! News is an independent, Australian-owned media outlet explaining politics, elections and the economy in plain English, made for a generation that wants the facts without the spin." [About Us](https://slamnews.com.au/about/), Slam! News.
 [^standards]: "Slam! News Australia is bound by the Standards of Practice of the Australian Press Council and is a member of the Local & Independent News Association." [About Us](https://slamnews.com.au/about/), Slam! News.
+[^lina]: [Members](https://lina.org.au/members/), Local & Independent News Association. <!-- unquoted: no-single-sentence: a list of member names, checked 2026-12-22 -->
+[^disclosures]: "TDMG adheres to a strict separation of our business and editorial components." [Investments & Disclosures](https://slamnews.com.au/disclosures/), Slam! News.
 [^washminster]: [Australia's Weird Political System](https://www.youtube.com/watch?v=P4Q_iobj4mQ), Slam! News, 22 December 2026. <!-- unquoted: non-web-source: a video, summarised from its published description and not from a viewing or transcript -->
