@@ -19,6 +19,7 @@ concepts:
 - cognitive-division-of-labour
 - prediction-markets
 - citizens-assembly
+- sortition
 - tribal-epistemology
 location:
   latitude: -33.8688
