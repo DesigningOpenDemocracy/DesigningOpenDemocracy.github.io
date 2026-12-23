@@ -8339,6 +8339,46 @@
     ],
     "last_modified": null
   },
+  "https://sortitionusa.org/latestnews/spectacles-video-explainer-on-sortition": {
+    "checked": "2026-12-23",
+    "document_sha256": "10b2e6e43dc681970b27edc464901c1a678e84e62c219eed7bb842ab9aa30eea",
+    "etag": "W/\"748bc04011a9962bf3d3646a245898a8--gzip\"",
+    "evidence": [
+      {
+        "checked": "2026-12-23",
+        "context": {
+          "prefix": "Spectacles Video Explainer on Sortition Apr 17 Written by Leonora Camner Executive Director",
+          "sha256": "63387ba42ee3044f34ceb5f6aa7a4ebdf16732290e49e9fbf2912f4554f06363",
+          "suffix": ": Spectacles is a love letter to democracy, its values, its caretakers, and its ideas. Aro",
+          "text": "Check out this excellent video explaining sortition from Spectacles:"
+        },
+        "id": "ddb74a674a8daaf601ed961aaa1566668fcc02469df04124843a96a5c9f6d530",
+        "quote": "Check out this excellent video explaining sortition from Spectacles",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://spectacles-portfolio.webflow.io/about": {
+    "checked": "2026-12-23",
+    "document_sha256": "78bd1dbf5245a2c7ab478bf7def3f93313b7967951864c418079fbc03d894e5a",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-23",
+        "context": {
+          "prefix": "- Video Production Studio Home About Contact Who We Are Our Story",
+          "sha256": "1e18a6b26d7c9ccba93416fc9b0cc8f8f27f133cd64a7bcf4dc82ef4add6f8f1",
+          "suffix": "This was the idea behind Spectacles: Tell stories that matter to democracy. And so Spectacles was born \u2014 as a newsletter, in fact! But af",
+          "text": "After graduating the top of their class in Political Science at Kenyon College, Philip and Harry decided they wanted to share some of the knowledge they'd gained with others. This was the idea behind Spectacles:"
+        },
+        "id": "63fe725b321742340772704367cc256586ca75a91c487c5a5aac2d0d1408ed95",
+        "quote": "After graduating the top of their class in Political Science at Kenyon College, Philip and Harry decided they wanted to share some of the knowledge they'd gained with others.",
+        "verified": true
+      }
+    ],
+    "last_modified": "Tue, 22 Dec 2026 01:42:34 GMT"
+  },
   "https://ssir.org/articles/entry/building_democratic_infrastructure": {
     "archive_checked": "2026-12-04",
     "archive_url": "http://web.archive.org/web/20261204144120/https://ssir.org/articles/entry/building_democratic_infrastructure",
@@ -12841,6 +12881,38 @@
         },
         "id": "0d3fff7c1c363ca3feb076b69139e07b8d0e8fa400f03a20fd046f82d6e2e334",
         "quote": "Frontiers of Democratic Lotteries Workshop 18 June, 2026 We're looking for a new Independent Director",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://www.spectacles.news/vision/": {
+    "checked": "2026-12-23",
+    "document_sha256": "86cf37a2bb6b5cb065136631e295d00577f01c351c3a23b893f21c096a762154",
+    "etag": "W/\"93d2-DgSQvjsUUpE68gcQlTAzjSul9Uw\"",
+    "evidence": [
+      {
+        "checked": "2026-12-23",
+        "context": {
+          "prefix": "en. Instantly receive our exclusive handbook on how to spot the biggest threats to democracy when you confirm your email! Our Vision >",
+          "sha256": "994d58e3b6b252b81dd06bfef0d3c1813bc2661f21c132eb016db41765679252",
+          "suffix": "From Hungary to Tunisia, South Africa to the United States, democracy is in decline all around the world. And these problems won\u2019t just go away. If",
+          "text": "> At Spectacles, we believe that liberal democracy is worth preserving and that you can be a part of what keeps it alive. From Hungary to Tunisia, South Africa to the United States, democracy is in decline all around the world. And these problems won\u2019t just go away. If"
+        },
+        "id": "4107fcc28cfd7d7840ee8f7872c0177a8ff910d006865546e28aa1eed0424b8e",
+        "quote": "At Spectacles, we believe that liberal democracy is worth preserving and that you can be a part of what keeps it alive.",
+        "verified": true
+      },
+      {
+        "checked": "2026-12-23",
+        "context": {
+          "prefix": "lysis of what\u2019s going on in the world and what it means for democracy, to provide you with a new way of seeing politics you won\u2019t find anywhere else.",
+          "sha256": "0f126087edae7a903756b453c4373cf79036230ea31a23d4a59e8b856d1dc1b5",
+          "suffix": "To do this, Spectacles has two series: Insight and Focus. Every Monday, Wednesday, and Friday, Insight uses democratic theory to explain a c",
+          "text": "From Hungary to Tunisia, South Africa to the United States, democracy is in decline all around the world. And these problems won\u2019t just go away. If you want to better understand the challenges democracy faces, then Spectacles is here for you. Spectacles gives you analysis of what\u2019s going on in the world and what it means for democracy, to provide you with a new way of seeing politics you won\u2019t find anywhere else. We put democratic principles first, before clickbait or partisan loyalty. To do this, Spectacles has two series: Insight and Focus."
+        },
+        "id": "2cf5c4871ec7e3ab1987c5638650b4b073b114050deac01c16ca8dac183233b9",
+        "quote": "We put democratic principles first, before clickbait or partisan loyalty.",
         "verified": true
       }
     ],
