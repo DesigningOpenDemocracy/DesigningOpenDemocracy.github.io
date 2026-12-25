@@ -22,7 +22,6 @@ location:
   latitude: 64.1355
   longitude: -21.8954
   name: Reykjavík, Iceland
-rss_feed: https://citizens.is/feed
 events:
 - date: '2008-01-01'
   title: Founded by Robert Bjarnason and Gunnar Grimsson

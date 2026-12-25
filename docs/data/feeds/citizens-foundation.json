@@ -1,9 +1,0 @@
-{
-  "feed": "https://citizens.is/feed",
-  "failing": {
-    "error": "HTTP_404",
-    "since": "2026-09-28",
-    "count": 4,
-    "last": "2026-11-20"
-  }
-}

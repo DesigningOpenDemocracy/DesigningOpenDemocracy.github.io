@@ -6254,6 +6254,26 @@
     ],
     "last_modified": null
   },
+  "https://goreeinstitut.org/lancement-de-rise-dialogue-au-goree-institute/": {
+    "checked": "2026-12-25",
+    "document_sha256": "039a7c0837f43115df3d8e07329afcb00944b1184fcac875680bdead0b31b447",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-25",
+        "context": {
+          "prefix": "Lancement de RISE-Dialogue au Gor\u00e9e Institute Actualit\u00e9s, Article de la semaine, RISE 08/12/2026",
+          "sha256": "6cdb9ed04ddf1ba3e46265cfad1fb1f6d22d6465e217e871abf9df1af4498347",
+          "suffix": "Soutenue par la coop\u00e9ration allemande \u00e0 travers la BMZ et la GIZ, cette initiative r\u00e9gionale veut faire du dialogue un vrai levier de paix et de coh\u00e9",
+          "text": "Le Gor\u00e9e Institute lance officiellement RISE-Dialogue le mercredi 9 d\u00e9cembre 2026 sur l\u2019\u00eele de Gor\u00e9e. Soutenue par la coop\u00e9ration allemande \u00e0 travers la BMZ et la GIZ, cette initiative r\u00e9gionale veut faire du dialogue un vrai levier de paix et de coh\u00e9sion sociale au Sahel et en Afrique de l\u2019Ouest."
+        },
+        "id": "0b88d4f9879a1315a4abf166960c9be6a25afb3ff868cab7d763a82a9d4f1025",
+        "quote": "Le Gor\u00e9e Institute lance officiellement RISE-Dialogue le mercredi 9 d\u00e9cembre 2026 sur l\u2019\u00eele de Gor\u00e9e.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
   "https://goreeinstitut.org/symposium-annuel-2026-de-la-reflexion-a-laction-un-tournant-strategique/": {
     "archive_checked": "2026-11-27",
     "archive_sha256": "6b9fe79c9b68b424c0b34e12283ce30eadc3213b5981d0adc1f82e6ccb58989a",
@@ -7633,6 +7653,26 @@
         },
         "id": "b0fd8227f28a6f87992769921772f646b74777e4904d50a3119b254a7b6d22bd",
         "quote": "today the OpenAustralia Foundation is launching a new site They Vote for You",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://ok.org.br/noticia/okbr-lanca-metodologia-do-odi-estados-elaborada-em-parceria-com-pesquisadores-da-fgv-cidades-e-unifesp/": {
+    "checked": "2026-12-25",
+    "document_sha256": "72bcf8cf0e00a7f42992517ef7a615f962f681cbab07e69bff858aa4ebb2db4c",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2026-12-25",
+        "context": {
+          "prefix": "va metodologia do \u00cdndice de Dados Abertos (ODI) para avaliar de forma in\u00e9dita a disponibilidade e a qualidade de dados nos estados brasileiros.",
+          "sha256": "d0d68cce22f95b06fab0fc04edb080e5a17e59a4aaed6ba05f2c3f888c002d8d",
+          "suffix": ", considerando o desenho federativo do pa\u00eds, as atribui\u00e7\u00f5es constitucionais e as \u00e1reas de pol\u00edticas e servi\u00e7os p\u00fablicos essenciais. A avalia\u00e7\u00e3o traz i",
+          "text": "O ODI Estados \u00e9 uma adapta\u00e7\u00e3o da metodologia do ODI Cidades para o escopo estadual, considerando o desenho federativo do pa\u00eds, as atribui\u00e7\u00f5es constitucionais e as \u00e1reas de pol\u00edticas e servi\u00e7os p\u00fablicos essenciais. A avalia\u00e7\u00e3o traz indicadores sobre a abertura e a qualidade de dados de 15 dimens\u00f5es tem\u00e1ticas de pol\u00edticas e servi\u00e7os p\u00fablicos com foco nas compet\u00eancias estaduais, como Educa\u00e7\u00e3o, Sa\u00fade, Finan\u00e7as P\u00fablicas, Meio Ambiente e Seguran\u00e7a P\u00fablica, abordando conjuntos de dados essenciais para o acompanhamento da gest\u00e3o p\u00fablica e o exerc\u00edcio da cidadania."
+        },
+        "id": "47ed56e7504a3ebbe45bdeebe96d73198f31c77099f10b9b03b8ca541f52409a",
+        "quote": "O ODI Estados \u00e9 uma adapta\u00e7\u00e3o da metodologia do ODI Cidades para o escopo estadual",
         "verified": true
       }
     ],

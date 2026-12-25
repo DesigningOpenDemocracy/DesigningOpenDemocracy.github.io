@@ -3,12 +3,12 @@ title: Folio Collective
 type: practice
 status: active
 country: AU
-website: https://folio.org.au
+website: https://www.folio.org.au
 logo: /assets/org-logos/folio-collective.jpg
 contact:
   checked: 2026-08-09
   email: connect@folio.org.au
-  source: https://folio.org.au/Contact
+  source: https://www.folio.org.au/Contact
 summary: A Melbourne-based, nonpartisan not-for-profit forum that runs small-group
   "Folio Conversations" — structured public dialogue between diverse citizens and
   invited expert "Conversation Leaders" on issues of civic and democratic concern
@@ -21,7 +21,7 @@ location:
   longitude: 144.9631
   name: Melbourne, Australia
   precision: city
-rss_feed: https://folio.org.au/events/RSS
+rss_feed: https://www.folio.org.au/events/RSS
 events:
 - date: 2022-10-19
   title: Public integrity, trust and democracy
@@ -123,21 +123,21 @@ Folio sits in similar territory to DOD's own mission — nonpartisan, citizen-fa
 
 ## Links
 
-- Website: [folio.org.au](https://folio.org.au)
-- [Events](https://folio.org.au/events)
-- [Join us / membership](https://folio.org.au/join-us)
+- Website: [folio.org.au](https://www.folio.org.au)
+- [Events](https://www.folio.org.au/events)
+- [Join us / membership](https://www.folio.org.au/join-us)
 
 ## See also
 
 - [Deliberative Democracy](../concepts/deliberative-democracy.md)
 - [Collective Intelligence](../concepts/collective-intelligence.md)
 
-[^home]: ["Folio Collective Limited — Home"](https://folio.org.au/), accessed 9 August 2026. <!-- unquoted: legacy: predates the unquoted: justification convention (added 2026-08-21); not individually reviewed -->
+[^home]: ["Folio Collective Limited — Home"](https://www.folio.org.au/), accessed 9 August 2026. <!-- unquoted: legacy: predates the unquoted: justification convention (added 2026-08-21); not individually reviewed -->
 
-[^events]: ["Folio Collective Limited — Events"](https://folio.org.au/events), accessed 9 August 2026. <!-- unquoted: legacy: predates the unquoted: justification convention (added 2026-08-21); not individually reviewed -->
+[^events]: ["Folio Collective Limited — Events"](https://www.folio.org.au/events), accessed 9 August 2026. <!-- unquoted: legacy: predates the unquoted: justification convention (added 2026-08-21); not individually reviewed -->
 
-[^join-us]: ["Folio Collective Limited — Join us"](https://folio.org.au/join-us), accessed 9 August 2026. <!-- unquoted: legacy: predates the unquoted: justification convention (added 2026-08-21); not individually reviewed -->
+[^join-us]: ["Folio Collective Limited — Join us"](https://www.folio.org.au/join-us), accessed 9 August 2026. <!-- unquoted: legacy: predates the unquoted: justification convention (added 2026-08-21); not individually reviewed -->
 
-[^team]: ["The Folio Team"](https://folio.org.au/Folio-Team), accessed 9 August 2026. <!-- unquoted: legacy: predates the unquoted: justification convention (added 2026-08-21); not individually reviewed -->
+[^team]: ["The Folio Team"](https://www.folio.org.au/Folio-Team), accessed 9 August 2026. <!-- unquoted: legacy: predates the unquoted: justification convention (added 2026-08-21); not individually reviewed -->
 
-[^event-state-of-nature]: ["State of Nature - Have we fallen out of love with nature?"](https://folio.org.au/event-6451621), Folio Collective event page, accessed 9 August 2026. <!-- unquoted: legacy: predates the unquoted: justification convention (added 2026-08-21); not individually reviewed -->
+[^event-state-of-nature]: ["State of Nature - Have we fallen out of love with nature?"](https://www.folio.org.au/event-6451621), Folio Collective event page, accessed 9 August 2026. <!-- unquoted: legacy: predates the unquoted: justification convention (added 2026-08-21); not individually reviewed -->

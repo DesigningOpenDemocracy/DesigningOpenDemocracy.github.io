@@ -54,8 +54,24 @@ events:
   notable_reason: Strategic pivot of the Institute's flagship annual symposium
   kind: gathering
   type: conference
+- date: '2026-12-09'
+  title: Launched RISE-Dialogue, a six-country dialogue and conflict-prevention initiative
+    for the Sahel and West Africa
+  url: https://goreeinstitut.org/lancement-de-rise-dialogue-au-goree-institute/
+  quote: Le Gorée Institute lance officiellement RISE-Dialogue le mercredi 9 décembre
+    2026 sur l’île de Gorée.
+  note: 'Translation: "The Gorée Institute officially launches RISE-Dialogue on Wednesday
+    9 December 2026 on Gorée Island." The initiative covers Burkina Faso, Mali, Mauritania,
+    Niger, Senegal and Chad, and is supported by German development cooperation (BMZ
+    and GIZ). The source was published the day before the launch.'
+  proof_level: high
+  url_checked: '2026-12-25'
+  notable: medium
+  notable_reason: Launch of a regional dialogue programme
+  kind: launch
 activity:
   dod:
+    checked: 2026-09-17
     date: 2026-09-17
     note: Direct fetch timed out twice (network issue reaching goreeinstitut.org);
       corroborated active via web search — org's own site indexes a 24-26 Mar 2026
@@ -63,13 +79,12 @@ activity:
       as an event) and a 16-17 Feb 2026 Dakar regional democracy conference. Mission/location
       unchanged.
     url: https://goreeinstitut.org
-    checked: 2026-09-17
   rss:
+    checked: 2026-12-25
     date: 2026-12-24
     note: 'Latest post: RISE | Au Niger, les mécanismes traditionnels de paix attendent
       d’être mieux rec'
     url: https://goreeinstitut.org/au-niger-les-mecanismes-traditionnels-de-paix-tiennent-bon-mais-attendent-detre-mieux-reconnus/
-    checked: 2026-12-25
 last_checked: '2026-09-17'
 ---
 

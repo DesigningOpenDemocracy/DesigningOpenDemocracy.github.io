@@ -21,7 +21,6 @@ location:
   longitude: 144.9631
   name: Melbourne, Australia
   precision: city
-rss_feed: https://democrats.org.au/rss.xml
 events:
 - date: '1977-01-01'
   title: Founded by Don Chipp, emerging from the Liberal Party split, running on 'keeping

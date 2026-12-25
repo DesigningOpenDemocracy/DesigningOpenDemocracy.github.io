@@ -53,18 +53,35 @@ events:
   notable_reason: Absorbed an early, influential civic-tech project
   kind: news
   type: other
+- date: '2026-12-04'
+  title: Announced the ODI Estados methodology, extending its Open Data Index from
+    cities to Brazil's states
+  url: https://ok.org.br/noticia/okbr-lanca-metodologia-do-odi-estados-elaborada-em-parceria-com-pesquisadores-da-fgv-cidades-e-unifesp/
+  quote: O ODI Estados é uma adaptação da metodologia do ODI Cidades para o escopo
+    estadual
+  note: 'Translation: "ODI Estados is an adaptation of the ODI Cidades methodology
+    to the state level." Developed with researchers from FGV Cidades and Unifesp,
+    it assesses the openness and quality of state government data across 15 policy
+    areas. OKBR first presented it in November 2026 and published this announcement
+    on 4 December.'
+  proof_level: high
+  url_checked: '2026-12-25'
+  notable: medium
+  notable_reason: New open data index for state governments
+  kind: news
+  type: publication
 activity:
   dod:
+    checked: 2026-09-19
     date: 2026-09-19
     note: Site live, actively publishing through Sept 2026
     url: https://ok.org.br
-    checked: 2026-09-19
   rss:
+    checked: 2026-12-25
     date: 2026-12-04
     note: 'Latest post: OKBR lança metodologia do ODI Estados, elaborada em parceria
       com pesquisadores d'
     url: https://ok.org.br/noticia/okbr-lanca-metodologia-do-odi-estados-elaborada-em-parceria-com-pesquisadores-da-fgv-cidades-e-unifesp/
-    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 
