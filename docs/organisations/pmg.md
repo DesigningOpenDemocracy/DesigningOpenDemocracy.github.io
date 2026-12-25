@@ -79,7 +79,7 @@ activity:
     date: 2026-12-14
     note: Latest news page scraped
     url: https://pmg.org.za/blog/
-    checked: 2026-12-18
+    checked: 2026-12-25
 last_checked: '2026-09-20'
 ---
 

@@ -1,4 +1,28 @@
 {
-  "probed": "2026-10-02",
-  "sitemap": "https://www.fusionparty.org.au/sitemap_index.xml"
+  "feed": "https://www.fusionparty.org.au/rss",
+  "latest": "2026-10-08",
+  "span_days": 1392,
+  "items": [
+    {
+      "date": "2026-10-08",
+      "title": "Submissions Lodged: Melton City Council Public Questions - Fusion Party",
+      "url": "https://www.fusionparty.org.au/submission-melton-pq657/"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "Submission Lodged: Mickleham Road Upgrade - Stage 2 - Fusion Party",
+      "url": "https://www.fusionparty.org.au/mickleham_road_upgrade/"
+    },
+    {
+      "date": "2026-07-10",
+      "title": "Q2 Newsletter - Fusion Party",
+      "url": "https://www.fusionparty.org.au/q2_newsletter/",
+      "routine": [
+        "newsletter or roundup"
+      ]
+    }
+  ],
+  "fetch": {
+    "last_modified": "Mon, 16 Nov 2026 06:32:27 GMT"
+  }
 }

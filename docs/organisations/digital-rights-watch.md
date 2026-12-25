@@ -100,7 +100,7 @@ activity:
     date: 2026-11-24
     note: 'Latest post: How Can Democracy Survive AI?'
     url: /democracy-and-AI/
-    checked: 2026-11-27
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 

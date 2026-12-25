@@ -72,10 +72,10 @@ activity:
     url: https://chinademocrats.org/en
     checked: 2026-09-28
   rss:
-    date: 2026-12-12
-    note: 'Latest post: “恐惧与恩惠”：印度修宪扩议会与选区重划的政治'
-    url: https://chinademocrats.org/?p=8171
-    checked: 2026-12-18
+    date: 2026-12-19
+    note: 'Latest post: 全球474名记者身陷囹圄，中国仍是最大“记者监狱”：无国界记者2026年度报告'
+    url: https://chinademocrats.org/?p=8227
+    checked: 2026-12-25
 last_checked: '2026-09-28'
 ---
 

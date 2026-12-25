@@ -64,11 +64,10 @@ activity:
     url: https://www.movilizatorio.org
     checked: 2026-09-19
   rss:
-    date: 2026-09-30
-    note: 'Latest post: Un mensaje desde el corazón del mundo: sobre la inteligencia
-      artificial'
-    url: https://www.movilizatorio.org/un-mensaje-desde-el-corazon-del-mundo-sobre-la-inteligencia-artificial/
-    checked: 2026-11-27
+    date: 2026-12-21
+    note: 'Latest post: Informe de gestión 2025'
+    url: https://www.movilizatorio.org/informe-2025/
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 

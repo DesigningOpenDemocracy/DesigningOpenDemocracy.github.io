@@ -341,8 +341,8 @@
     "last_modified": null
   },
   "https://australiainstitute.org.au/event/dr-hugh-saddler-memorial-lecture-2026-shane-rattenbury/": {
-    "archive_checked": "2026-12-18",
-    "archive_url": "http://web.archive.org/web/20261218092329/https://australiainstitute.org.au/event/dr-hugh-saddler-memorial-lecture-2026-shane-rattenbury/",
+    "archive_checked": "2026-12-25",
+    "archive_url": "http://web.archive.org/web/20261225100751/https://australiainstitute.org.au/event/dr-hugh-saddler-memorial-lecture-2026-shane-rattenbury/",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-04",
     "checked": "2026-08-26",
@@ -363,9 +363,9 @@
     "last_modified": "Thu, 20 Aug 2026 15:45:45 GMT"
   },
   "https://australiainstitute.org.au/events/climate-integrity-summit/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "325ef82ab84b722a266112aae036411a7d91249c3c073dcff8cbb0dafa9e3263",
-    "archive_url": "http://web.archive.org/web/20261115203200/https://australiainstitute.org.au/events/climate-integrity-summit/",
+    "archive_url": "http://web.archive.org/web/20261225100809/https://australiainstitute.org.au/events/climate-integrity-summit/",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-04",
     "checked": "2026-08-26",
@@ -399,9 +399,9 @@
     "last_modified": "Thu, 20 Aug 2026 04:39:23 GMT"
   },
   "https://australiainstitute.org.au/post/legislation-requiring-real-time-disclosure-of-political-donations-could-pass-this-week/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "836ae11191a9e7068c37c2143588a6c3abdbf539e6735464e9576d11e85ee472",
-    "archive_url": "http://web.archive.org/web/20260821055946/https://australiainstitute.org.au/post/legislation-requiring-real-time-disclosure-of-political-donations-could-pass-this-week/",
+    "archive_url": "http://web.archive.org/web/20261225104225/https://australiainstitute.org.au/post/legislation-requiring-real-time-disclosure-of-political-donations-could-pass-this-week/",
     "blocked": "HTTP_403",
     "blocked_since": "2026-11-06",
     "checked": "2026-08-26",
@@ -454,7 +454,7 @@
     "last_modified": "Tue, 25 Nov 2025 21:34:43 GMT"
   },
   "https://bethnoveck.medium.com/was-vtaiwan-such-a-big-flop-after-all-d6b365f916dc": {
-    "archive_checked": "2026-12-11",
+    "archive_checked": "2026-12-25",
     "archive_url": "http://web.archive.org/web/20260904075928/https://bethnoveck.medium.com/was-vtaiwan-such-a-big-flop-after-all-d6b365f916dc",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
@@ -694,14 +694,15 @@
     "last_modified": null
   },
   "https://budgit.org/contact/": {
-    "archive_checked": "2026-10-23",
-    "archive_url": "http://web.archive.org/web/20261006212958/https://budgit.org/contact/",
-    "checked": "2026-10-23",
-    "document_sha256": "1edfffb8022fda2849cad16a3a9a57847a11f39a172e3d9ed522d6381bafada3",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "3bf935a054430dcfc402512628a7de12ea1e7da81ccf7efa3ecfd39113554c8f",
+    "archive_url": "http://web.archive.org/web/20261225105533/https://budgit.org/contact/",
+    "checked": "2026-12-25",
+    "document_sha256": "82a55e1253c7d9379f0407cce4f91d24ab5249158c3348ce4893d493bfa15566",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "E extension, Plot 1856, Road 9, Apo resettlement Abuja (+234) 908 333 1633 [email protected]",
           "sha256": "c78fa9facdec7fda94d4426e3e004589983efd63b3e2c5b91b5df51e19a253b2",
@@ -716,9 +717,9 @@
     "last_modified": null
   },
   "https://cafsa.org.au/cafsa/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "6c652d3975a92e5ae74cc4fada9235af50045abeaf9d07f250c630d960853289",
-    "archive_url": "http://web.archive.org/web/20261218092738/https://cafsa.org.au/cafsa/",
+    "archive_url": "http://web.archive.org/web/20261225100845/https://cafsa.org.au/cafsa/",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-04",
     "checked": "2026-08-28",
@@ -741,15 +742,15 @@
     "last_modified": null
   },
   "https://canberra-alliance.org.au/event/2026-capad-agm/": {
-    "archive_checked": "2026-10-23",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "89d3628e81c22001ba0a2add8a544cf0140eb1a4519863a500be4c8a4abfabe4",
     "archive_url": "http://web.archive.org/web/20261011111458/https://canberra-alliance.org.au/event/2026-capad-agm/",
-    "checked": "2026-10-23",
+    "checked": "2026-12-25",
     "document_sha256": "89d3628e81c22001ba0a2add8a544cf0140eb1a4519863a500be4c8a4abfabe4",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "0 AEST \u00ab Spotlight on Community Councils A Larger Assembly \u2013 Do more MLA\u2019s make for Better Government? \u00bb",
           "sha256": "9f2460966f61721c96b7c008007aa71ee8cb5de4c098448b8df2ea559e3ba1fb",
@@ -761,7 +762,7 @@
         "verified": true
       }
     ],
-    "last_modified": "Fri, 23 Oct 2026 04:32:05 GMT"
+    "last_modified": "Fri, 25 Dec 2026 21:11:18 GMT"
   },
   "https://canberra-alliance.org.au/event/a-citizens-assembly-for-the-act/": {
     "archive_checked": "2026-11-06",
@@ -1052,7 +1053,7 @@
     "last_modified": "Thu, 27 Aug 2026 10:49:55 GMT"
   },
   "https://civictech.africa/ctif/underthehood/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "2d9c02b639fd443e52ffb1625986e222a57448b06b138733058391a9dcd7937e",
     "archive_url": "http://web.archive.org/web/20261218093556/https://civictech.africa/ctif/underthehood/",
     "blocked": "HTTP_403",
@@ -1147,9 +1148,9 @@
     "last_modified": null
   },
   "https://commonslibrary.parliament.uk/research-briefings/cbp-10876/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "394e3612c48fcaa46f81eedf9685aed6cdff5bfeaeb6ddcb7f0fcd1f10cf2c30",
-    "archive_url": "http://web.archive.org/web/20261218101735/https://commonslibrary.parliament.uk/research-briefings/cbp-10876/",
+    "archive_url": "http://web.archive.org/web/20261225104828/https://commonslibrary.parliament.uk/research-briefings/cbp-10876/",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
     "evidence": [
@@ -1212,14 +1213,15 @@
     "last_modified": null
   },
   "https://congress.crowd.law/case-vtaiwan.html": {
-    "archive_checked": "2026-10-23",
-    "archive_url": "http://web.archive.org/web/20260802154958/https://congress.crowd.law/case-vtaiwan.html",
-    "checked": "2026-10-23",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "d3f636aed32f09fb3297da95aace5e50eb0ccbfc946a1f81f8660c8c7fa9a159",
+    "archive_url": "http://web.archive.org/web/20261225103934/https://congress.crowd.law/case-vtaiwan.html",
+    "checked": "2026-12-25",
     "document_sha256": "d3f636aed32f09fb3297da95aace5e50eb0ccbfc946a1f81f8660c8c7fa9a159",
     "etag": "W/\"5f87868d-f01e\"",
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "ebate over the country\u2019s policies regarding taxis and the ride-hailing app Uber. Participation statistics from this process were as follows:",
           "sha256": "30add457c7d4a9687b5f00fd24daa8d575219b566f1481853d1246c8fcb76cd0",
@@ -1231,7 +1233,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "tizen participation-- led the protests. The Taiwanese government responded to the demonstration by acknowledging the public\u2019s peaceful demands.",
           "sha256": "92d8cb0537b0ba88dda059e4ffa8763b759f05f5ec7fd756c452de3d7fbeb1d5",
@@ -1246,17 +1248,17 @@
     "last_modified": "Wed, 14 Oct 2020 23:15:25 GMT"
   },
   "https://connecticut.news12.com/connecticut-lottery-selects-members-for-property-tax-assembly": {
-    "archive_checked": "2026-10-23",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "40cfa8ae60d0cc10cd697a87d3c7643b0fcd8595ffdd94b3601dd30a9b3bd975",
     "archive_url": "http://web.archive.org/web/20261023090219/https://connecticut.news12.com/connecticut-lottery-selects-members-for-property-tax-assembly",
-    "checked": "2026-10-23",
-    "document_sha256": "40cfa8ae60d0cc10cd697a87d3c7643b0fcd8595ffdd94b3601dd30a9b3bd975",
+    "checked": "2026-12-25",
+    "document_sha256": "9a69ae285e7316304d39f94cfae7a88fbb148f5fa6c1151b18f9c3a0425cbde2",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
-          "prefix": "geport Students evacuated after leak reported at St. Luke's School in New Canaan",
+          "prefix": "Norwalk man sentenced for his involvement in 2023 Bridgeport carjacking and kidnapping",
           "sha256": "488c33924e7829b21cbd2d65e5fdc623421271751898342a6437182c1dff4af4",
           "suffix": "of the Connecticut Citizens\u2019 Assembly on Property Taxes. Ball 29 was chosen from 40 numbered lottery balls, with each ball representing a group",
           "text": "The Connecticut Lottery Corporation on Thursday conducted a public drawing to select members of the Connecticut Citizens\u2019 Assembly on Property Taxes."
@@ -1266,7 +1268,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "mbered lottery balls, with each ball representing a group of 110 eligible Connecticut residents. The selected group will serve on the assembly.",
           "sha256": "e79d54595261ff2774df89ac9b56e24aaec5f3c36bc1249cab8d51338e320351",
@@ -1419,15 +1421,15 @@
     "last_modified": "Fri, 06 Nov 2026 08:42:47 GMT"
   },
   "https://cpj.org/2026/08/kazakhstan-sentences-journalist-gulnara-bazhkenova-to-eight-years-in-prison-as-pre-election-press-crackdown-intensifies/": {
-    "archive_checked": "2026-10-30",
-    "archive_sha256": "466cd9969adc2da84f57a2b452ea3b978f06403b32512878395b052901f0c71f",
-    "archive_url": "http://web.archive.org/web/20260906063549/https://cpj.org/2026/08/kazakhstan-sentences-journalist-gulnara-bazhkenova-to-eight-years-in-prison-as-pre-election-press-crackdown-intensifies/",
-    "checked": "2026-10-30",
-    "document_sha256": "6c231647234717da2cd05461d22b17cdb9156edc3970b14dcf50f05774840c86",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "6c231647234717da2cd05461d22b17cdb9156edc3970b14dcf50f05774840c86",
+    "archive_url": "http://web.archive.org/web/20261217180936/https://cpj.org/2026/08/kazakhstan-sentences-journalist-gulnara-bazhkenova-to-eight-years-in-prison-as-pre-election-press-crackdown-intensifies/",
+    "checked": "2026-12-25",
+    "document_sha256": "24f149fed868ab398a740caa8725b57827945a34a763030c0a55f68c500a4178",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-30",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "er forms of public engagement, as well as on holding managerial or financially responsible positions in media-related organizations,\u201d it said. \u201c",
           "sha256": "558375095b7d7387e7711010ecf111ca731e09679429ceda44828665f9b5f9b5",
@@ -1633,9 +1635,9 @@
     "last_modified": null
   },
   "https://demnext.substack.com/p/looking-back-moving-forward-democracynexts": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "12a44e29b4d9691d455000ea2b5b2f62c10d6564a5a10280a28496c38cf83d8c",
-    "archive_url": "http://web.archive.org/web/20261218093903/https://demnext.substack.com/p/looking-back-moving-forward-democracynexts",
+    "archive_url": "http://web.archive.org/web/20261225101754/https://demnext.substack.com/p/looking-back-moving-forward-democracynexts",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-04",
     "checked": "2026-08-26",
@@ -2162,9 +2164,9 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/2024_Northern_Territory_general_election": {
-    "archive_checked": "2026-12-11",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "4bffe750db0cfa46b96e581bae3028de63098636d9c21960b6a1e0fd7f8437ea",
-    "archive_url": "http://web.archive.org/web/20261120115408/https://en.wikipedia.org/wiki/2024_Northern_Territory_general_election",
+    "archive_url": "http://web.archive.org/web/20261030102717/https://en.wikipedia.org/wiki/2024_Northern_Territory_general_election",
     "blocked": "HTTP_429",
     "blocked_since": "2026-10-07",
     "checked": "2026-09-04",
@@ -2358,7 +2360,10 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/2026_Philippine_barangay_and_Sangguniang_Kabataan_elections": {
-    "checked": "2026-10-07",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "2f405e89b2ca23df1bc5439243882868453732b66ec9633d0e43057d8a268834",
+    "archive_url": "http://web.archive.org/web/20260818025555/https://en.wikipedia.org/wiki/2026_Philippine_barangay_and_Sangguniang_Kabataan_elections",
+    "checked": "2026-12-25",
     "document_sha256": "31a36108a27586af9a49d842e90094a2698c2a231c18038ddb7fd1a0b2feca84",
     "etag": null,
     "evidence": [
@@ -2375,7 +2380,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-07",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "o veto the bill postponing the election. President Marcos signed Republic Act No. 12326 into law on September 24, amending Republic Act No. 12232 and",
           "sha256": "10aba56929acde1ba9b5e4e0be781084e3f8552c51a5b44bfd6715ee41bbd2f5",
@@ -2617,9 +2622,9 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/2027_New_South_Wales_state_election": {
-    "archive_checked": "2026-12-04",
-    "archive_sha256": "52f34952c1e5b74e0a0062163e7b7f72714eb35ab101abd2e8d3019d6a25ccfd",
-    "archive_url": "http://web.archive.org/web/20261204145520/https://en.wikipedia.org/wiki/2027_New_South_Wales_state_election",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "f9aa9da7dc8a79a9433455c5b4d9979ba63070f6ebdbc23307dd3783ae46bb0b",
+    "archive_url": "http://web.archive.org/web/20261206122905/https://en.wikipedia.org/wiki/2027_New_South_Wales_state_election",
     "blocked": "HTTP_429",
     "blocked_since": "2026-10-07",
     "checked": "2026-09-02",
@@ -2688,7 +2693,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/2028_Queensland_state_election": {
-    "archive_checked": "2026-12-11",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "63d76a61a7bf6f0764c12a67dd24b38976a35da7352b9fa86a88c64c1b9dd101",
     "archive_url": "http://web.archive.org/web/20261120115546/https://en.wikipedia.org/wiki/2028_Queensland_state_election",
     "blocked": "HTTP_429",
@@ -2761,7 +2766,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/2030_South_Australian_state_election": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "8de4300dbd6eaba52976380a73c422de6e2389972556e30ec71a133cf263ba42",
     "archive_url": "http://web.archive.org/web/20261209081139/https://en.wikipedia.org/wiki/2030_South_Australian_state_election",
     "blocked": "HTTP_429",
@@ -2807,9 +2812,9 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Anti-Corruption_Foundation": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "b8972d6b93990212b783fbb099a79e9b25056dddac83106349c9d702a3c78ce3",
-    "archive_url": "http://web.archive.org/web/20261217195615/https://en.wikipedia.org/wiki/Anti-Corruption_Foundation",
+    "archive_url": "http://web.archive.org/web/20261219211645/https://en.wikipedia.org/wiki/Anti-Corruption_Foundation",
     "blocked": "HTTP_429",
     "blocked_since": "2026-08-29",
     "checked": "2026-08-29",
@@ -2876,7 +2881,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Athenian_democracy": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "eef7c52d754c42dc6bd8a2a249a72101dfd61fdf9921fc13c511e706629051f1",
     "archive_url": "http://web.archive.org/web/20261211195737/https://en.wikipedia.org/wiki/Athenian_democracy",
     "blocked": "HTTP_429",
@@ -3063,7 +3068,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Chinese_People%27s_Political_Consultative_Conference": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "df6ee3f16c2da62423dafef82a4e06a496007aece7f026a7f689cef69c2fad79",
     "archive_url": "http://web.archive.org/web/20261208060333/https://en.wikipedia.org/wiki/Chinese_People%27s_Political_Consultative_Conference",
     "blocked": "HTTP_429",
@@ -3128,7 +3133,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Confederation_of_Indigenous_Nationalities_of_Ecuador": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "023c5772254f33e71a89a6777be314e6b38c893967bc9da9173fe0a38443806c",
     "archive_url": "http://web.archive.org/web/20261129113554/https://en.wikipedia.org/wiki/Confederation_of_Indigenous_Nationalities_of_Ecuador",
     "blocked": "HTTP_429",
@@ -3369,12 +3374,15 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Elections_in_Sweden": {
-    "checked": "2026-11-06",
-    "document_sha256": "c78282cbbedd6b9122d0248be5e5ab78b6846084a88745ec0992294681447013",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "a7a64ab1c78c6abdd1d3b7ecf38099c2309a776acf32e191bf80bf514b7819d8",
+    "archive_url": "http://web.archive.org/web/20261106113657/https://en.wikipedia.org/wiki/Elections_in_Sweden",
+    "checked": "2026-12-25",
+    "document_sha256": "7f90b24313e822b1d9423c5377005ea7a87953ae6c90e236afe25c3e468ba8a7",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-11-06",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "d on 13 September 2026. The most recent Swedish election to the European Parliament was held on 9 June 2024. == Electoral system == === Dates ===",
           "sha256": "6e83d8781dacddd10ba9b15687259010a1e9f8cd91e06f4f670b38708449d05b",
@@ -3413,9 +3421,9 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Electoral_Reform_Society": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "2daf8ec793d46259f4fde0eb7c14055ea5eab5c6b78226c2dbac591ff2b26416",
-    "archive_url": "http://web.archive.org/web/20261115203210/https://en.wikipedia.org/wiki/Electoral_Reform_Society",
+    "archive_url": "http://web.archive.org/web/20261225101840/https://en.wikipedia.org/wiki/Electoral_Reform_Society",
     "blocked": "HTTP_429",
     "blocked_since": "2026-10-23",
     "checked": "2026-08-26",
@@ -3526,7 +3534,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/FairVote": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "d2bf241458755e1b3d9756f12a71c52913afe8dd64b253becbefcb24df3900be",
     "archive_url": "http://web.archive.org/web/20261030161637/https://en.wikipedia.org/wiki/FairVote",
     "blocked": "HTTP_429",
@@ -3641,7 +3649,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/G0v_movement": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "eac67cb7c3adb29d35d5677070b78ab29c12626ecf141420d62e658bc07c8840",
     "archive_url": "http://web.archive.org/web/20261120111822/https://en.wikipedia.org/wiki/G0v_movement",
     "blocked": "HTTP_429",
@@ -4043,15 +4051,15 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Katie_Fahey": {
-    "archive_checked": "2026-10-02",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "2866e7c429848903b4a22383bee4cb35648ae4d779a5d5877b8064a7f3b631ce",
     "archive_url": "http://web.archive.org/web/20260923011647/https://en.wikipedia.org/wiki/Katie_Fahey",
-    "checked": "2026-10-02",
-    "document_sha256": "8ac5248b75a5664be323e62f69ff997cd99208df4d8ab5d6f67220092f05f8e6",
+    "checked": "2026-12-25",
+    "document_sha256": "e503db7783abcd874355783aefd0c34df3b76b6853b7e904a7da40adea32619b",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-02",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "how they thought a fair redistricting system should work. Volunteers also studied other states' systems and sought advice from election law experts.",
           "sha256": "a2efc32c8837a20030edc82ac14dc7646e3cf766b699346dd81258dcc44f026e",
@@ -4208,9 +4216,9 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Local_government_in_Victoria": {
-    "archive_checked": "2026-12-11",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "336335608726f5fcb557e8ca5c4b0fc91acf82c378aae6a64be628ac49b2d7e8",
-    "archive_url": "http://web.archive.org/web/20261208211545/https://en.wikipedia.org/wiki/Local_government_in_Victoria",
+    "archive_url": "http://web.archive.org/web/20261213072850/https://en.wikipedia.org/wiki/Local_government_in_Victoria",
     "blocked": "HTTP_429",
     "blocked_since": "2026-08-22",
     "checked": "2026-08-22",
@@ -4276,14 +4284,15 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Make_It_16_(New_Zealand)": {
-    "archive_checked": "2026-10-23",
-    "archive_url": "http://web.archive.org/web/20260816154141/https://en.wikipedia.org/wiki/Make_It_16_(New_Zealand)",
-    "checked": "2026-10-23",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "d2e75892bb1e66eb37cf0db9ba69b940a43d652732ca27ec7264bafb519e14a6",
+    "archive_url": "http://web.archive.org/web/20261115203217/https://en.wikipedia.org/wiki/Make_It_16_(New_Zealand)",
+    "checked": "2026-12-25",
     "document_sha256": "15ec682659b34f35698dc2ce502f4c5379f399d35e53cdab5e7f16b42069797e",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "s has been the third time Youth Parliament was used as a medium to call for lowering the voting age. === Legal action === In late 2019, Make It 16",
           "sha256": "7355fb7e268741949b9929c506c747e4d0df0733c6e3aa7f7ea13ebdec2d18dd",
@@ -4294,7 +4303,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "ign group led by youth in New Zealand that campaigns for the lowering the voting age in general and local elections to 16. == History == Make It 16",
           "sha256": "c41291a3589d30714666edd72fa0e639ae2a5e084191ea0c703bb15ce1dbac5d",
@@ -4305,7 +4314,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "e voting age was age discrimination, it was a justified limitation. Make It 16 appealled the decision by the High Court, and on 14 December 2020, the",
           "sha256": "63bdbf8b9dc621ddb752747d53f98b8376d23be8119db961d715977d582b10a5",
@@ -4316,7 +4325,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "Te P\u0101ti M\u0101ori candidate Hana-Rawhiti Maipi-Clarke, Make It 16 co-director Thomas Brocherie, and Young Greens equity officer Johnny Bentley-Cribb The",
           "sha256": "45ea23a861a056d62420869446187078c0e3913a7ed11ed8558cd6ade6c5e43f",
@@ -4327,7 +4336,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "aking the court's ruling as a win and would likely be appealing to the Supreme Court to seek a declaration of inconsistency. On 21 November 2022, the",
           "sha256": "cead3e250b926ccf51a5af5b8a07e5642946a7c514af5bba8928cce5566b3fa9",
@@ -4418,7 +4427,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Movement_for_Quality_Government_in_Israel": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "f46b6b78ff7edc4f0ba57d6f6ebbb205dc972e7a327afe7d06bda79394cb97ed",
     "archive_url": "http://web.archive.org/web/20261120112742/https://en.wikipedia.org/wiki/Movement_for_Quality_Government_in_Israel",
     "blocked": "HTTP_429",
@@ -4660,7 +4669,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/OneVoice_Movement": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "4a926f7cbb4acafddf75d984ea59c0de87651111ad3e13d05e61c26116b507fd",
     "archive_url": "http://web.archive.org/web/20261120111304/https://en.wikipedia.org/wiki/OneVoice_Movement",
     "blocked": "HTTP_429",
@@ -4718,7 +4727,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/OpenAustralia_Foundation": {
-    "archive_checked": "2026-12-11",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "86f81cf9ed96596d364fd7eb15734b2e62e333ec4e2063f16aa4d290c80fbcce",
     "archive_url": "http://web.archive.org/web/20261120114933/https://en.wikipedia.org/wiki/OpenAustralia_Foundation",
     "blocked": "HTTP_429",
@@ -4744,12 +4753,12 @@
     "archive_checked": "2026-10-23",
     "archive_sha256": "6da1730f6e28b6b887c1d442d6a5266422d86cb30811ad78a20fe5bc9435e381",
     "archive_url": "http://web.archive.org/web/20261017194638/https://en.wikipedia.org/wiki/Open_Society_Foundations",
-    "checked": "2026-10-23",
+    "checked": "2026-12-25",
     "document_sha256": "0fa4b177bbe3fb6537470941949d90914f052f9018bce313d279a75d5d915b00",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "Open Society Foundations (OSF), formerly the Open Society Institute,",
           "sha256": "2d6fe1da0072a2ef92c05771c0f2c03888c05e63ef1ed706d819f7d064136b09",
@@ -4761,7 +4770,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "tacks that targeted other institutions, such as the Democratic National Committee. In 2017, Soros transferred $18 billion to the foundation. In 2023,",
           "sha256": "aa1245b9b0364b180a039eb12046e00c0a7ec6d9d01447de6a74917e40593a55",
@@ -4960,15 +4969,15 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Random_ballot": {
-    "archive_checked": "2026-10-09",
-    "archive_sha256": "0106c0e683e428091bc94c47989ce4b447920575999d08f4102918504bb5faee",
-    "archive_url": "http://web.archive.org/web/20260921194649/https://en.wikipedia.org/wiki/Random_ballot",
-    "checked": "2026-10-09",
-    "document_sha256": "3b062aac1f9e1e79fcd0ceba28cd1cba3db91a83e98851ed0612b4a0b10a5050",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "d9412c4c467c3f0cc5cf85c88e8a0dcec9df7f338bfbc5c27a0fa4a8f6ae9c97",
+    "archive_url": "http://web.archive.org/web/20261107034655/https://en.wikipedia.org/wiki/Random_ballot",
+    "checked": "2026-12-25",
+    "document_sha256": "d02190c91b48a8802364efed981e0e559b5ad406000bb0578f6a3927325d4f95",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-09",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "A random ballot, or random dictatorship,",
           "sha256": "2057a402d8a7c24ce54211cce01ed1cc05c5a1e4f0ca29c92328b98061cb79fc",
@@ -4980,7 +4989,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-09",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "random serial (or sequential) dictatorship, which repeats the procedure and draws another ballot if multiple candidates are tied on the first ballot.",
           "sha256": "2057a402d8a7c24ce54211cce01ed1cc05c5a1e4f0ca29c92328b98061cb79fc",
@@ -4992,7 +5001,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-09",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "rst described in 1984 by Akhil Reed Amar. The rule is rarely, if ever, proposed as a genuine electoral system, as such a method (in Gibbard's words) \"",
           "sha256": "2057a402d8a7c24ce54211cce01ed1cc05c5a1e4f0ca29c92328b98061cb79fc",
@@ -5004,7 +5013,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-09",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "ts all voters equally while still being strategyproof in all situations. Its application to elections was first described in 1984 by Akhil Reed Amar.",
           "sha256": "2057a402d8a7c24ce54211cce01ed1cc05c5a1e4f0ca29c92328b98061cb79fc",
@@ -5016,7 +5025,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-09",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "mar. The rule is rarely, if ever, proposed as a genuine electoral system, as such a method (in Gibbard's words) \"leaves too much to chance\". However,",
           "sha256": "2057a402d8a7c24ce54211cce01ed1cc05c5a1e4f0ca29c92328b98061cb79fc",
@@ -5028,7 +5037,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-09",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "by Allan Gibbard, who showed it to be the unique social choice rule that treats all voters equally while still being strategyproof in all situations.",
           "sha256": "2057a402d8a7c24ce54211cce01ed1cc05c5a1e4f0ca29c92328b98061cb79fc",
@@ -5297,7 +5306,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/The_Helen_Clark_Foundation": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "5ccabbe9cba1a6296b7f9a88396a31d39cfe6ced6ea8d36e4fe2eaf23807784b",
     "archive_url": "http://web.archive.org/web/20261120112048/https://en.wikipedia.org/wiki/The_Helen_Clark_Foundation",
     "blocked": "HTTP_429",
@@ -5421,7 +5430,7 @@
     "last_modified": null
   },
   "https://en.wikipedia.org/wiki/Vietnam_Fatherland_Front": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "4592733e092e6c4cd4a57da1b9ca1832042613bbe92ed6436c8aedc9fe3b09e5",
     "archive_url": "http://web.archive.org/web/20261120113832/https://en.wikipedia.org/wiki/Vietnam_Fatherland_Front",
     "blocked": "HTTP_429",
@@ -5616,7 +5625,7 @@
     "last_modified": null
   },
   "https://events.humanitix.com/citizen-assemblies-policy-without-politics-national-conference": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "8897140b18e9e3b8f5807f792b2dae860073604e576593084bb3fc2fcabb461e",
     "archive_url": "http://web.archive.org/web/20261218092846/https://events.humanitix.com/citizen-assemblies-policy-without-politics-national-conference",
     "blocked": "HTTP_403",
@@ -5683,16 +5692,16 @@
     "blocked_since": "2026-08-25"
   },
   "https://events.humanitix.com/protecting-victoria-s-democracy-ahead-of-state-s-largest-ever-election": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "ecd25dc4f0178da54705d1e6cedff46740599c2682526bcb7ab046287f47d5a8",
-    "archive_url": "http://web.archive.org/web/20261218100615/https://events.humanitix.com/protecting-victoria-s-democracy-ahead-of-state-s-largest-ever-election",
+    "archive_url": "http://web.archive.org/web/20261225103848/https://events.humanitix.com/protecting-victoria-s-democracy-ahead-of-state-s-largest-ever-election",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-17"
   },
   "https://events.humanitix.com/radicalxchange-foundation-in-melbourne": {
-    "archive_checked": "2026-12-11",
-    "archive_sha256": "9cf9d241b70a5bdac19a57020946357ed10aa533737944f0ed5f98937d359ae0",
-    "archive_url": "http://web.archive.org/web/20261211194744/https://events.humanitix.com/radicalxchange-foundation-in-melbourne",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "6bb562ba003155cdd41a1c300f9f4d2e72e439a7fccef94d219613084f8e429d",
+    "archive_url": "http://web.archive.org/web/20261225103515/https://events.humanitix.com/radicalxchange-foundation-in-melbourne",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-04",
     "checked": "2026-08-26",
@@ -5803,7 +5812,7 @@
     "last_modified": null
   },
   "https://fathomjournal.org/darkenu-keeping-the-dream-of-israel-alive/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "6722ef3ec600f8f9e11ecfc83239a6fded4bca38b36cd89681a563553f99db62",
     "archive_url": "http://web.archive.org/web/20261115203206/https://fathomjournal.org/darkenu-keeping-the-dream-of-israel-alive/",
     "blocked": "HTTP_403",
@@ -5965,14 +5974,15 @@
     "last_modified": null
   },
   "https://fijisun.com.fj/news/nation/csos-warn-against-rushed-constitution-reform": {
-    "archive_checked": "2026-09-25",
-    "archive_url": "http://web.archive.org/web/20260920065914/https://fijisun.com.fj/news/nation/csos-warn-against-rushed-constitution-reform",
-    "checked": "2026-09-25",
-    "document_sha256": "4b685b0bf9cadbd0bb5433dda8a81d80b368caa893c445b2fde7dbd061e073f1",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "42b3a9e5b5a530f9922987614a413e05330b0c1abdc68fd060828645f4d29aa7",
+    "archive_url": "http://web.archive.org/web/20261225105304/https://fijisun.com.fj/news/nation/csos-warn-against-rushed-constitution-reform",
+    "checked": "2026-12-25",
+    "document_sha256": "42b3a9e5b5a530f9922987614a413e05330b0c1abdc68fd060828645f4d29aa7",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-09-25",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "lf-coup\u201d, or autogolpe, happens when a government uses legal and institutional processes to stay in power without a fresh mandate from voters. \u201c",
           "sha256": "15e13b68be30474746dd8b1964ff7534b9a54c66942645b277ff0843bfe25aa8",
@@ -6073,7 +6083,7 @@
     "blocked_since": "2026-08-29"
   },
   "https://foro.org.co/quienes-somos/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "788f956e08755fcc769919707b228029f07a622c51c0be616ea662eabd5e4d34",
     "archive_url": "http://web.archive.org/web/20261218094129/https://foro.org.co/quienes-somos/",
     "blocked": "ROBOTS_DISALLOWED",
@@ -6094,7 +6104,7 @@
     "manual_checked": "2026-08-22"
   },
   "https://forum.effectivealtruism.org/posts/qfDeCGxBTFhJANAWm/a-new-x-risk-factor-brain-computer-interfaces-1": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "7ecadc17c78070f339f3456b4fcadabc33d9fc82b30939f0f361288fb5bba234",
     "archive_url": "http://web.archive.org/web/20260711083630/https://forum.effectivealtruism.org/posts/qfDeCGxBTFhJANAWm/a-new-x-risk-factor-brain-computer-interfaces-1",
     "blocked": "HTTP_403",
@@ -6268,7 +6278,7 @@
     "last_modified": null
   },
   "https://governancehubafrica.org/about": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "edc89330b44559a4420e2f73c682cbb0c2347ff8eebb08d527c11cb8894df32b",
     "archive_url": "http://web.archive.org/web/20261211193109/https://governancehubafrica.org/about",
     "checked": "2026-08-21",
@@ -6291,19 +6301,19 @@
     "manual_checked": "2026-08-22"
   },
   "https://grattan.edu.au/about-us/": {
-    "archive_checked": "2026-10-30",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "f1129d6821205e267acef75edb160deae908759db3a797bad3d9a8d54eaef2c5",
     "archive_url": "http://web.archive.org/web/20210612204939/https://grattan.edu.au/about-us/",
-    "checked": "2026-10-30",
-    "document_sha256": "121dc95d81a7ae029e9a150e400f93ecef58b7b270d1c797f3995376d2c331dc",
+    "checked": "2026-12-25",
+    "document_sha256": "4d34b5a1fdc0fcabd078dc63d254f545d64fe1b96e179cd8c94ea8f7b8e2dfd1",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-30",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "We are independent, taking the side of the public interest rather than interest groups.",
           "sha256": "eb7c25c9c2d08909da644cfb6642164eb1bdb700d3736b0fa61d89c90ff6a04d",
-          "suffix": "We are rigorous in obtaining the best evidence from our own data analysis and from published work. We are p",
+          "suffix": "We are rigorous in obtaining the best evidence from our own data analysis and from published work. We",
           "text": "We are independent, taking the side of the public interest rather than interest groups. We receive no ongoing government funding and reject commissioned work to ensure this independence."
         },
         "id": "aecc0abaf726d33629e4bd2659cc2ce0802a41b849f9d5eae25ad496e3662069",
@@ -6314,17 +6324,17 @@
     "last_modified": null
   },
   "https://grattan.edu.au/about/funding/": {
-    "archive_checked": "2026-10-30",
-    "archive_sha256": "cf3dea85adb79b2cc28e800c848336b52c602088136a0d3d42b6951bae609a88",
-    "archive_url": "http://web.archive.org/web/20261009120937/https://grattan.edu.au/about/funding/",
-    "checked": "2026-10-30",
-    "document_sha256": "cf3dea85adb79b2cc28e800c848336b52c602088136a0d3d42b6951bae609a88",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "8b723b1b3a5ddf1ce10c8e47f650b11f505793ee974ac3503a3a0350a8bbd9c7",
+    "archive_url": "http://web.archive.org/web/20261225105700/https://grattan.edu.au/about/funding/",
+    "checked": "2026-12-25",
+    "document_sha256": "8b723b1b3a5ddf1ce10c8e47f650b11f505793ee974ac3503a3a0350a8bbd9c7",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-30",
+        "checked": "2026-12-25",
         "context": {
-          "prefix": "t and by generous companies, philanthropic organisations, and individuals who support our public policy research.",
+          "prefix": "by generous companies, philanthropic organisations, and individuals who support our public policy research.",
           "sha256": "562e05a83ebfd7ad64f7df53f0b5926edf7b8e392516def97970f7fe17a6b9ee",
           "suffix": "To safeguard our independence, Grattan Institute\u2019s board controls the endowment. The funds are invested, and Grattan uses the income to pursue",
           "text": "Grattan began with a $15 million endowment from each of the Federal and Victorian Governments. In addition, BHP Billiton provided $4 million and the National Australia Bank $1 million."
@@ -6340,12 +6350,12 @@
     "archive_checked": "2026-10-30",
     "archive_sha256": "6f242df1891c038183d5e0c01c8b41a845bb986887aaa2bb33b192b1f14f5efa",
     "archive_url": "http://web.archive.org/web/20260821063231/https://grattan.edu.au/appointment-of-danielle-wood-as-new-ceo-of-grattan-institute/",
-    "checked": "2026-10-30",
+    "checked": "2026-12-25",
     "document_sha256": "6f242df1891c038183d5e0c01c8b41a845bb986887aaa2bb33b192b1f14f5efa",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-30",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "The Chair of Grattan Institute, The Hon Alex Chernov AC QC, announced today that after an extensive search",
           "sha256": "3fad74504abc2c36b368b1e1e682a1144d874dfab624f2910d1d1937a6b1f5c7",
@@ -6357,7 +6367,7 @@
         "verified": true
       },
       {
-        "checked": "2026-10-30",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "as agreed to step into the CEO role at Grattan and continue the vital work that we have been doing over the last eleven years\u2019 said Mr Chernov.",
           "sha256": "513b7fe16c1107e35b5a4c46161e86a4b8a68227cdba68a11322efcdce8b0e06",
@@ -6372,15 +6382,15 @@
     "last_modified": null
   },
   "https://grattan.edu.au/democracy-and-public-integrity/": {
-    "archive_checked": "2026-11-06",
-    "archive_sha256": "1c7968d7010d4b59694280d2668fbf377f07731abd183baaac12c4c4e885785c",
-    "archive_url": "http://web.archive.org/web/20261106112720/https://grattan.edu.au/democracy-and-public-integrity/",
-    "checked": "2026-11-06",
-    "document_sha256": "1c7968d7010d4b59694280d2668fbf377f07731abd183baaac12c4c4e885785c",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "30e3ff7276ad33f7c2b0bba722f8319d35502c3533f2bdae616395841aebe639",
+    "archive_url": "http://web.archive.org/web/20261225105834/https://grattan.edu.au/democracy-and-public-integrity/",
+    "checked": "2026-12-25",
+    "document_sha256": "30e3ff7276ad33f7c2b0bba722f8319d35502c3533f2bdae616395841aebe639",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-11-06",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "Our Experts Aruna Sathanapally",
           "sha256": "9c2f0e547564db62e453758d34eb48f4656032245da9f74c56a81f13157e3a34",
@@ -6817,9 +6827,9 @@
     "last_modified": "Thu, 20 Aug 2026 11:47:41 GMT"
   },
   "https://journals.sagepub.com/doi/10.1177/20539517241296038": {
-    "archive_checked": "2026-12-11",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "f7a5ba9ff556118f12decd7db1c3ffbf2e17f5ad5d3341f195e61ce79ec82d84",
-    "archive_url": "http://web.archive.org/web/20261211201715/https://journals.sagepub.com/doi/10.1177/20539517241296038",
+    "archive_url": "http://web.archive.org/web/20261225110526/https://journals.sagepub.com/doi/10.1177/20539517241296038",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
     "evidence": [
@@ -6881,9 +6891,9 @@
     "last_modified": null
   },
   "https://leftfootforward.org/2025/11/everything-you-need-to-know-about-your-partys-founding-conference/": {
-    "archive_checked": "2026-12-18",
-    "archive_sha256": "bf6c3cb16d9385c1ffd9d56bfdc5772b87710bed881b158b28c45c151d27f55e",
-    "archive_url": "http://web.archive.org/web/20261211195257/https://leftfootforward.org/2025/11/everything-you-need-to-know-about-your-partys-founding-conference/",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "8192c0118593c624a5bee1f145afca8a77e748969c51b158fe6c53490cea7c30",
+    "archive_url": "http://web.archive.org/web/20261225104006/https://leftfootforward.org/2025/11/everything-you-need-to-know-about-your-partys-founding-conference/",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-04",
     "checked": "2026-08-29",
@@ -7058,9 +7068,9 @@
     "last_modified": null
   },
   "https://medium.com/mivote/new-model-of-democracy-passes-first-test-c9a3db8da2a1": {
-    "archive_checked": "2026-12-18",
-    "archive_sha256": "ef231c1215a501781454136383b2e93c8c901482017895d96b8fe3d02a8d332c",
-    "archive_url": "http://web.archive.org/web/20261211193927/https://medium.com/mivote/new-model-of-democracy-passes-first-test-c9a3db8da2a1",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "93e1d3391461cbad2e7a458687add8dccc1fba8429f5168ab926a36f7a074dd1",
+    "archive_url": "http://web.archive.org/web/20261225102925/https://medium.com/mivote/new-model-of-democracy-passes-first-test-c9a3db8da2a1",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
     "evidence": [
@@ -7782,15 +7792,15 @@
     "last_modified": "Fri, 30 Oct 2026 10:06:55 GMT"
   },
   "https://pina.com.fj/2026/09/22/fiji-constitution-review-report-tabled-major-reforms-proposed/": {
-    "archive_checked": "2026-10-09",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "d6d80599686952a590cc8d06cede3e5dd0fad0441ec957a0432edd18292d7c8d",
     "archive_url": "http://web.archive.org/web/20261009102623/https://pina.com.fj/2026/09/22/fiji-constitution-review-report-tabled-major-reforms-proposed/",
-    "checked": "2026-10-09",
-    "document_sha256": "9200a6c69c4c4e7123c5c10b6f511540f30d0e50bdffb49c9faa1795e61f23eb",
+    "checked": "2026-12-25",
+    "document_sha256": "603baeb6edb9655b3d8f8a22ec508f7b8d17fadd7a09d857aebe0385c612f876",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-09",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "Government has previously stressed that tabling the report does not mean it has accepted or adopted all of the Commission\u2019s recommendations.",
           "sha256": "b7c564d5ad58f7ef51614f4950d9b40ce41aea2faddda2b650be5c07ec710e78",
@@ -8097,14 +8107,15 @@
     "last_modified": null
   },
   "https://reclaim.org.au/inaugural-lismore-peoples-assembly/": {
-    "archive_checked": "2026-11-06",
-    "archive_url": "http://web.archive.org/web/20261106105409/https://reclaim.org.au/inaugural-lismore-peoples-assembly/",
-    "checked": "2026-11-06",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "b5a2ba91b9e9443a253acc4659c00e59e38792d2f78c6248bdeac7cc3587c1c6",
+    "archive_url": "http://web.archive.org/web/20261106105427/https://reclaim.org.au/inaugural-lismore-peoples-assembly/",
+    "checked": "2026-12-25",
     "document_sha256": "b5a2ba91b9e9443a253acc4659c00e59e38792d2f78c6248bdeac7cc3587c1c6",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "own, those with power, the elites, the rich, or self-interested politicians\u2019 who are being represented. Reinventing democracy",
           "sha256": "d6f51366e8b60fa798347718bf5438e92ff008ae6ff9f84b2d0205ec1d01e77e",
@@ -8541,9 +8552,9 @@
     "last_modified": null
   },
   "https://theyvoteforyou.org.au/about": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "e4b11ff813b693d775739bbe8b8c51fe92a6296dc8c1931c30ffa03906cf7635",
-    "archive_url": "http://web.archive.org/web/20261218103100/https://theyvoteforyou.org.au/about",
+    "archive_url": "http://web.archive.org/web/20260812053340/https://theyvoteforyou.org.au/about",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
     "evidence": [
@@ -8562,7 +8573,7 @@
     "manual_checked": "2026-08-22"
   },
   "https://topics.amcham.com.tw/2017/02/make-full-use-of-join-gov-tw/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "f73a34751014f67faed6a183694bf97a8618cc716b9b068f4f27755069c41eba",
     "archive_url": "http://web.archive.org/web/20261218094910/https://topics.amcham.com.tw/2017/02/make-full-use-of-join-gov-tw/",
     "blocked": "HTTP_403",
@@ -8621,9 +8632,9 @@
     "last_modified": null
   },
   "https://vic.democrats.org.au/policies/make-victoria-s-upper-house-the-citizens-house-of-review/": {
-    "archive_checked": "2026-12-18",
-    "archive_sha256": "76b47559a4aa35e3adf484ed1190db9fa44c17eafc13e51e3d251b95c4df19f0",
-    "archive_url": "http://web.archive.org/web/20261120113944/https://vic.democrats.org.au/policies/make-victoria-s-upper-house-the-citizens-house-of-review/",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "949ab047583cbf5232ba6daed637ee329afe2842e791f53f693a0abcc1405a4b",
+    "archive_url": "http://web.archive.org/web/20261218100916/https://vic.democrats.org.au/policies/make-victoria-s-upper-house-the-citizens-house-of-review/",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
     "evidence": [
@@ -8713,12 +8724,6 @@
         "verified": true
       }
     ],
-    "failing": {
-      "count": 2,
-      "error": "NETWORK_ERROR",
-      "last": "2026-12-11",
-      "since": "2026-12-04"
-    },
     "last_modified": null
   },
   "https://web.archive.org/web/20201025042342/https://www.coalitionofeveryone.com/": {
@@ -8760,9 +8765,9 @@
       }
     ],
     "failing": {
-      "count": 2,
+      "count": 3,
       "error": "NETWORK_ERROR",
-      "last": "2026-12-11",
+      "last": "2026-12-25",
       "since": "2026-12-04"
     },
     "last_modified": null
@@ -8813,11 +8818,12 @@
     "last_modified": null
   },
   "https://web.archive.org/web/20260419153549/https://horizonstate.com/hst-token/": {
-    "checked": "2026-08-26",
+    "checked": "2026-12-25",
     "document_sha256": "0b8eff1eba39d301d63714af7f9e3d6fc8bfd5e9478b1610dac98c89faefe32c",
     "etag": null,
     "evidence": [
       {
+        "checked": "2026-12-25",
         "context": {
           "prefix": ". The above provisions will see a gradual decrease in available token supply while also incentivising users to hold onto their tokens.",
           "sha256": "16009e9acb0954a99327be9f74ab6805aeb8972ab3fb1816ef3e6b0c168aae6c",
@@ -8829,12 +8835,6 @@
         "verified": true
       }
     ],
-    "failing": {
-      "count": 3,
-      "error": "NETWORK_ERROR",
-      "last": "2026-11-27",
-      "since": "2026-11-06"
-    },
     "last_modified": null
   },
   "https://wecollect.ch/ueber-uns/": {
@@ -9146,9 +9146,9 @@
     "last_modified": null
   },
   "https://www.ag.gov.au/integrity/australias-open-government-partnership": {
-    "archive_checked": "2026-12-18",
-    "archive_sha256": "a60cd1a1e021d646f150d7779ee17fac976419a0f3e4ba0d22fee67e995cdbb5",
-    "archive_url": "http://web.archive.org/web/20261218095948/https://www.ag.gov.au/integrity/australias-open-government-partnership",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "b49c472d41607c50a390338228eed59045fb8ddb4e2085af3079579969a405fb",
+    "archive_url": "http://web.archive.org/web/20261225103246/https://www.ag.gov.au/integrity/australias-open-government-partnership",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-16",
     "evidence": [
@@ -9167,9 +9167,9 @@
     "manual_checked": "2026-08-22"
   },
   "https://www.ag.gov.au/rights-and-protections/australias-open-government-partnership/open-government-forum": {
-    "archive_checked": "2026-12-18",
-    "archive_sha256": "cfb5fe0d70538246a1a36d251f90af6deb6906fa99ff40ac67e755ad2d2edbd4",
-    "archive_url": "http://web.archive.org/web/20261218100006/https://www.ag.gov.au/rights-and-protections/australias-open-government-partnership/open-government-forum",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "220c3a8b3dec9cb400ec7f41e61bee3b27410bfd4f8658a23cf8245e3f8c0731",
+    "archive_url": "http://web.archive.org/web/20261225103326/https://www.ag.gov.au/rights-and-protections/australias-open-government-partnership/open-government-forum",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-16",
     "evidence": [
@@ -9447,9 +9447,9 @@
     "last_modified": null
   },
   "https://www.britannica.com/topic/slavery-sociology/Slave-societies": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "c6c069c637e46c547c39a67a0038f4663c4565d1c7e44d0c9134333b6aab9d47",
-    "archive_url": "http://web.archive.org/web/20261218101119/https://www.britannica.com/topic/slavery-sociology/Slave-societies",
+    "archive_url": "http://web.archive.org/web/20261225104421/https://www.britannica.com/topic/slavery-sociology/Slave-societies",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
     "evidence": [
@@ -9694,9 +9694,9 @@
     "last_modified": null
   },
   "https://www.coe.int/en/web/congress/-/deliberative-democracy-in-ukraine-congress-to-support-three-citizens-assemblies-in-2025-2026": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "98fa814234341b8b97ad872b523a2ca017b10466facd8f126302d0b9efe977eb",
-    "archive_url": "http://web.archive.org/web/20261218101659/https://www.coe.int/en/web/congress/-/deliberative-democracy-in-ukraine-congress-to-support-three-citizens-assemblies-in-2025-2026",
+    "archive_url": "http://web.archive.org/web/20261225104753/https://www.coe.int/en/web/congress/-/deliberative-democracy-in-ukraine-congress-to-support-three-citizens-assemblies-in-2025-2026",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
     "evidence": [
@@ -9715,9 +9715,9 @@
     "manual_checked": "2026-08-22"
   },
   "https://www.coe.int/en/web/congress/-/ukraine-s-first-metropolitan-citizens-assembly-launched-in-lviv": {
-    "archive_checked": "2026-12-11",
-    "archive_sha256": "04501e7af8d17603e86350e944bea2a36c4cae7e278d0332cbfa95913ac40ea7",
-    "archive_url": "http://web.archive.org/web/20261211200210/https://www.coe.int/en/web/congress/-/ukraine-s-first-metropolitan-citizens-assembly-launched-in-lviv",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "d2603eb7c40d12c402f330fc7a0e552362f73297f080c7b0cbc537b502d223a5",
+    "archive_url": "http://web.archive.org/web/20261225105003/https://www.coe.int/en/web/congress/-/ukraine-s-first-metropolitan-citizens-assembly-launched-in-lviv",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
     "evidence": [
@@ -9782,8 +9782,11 @@
     "last_modified": null
   },
   "https://www.congo-press.com/politique/assemblee-nationale-apres-les-observations-de-la-cour-constitutionnelle-la-loi-sur-le-referendum-renvoyee-en-commission/": {
-    "checked": "2026-10-15",
-    "document_sha256": "c9f3d6957cc9b5d2f9a3c7c05b46aaa700d27770a81343b3ee0f265bb48ac837",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "cdbf35d3f76b5010107707aa80bf4948559196cb0a932efbbf823ac402b76603",
+    "archive_url": "http://web.archive.org/web/20261225105346/https://www.congo-press.com/politique/assemblee-nationale-apres-les-observations-de-la-cour-constitutionnelle-la-loi-sur-le-referendum-renvoyee-en-commission/",
+    "checked": "2026-12-25",
+    "document_sha256": "aa1b8244733e2457babc49c3990a763cfde22a18a4108d7371c3db5ebeba8768",
     "etag": null,
     "evidence": [
       {
@@ -9793,9 +9796,9 @@
         "verified": false
       },
       {
-        "checked": "2026-10-15",
+        "checked": "2026-12-25",
         "context": {
-          "prefix": "comment Post\u00e9 sur Sep. 21, 2026 \u00e0 9:51 pm 0 Share 141 Views",
+          "prefix": "comment Post\u00e9 sur Sep. 21, 2026 \u00e0 9:51 pm 0 Share 773 Views",
           "sha256": "f5b22458bb7e45407c6d7a6e4a7c6eb5ad7369f668bae15abe902c971fca0024",
           "suffix": "L\u2019annonce a \u00e9t\u00e9 faite ce lundi 21 septembre par le pr\u00e9sident de la Chambre basse du Parlement, Aim\u00e9 Boji Sangara, lors de la pl\u00e9ni\u00e8re consacr\u00e9e",
           "text": "La proposition de loi fixant les r\u00e8gles d\u2019organisation du r\u00e9f\u00e9rendum en R\u00e9publique d\u00e9mocratique du Congo a \u00e9t\u00e9 renvoy\u00e9e \u00e0 la commission politique, administrative et juridique (PAJ) de l\u2019Assembl\u00e9e nationale, \u00e0 la suite des observations formul\u00e9es par la Cour constitutionnelle."
@@ -9988,12 +9991,15 @@
     "last_modified": "Thu, 05 Nov 2026 19:21:53 GMT"
   },
   "https://www.democracy-international.org/events/democracy-camp-2026-vic": {
-    "checked": "2026-10-02",
-    "document_sha256": "5459f5212ea522097a3112519533f926c506a9f021e85209d8df6325eccfaff1",
-    "etag": "\"1790878180-gzip\"",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "9116440882ece83a2a0c1f44f88e258c77a96254e383581fa94efad3366c5288",
+    "archive_url": "http://web.archive.org/web/20261225101717/https://www.democracy-international.org/events/democracy-camp-2026-vic",
+    "checked": "2026-12-25",
+    "document_sha256": "9116440882ece83a2a0c1f44f88e258c77a96254e383581fa94efad3366c5288",
+    "etag": "\"1798149178-gzip\"",
     "evidence": [
       {
-        "checked": "2026-10-02",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "0 - 18.10.2026 13:00 Location Alberg Vic Xanascat Avinguda d'Ol\u00edmpia, 4 08500 Vic Spain In a nutshell",
           "sha256": "632f521e1949d8457b090a3df1a89d8399ed32f0551528b0d45925ac1572a482",
@@ -10005,7 +10011,7 @@
         "verified": true
       }
     ],
-    "last_modified": "Thu, 01 Oct 2026 18:09:40 GMT"
+    "last_modified": "Thu, 24 Dec 2026 21:52:58 GMT"
   },
   "https://www.democracy-international.org/events/democracy-explorers-study-trip-ljubljana": {
     "archive_checked": "2026-12-11",
@@ -10080,14 +10086,15 @@
     "last_modified": "Thu, 01 Oct 2026 21:01:20 GMT"
   },
   "https://www.democracyco.com.au/about/": {
-    "archive_checked": "2026-10-23",
-    "archive_url": "http://web.archive.org/web/20260605215840/https://www.democracyco.com.au/about/",
-    "checked": "2026-10-23",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "6764ca7803a8aec10117eeb8080527fbfd49d3746ddb993aedff0fe131ac5097",
+    "archive_url": "http://web.archive.org/web/20260811073803/https://www.democracyco.com.au/about/",
+    "checked": "2026-12-25",
     "document_sha256": "6764ca7803a8aec10117eeb8080527fbfd49d3746ddb993aedff0fe131ac5097",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "n Get Involved The People\u2019s House Shaping our futures",
           "sha256": "1f3342948b4e4774f63f0a457d7b23029356b55548d19d7eebc0650eb1be368f",
@@ -10099,7 +10106,7 @@
         "verified": true
       }
     ],
-    "last_modified": "Fri, 23 Oct 2026 09:05:53 GMT"
+    "last_modified": "Sat, 19 Dec 2026 03:51:57 GMT"
   },
   "https://www.democracywithoutborders.org/12106/campaign-for-a-un-world-citizens-initiative-launched-in-new-york/": {
     "checked": "2026-12-18",
@@ -10304,7 +10311,7 @@
     "blocked_since": "2026-08-20"
   },
   "https://www.devex.com/news/sponsored/q-a-tim-lo-surdo-on-how-to-bring-a-voice-to-australia-s-communities-of-color-90674": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "affc84ee9406e8c4870e2e8566f391d563c685b5217e1818c1cebf5152435d9c",
     "archive_url": "http://web.archive.org/web/20261218093837/https://www.devex.com/news/sponsored/q-a-tim-lo-surdo-on-how-to-bring-a-voice-to-australia-s-communities-of-color-90674",
     "blocked": "HTTP_403",
@@ -10679,9 +10686,9 @@
     "last_modified": null
   },
   "https://www.globenewswire.com/news-release/2021/06/09/2244148/0/en/sinch-ab-publ-sinch-to-acquire-messagemedia-accelerating-growth-with-small-and-medium-sized-businesses.html": {
-    "archive_checked": "2026-12-18",
-    "archive_sha256": "22ce560af53a6a11a03cca0aa212d7ceabba60d3ebddf5771a38df78148c60ae",
-    "archive_url": "http://web.archive.org/web/20261218100518/https://www.globenewswire.com/news-release/2021/06/09/2244148/0/en/sinch-ab-publ-sinch-to-acquire-messagemedia-accelerating-growth-with-small-and-medium-sized-businesses.html",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "3973781d5eb909d64713555a6a6babf537354ad464969e56e4882bf677ff7f62",
+    "archive_url": "http://web.archive.org/web/20261225103827/https://www.globenewswire.com/news-release/2021/06/09/2244148/0/en/sinch-ab-publ-sinch-to-acquire-messagemedia-accelerating-growth-with-small-and-medium-sized-businesses.html",
     "blocked": "HTTP_403",
     "blocked_since": "2026-10-23",
     "checked": "2026-08-26",
@@ -10936,9 +10943,9 @@
     "last_modified": null
   },
   "https://www.institutoupdate.org.br/quem-somos/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "8e4d4c393fee723a82ef236ea3792858c320bb07af18ff3b6ba7e79e65873b87",
-    "archive_url": "http://web.archive.org/web/20261218094651/https://www.institutoupdate.org.br/quem-somos/",
+    "archive_url": "http://web.archive.org/web/20261225102429/https://www.institutoupdate.org.br/quem-somos/",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-04",
     "checked": "2026-08-29",
@@ -10961,7 +10968,7 @@
     "last_modified": null
   },
   "https://www.involve.org.uk/about/about-involve": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "affee06febfe41aee03c49327fb11281e66ef37e664d29b5a527d6b9a1981c6c",
     "archive_url": "http://web.archive.org/web/20261218094744/https://www.involve.org.uk/about/about-involve",
     "blocked": "HTTP_403",
@@ -10982,7 +10989,7 @@
     "manual_checked": "2026-08-22"
   },
   "https://www.ipc.nsw.gov.au/news/open-government-partnership-final-public-consultation-draft-commitments-australias-third-national-action-plan": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "86aa46dccdab93a5eb673b4f4a13c8db73ab321bdfd11571df9604f3053e1e48",
     "archive_url": "http://web.archive.org/web/20261218095925/https://www.ipc.nsw.gov.au/news/open-government-partnership-final-public-consultation-draft-commitments-australias-third-national-action-plan",
     "blocked": "HTTP_403",
@@ -10992,12 +10999,12 @@
     "archive_checked": "2026-10-23",
     "archive_sha256": "f8b7209aa9215ee3f5853087d434e9eaf5fe7eaf9dde32e24fb05a325fbf39b9",
     "archive_url": "http://web.archive.org/web/20260925104450/https://www.ipsnews.net/2026/08/pakistans-crackdown-on-journalists-comes-under-heavy-fire/",
-    "checked": "2026-10-23",
-    "document_sha256": "b67b727db44d78f41a3d1ce86e5c3d4a921aff4340c60f86086ee29d56efae1c",
+    "checked": "2026-12-25",
+    "document_sha256": "254c191a17b317a2ae675a37bdb1224c2cf837a752ffb89a3355c0f89ad7e1a1",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "orting. Access to Al Jazeera\u2019s website has been restricted. Authorities can suspend or revoke journalists\u2019 accreditation or media outlets\u2019 for \u201c",
           "sha256": "e80a1fd41b599ce882e8a7a44fbb1917e922118d92eb1d73675d1a76d30616f0",
@@ -11035,9 +11042,9 @@
     "last_modified": null
   },
   "https://www.jornada.com.mx/2006/01/03/index.php?article=003n1pol&section=politica": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "35451413dd98f92e350f7fa2132f11697ab3e4567e60a0bb52ef10096d9e2601",
-    "archive_url": "http://web.archive.org/web/20261204135354/https://www.jornada.com.mx/2006/01/03/index.php?article=003n1pol&section=politica",
+    "archive_url": "http://web.archive.org/web/20261225101233/https://www.jornada.com.mx/2006/01/03/index.php?article=003n1pol&section=politica",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-04",
     "checked": "2026-08-26",
@@ -11191,22 +11198,22 @@
     "last_modified": null
   },
   "https://www.lesswrong.com/posts/oqvsR2LmHWamyKDcj/large-language-models-will-be-great-for-censorship": {
-    "archive_checked": "2026-12-04",
-    "archive_sha256": "15421f8647d4a59ba8d71295364fe299ebebfdbe21b9253fdf34710c0269f764",
-    "archive_url": "http://web.archive.org/web/20261127124819/https://www.lesswrong.com/posts/oqvsR2LmHWamyKDcj/large-language-models-will-be-great-for-censorship",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "3a32e3349b11407bc63bf6b9adec0d6cbf8e723c49fc9147790b91610cea68e9",
+    "archive_url": "http://web.archive.org/web/20261211200008/https://www.lesswrong.com/posts/oqvsR2LmHWamyKDcj/large-language-models-will-be-great-for-censorship",
     "blocked": "HTTP_429",
     "blocked_since": "2026-08-25"
   },
   "https://www.lgi.vic.gov.au/managing-employment-cycle-council-ceo": {
-    "archive_checked": "2026-10-23",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "ad6a8853fbae5dec560f04cc47268f505a8a459488f7badabd8d9016dcf4092f",
-    "archive_url": "http://web.archive.org/web/20261023091221/https://www.lgi.vic.gov.au/managing-employment-cycle-council-ceo",
-    "checked": "2026-10-23",
+    "archive_url": "http://web.archive.org/web/20261208183902/https://www.lgi.vic.gov.au/managing-employment-cycle-council-ceo",
+    "checked": "2026-12-25",
     "document_sha256": "ad6a8853fbae5dec560f04cc47268f505a8a459488f7badabd8d9016dcf4092f",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "rected our focus on the unique employer/employee relationship. This is prescribed under the legislative framework for local government, where the CEO",
           "sha256": "6f10cc0e7e364c2d03d78cd3c277984982bbc5d8ab1e4e3d955d2a4fe3a15627",
@@ -11268,15 +11275,15 @@
     "last_modified": null
   },
   "https://www.lgi.vic.gov.au/winter-2024-local-government-integrity-matters/local-government-amendment-governance-and-integrity-bill-2024": {
-    "archive_checked": "2026-10-23",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "540b0ac2bb845bf76857e00bb79fe5436a3f6e13692d25fe1acc0960e5619a31",
-    "archive_url": "http://web.archive.org/web/20261023091305/https://www.lgi.vic.gov.au/winter-2024-local-government-integrity-matters/local-government-amendment-governance-and-integrity-bill-2024",
-    "checked": "2026-10-23",
+    "archive_url": "http://web.archive.org/web/20261225110753/https://www.lgi.vic.gov.au/winter-2024-local-government-integrity-matters/local-government-amendment-governance-and-integrity-bill-2024",
+    "checked": "2026-12-25",
     "document_sha256": "540b0ac2bb845bf76857e00bb79fe5436a3f6e13692d25fe1acc0960e5619a31",
     "etag": null,
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "Local Government Amendment (Governance and Integrity) Bill 2024",
           "sha256": "13fdac26c7eceb692fd511598bf12706c641bcce85e0a4693b097ee180b5cb2b",
@@ -11291,7 +11298,7 @@
     "last_modified": null
   },
   "https://www.localgovernment.vic.gov.au/__data/assets/word_doc/0027/167913/Local-Government-Act-2020-Principles-Community-Engagement.docx": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "e99a0cb931275931d2dc0c849b7cf26c1fa705559c1b80486e14ce24bf8bff98",
     "archive_url": "http://web.archive.org/web/20261218100829/https://www.localgovernment.vic.gov.au/__data/assets/word_doc/0027/167913/Local-Government-Act-2020-Principles-Community-Engagement.docx",
     "blocked": "HTTP_403",
@@ -11354,9 +11361,9 @@
       }
     ],
     "failing": {
-      "count": 2,
+      "count": 3,
       "error": "HTTP_404",
-      "last": "2026-12-11",
+      "last": "2026-12-25",
       "since": "2026-12-04"
     },
     "last_modified": null
@@ -11384,7 +11391,7 @@
     "last_modified": null
   },
   "https://www.mcguinnessinstitute.org/about-us/history/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "c99ed200b86c2c98caadec52a9ddc6d87eb1d780383dee452a67615e7ca72e83",
     "archive_url": "http://web.archive.org/web/20261218095147/https://www.mcguinnessinstitute.org/about-us/history/",
     "blocked": "HTTP_403",
@@ -11419,14 +11426,14 @@
     "last_modified": null
   },
   "https://www.mcguinnessinstitute.org/events/upcoming-events/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "548c497927109b2bb56103d99954bbd16d2364c4eeb95b4c03b3449316ca73da",
-    "archive_url": "http://web.archive.org/web/20261218095255/https://www.mcguinnessinstitute.org/events/upcoming-events/",
+    "archive_url": "http://web.archive.org/web/20261225102857/https://www.mcguinnessinstitute.org/events/upcoming-events/",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-18"
   },
   "https://www.mcguinnessinstitute.org/research-projects/civics-nz/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "b224764708dc8f6af1648845abf88817299a7abb91d837ada18afd8732e7d724",
     "archive_url": "http://web.archive.org/web/20261218095224/https://www.mcguinnessinstitute.org/research-projects/civics-nz/",
     "blocked": "HTTP_403",
@@ -11887,9 +11894,9 @@
     "last_modified": null
   },
   "https://www.opengovpartnership.org/documents/australia-letter-of-intent-to-join-ogp/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "8ed751b90de0565834e062688fbbf6351e4a649f18ff19763a95ce42242bfbfb",
-    "archive_url": "http://web.archive.org/web/20261218095850/https://www.opengovpartnership.org/documents/australia-letter-of-intent-to-join-ogp/",
+    "archive_url": "http://web.archive.org/web/20261225103045/https://www.opengovpartnership.org/documents/australia-letter-of-intent-to-join-ogp/",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
     "evidence": [
@@ -12236,6 +12243,12 @@
         "verified": true
       }
     ],
+    "failing": {
+      "count": 1,
+      "error": "NETWORK_ERROR",
+      "last": "2026-12-25",
+      "since": "2026-12-25"
+    },
     "last_modified": null
   },
   "https://www.prediki.com/meta/en/Prediction-Markets-A-Better-Alternative/": {
@@ -12259,6 +12272,12 @@
         "verified": true
       }
     ],
+    "failing": {
+      "count": 1,
+      "error": "NETWORK_ERROR",
+      "last": "2026-12-25",
+      "since": "2026-12-25"
+    },
     "last_modified": null
   },
   "https://www.pressenza.com/de/2017/12/demokratie-echtzeit-neue-app-democracy-erfolgreich-crowdfinanziert/": {
@@ -12454,14 +12473,15 @@
     "last_modified": null
   },
   "https://www.radicalxchange.org/events/2019-conference": {
-    "archive_checked": "2026-10-23",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "15b319ccf7971c119a3e0332f9781d3749ae13df7d8546d131f739bb0e8d8548",
     "archive_url": "http://web.archive.org/web/20260611115230/https://www.radicalxchange.org/events/2019-conference/",
-    "checked": "2026-10-23",
+    "checked": "2026-12-25",
     "document_sha256": "15b319ccf7971c119a3e0332f9781d3749ae13df7d8546d131f739bb0e8d8548",
-    "etag": "\"eb9fed32ba527d17463448f8ae248fa9-ssl-df\"",
+    "etag": "W/\"e89db2bb8ef33d48efe6eea58ea35fda-ssl\"",
     "evidence": [
       {
-        "checked": "2026-10-23",
+        "checked": "2026-12-25",
         "context": {
           "prefix": "2019 Annual Conference - RadicalxChange Close 2019 Annual Conference About",
           "sha256": "6264021384b8cad5ea6531a2398d14fd4ceb4b4a5b5210e06025c57f982233bc",
@@ -12566,9 +12586,9 @@
     "last_modified": null
   },
   "https://www.science.org/doi/10.1126/science.adq2852": {
-    "archive_checked": "2026-12-11",
-    "archive_sha256": "d6d227b4f7282e187add081885e329f63be362f9a0523af1d9671943e5dbcc09",
-    "archive_url": "http://web.archive.org/web/20261211201746/https://www.science.org/doi/10.1126/science.adq2852",
+    "archive_checked": "2026-12-25",
+    "archive_sha256": "d03f87d2ea3643ee90ff36277b3d83ea8f30a7e8c517d091c3d42db30d2d2fba",
+    "archive_url": "http://web.archive.org/web/20261225110838/https://www.science.org/doi/10.1126/science.adq2852",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
     "evidence": [
@@ -12671,9 +12691,9 @@
     "last_modified": "Sun, 08 Nov 2026 22:15:05 GMT"
   },
   "https://www.sortitionfoundation.org/amplifying_voices_on_housing": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "45431fa758b507aafab3e69d70e8553fbc710045e2e51a83977dfa7a131bfaa4",
-    "archive_url": "http://web.archive.org/web/20261218100355/https://www.sortitionfoundation.org/amplifying_voices_on_housing",
+    "archive_url": "http://web.archive.org/web/20261225103626/https://www.sortitionfoundation.org/amplifying_voices_on_housing",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-04",
     "checked": "2026-08-26",
@@ -12695,7 +12715,7 @@
     "last_modified": null
   },
   "https://www.sortitionfoundation.org/australia_update": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "db3bb3cb5203eb962fff8b9f18b9891c31054fec2ed66e0e9542e882007db57a",
     "archive_url": "http://web.archive.org/web/20261218100317/https://www.sortitionfoundation.org/australia_update",
     "blocked": "HTTP_403",
@@ -12719,9 +12739,9 @@
     "last_modified": null
   },
   "https://www.sortitionfoundation.org/become_a_member_australia": {
-    "archive_checked": "2026-12-11",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "12a2b9e0d0367ea1a5e99869279f60de83842d90a5a4e691ec271128b5fdbcb1",
-    "archive_url": "http://web.archive.org/web/20261204144845/https://www.sortitionfoundation.org/become_a_member_australia",
+    "archive_url": "http://web.archive.org/web/20261225110036/https://www.sortitionfoundation.org/become_a_member_australia",
     "blocked": "HTTP_403",
     "blocked_since": "2026-10-23",
     "checked": "2026-08-26",
@@ -12743,9 +12763,9 @@
     "last_modified": null
   },
   "https://www.sortitionfoundation.org/ecps_2025": {
-    "archive_checked": "2026-12-11",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "d962b03527ca5bfac37f769c9757e8976f5fab66590aeb04e355bf295be89875",
-    "archive_url": "http://web.archive.org/web/20261120115140/https://www.sortitionfoundation.org/ecps_2025",
+    "archive_url": "http://web.archive.org/web/20261225110416/https://www.sortitionfoundation.org/ecps_2025",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-16",
     "checked": "2026-08-26",
@@ -12791,9 +12811,9 @@
     "last_modified": null
   },
   "https://www.sortitionfoundation.org/history": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "22894d37046f3eac37b532d447c2db7e3364d8283039ac27aae42c33539047e8",
-    "archive_url": "http://web.archive.org/web/20261218100427/https://www.sortitionfoundation.org/history",
+    "archive_url": "http://web.archive.org/web/20261225103704/https://www.sortitionfoundation.org/history",
     "blocked": "HTTP_403",
     "blocked_since": "2026-09-04",
     "checked": "2026-08-26",
@@ -12815,7 +12835,7 @@
     "last_modified": null
   },
   "https://www.sortitionfoundation.org/introducing_the_open_democratic_lottery_platform": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "2980eb9707cc37ec9d7f68fa0d9637afbed2b5bb0ae6f8272f85140c07c2a135",
     "archive_url": "http://web.archive.org/web/20261211201407/https://www.sortitionfoundation.org/introducing_the_open_democratic_lottery_platform",
     "blocked": "HTTP_403",
@@ -12839,7 +12859,7 @@
     "last_modified": null
   },
   "https://www.sortitionfoundation.org/uk_poll_may_2025": {
-    "archive_checked": "2026-12-11",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "4eef5ad709691a22b3511799569104e74217bd0178564fba90dbc7903324d75c",
     "archive_url": "http://web.archive.org/web/20261211201236/https://www.sortitionfoundation.org/uk_poll_may_2025",
     "blocked": "HTTP_403",
@@ -13417,7 +13437,7 @@
     "last_modified": "Thu, 17 Dec 2026 18:23:12 GMT"
   },
   "https://www.weforum.org/organizations/movilizatorio/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "ee74b9a04ce5eed7d5a6c1f04499a31ed092f26af83812232bb73a36b532330d",
     "archive_url": "http://web.archive.org/web/20260816200409/https://www.weforum.org/organizations/movilizatorio/",
     "blocked": "HTTP_403",
@@ -13438,9 +13458,9 @@
     "manual_checked": "2026-08-22"
   },
   "https://www.whitehouse.senate.gov/news/release/whitehouse-grassley-issue-statement-on-treasury-departments-final-rule-dismantling-key-element-of-corporate-transparency-act/": {
-    "archive_checked": "2026-12-18",
+    "archive_checked": "2026-12-25",
     "archive_sha256": "d8df596b17a6324527b431f0be4340807d8530549acfb4a6abfe6cc3d495454b",
-    "archive_url": "http://web.archive.org/web/20261211200456/https://www.whitehouse.senate.gov/news/release/whitehouse-grassley-issue-statement-on-treasury-departments-final-rule-dismantling-key-element-of-corporate-transparency-act/",
+    "archive_url": "http://web.archive.org/web/20261225105148/https://www.whitehouse.senate.gov/news/release/whitehouse-grassley-issue-statement-on-treasury-departments-final-rule-dismantling-key-element-of-corporate-transparency-act/",
     "blocked": "HTTP_403",
     "blocked_since": "2026-08-20",
     "evidence": [

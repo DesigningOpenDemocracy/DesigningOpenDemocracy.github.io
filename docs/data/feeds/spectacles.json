@@ -1,0 +1,43 @@
+{
+  "feed": "https://www.spectacles.news/rss/",
+  "latest": "2026-09-25",
+  "span_days": 319,
+  "items": [
+    {
+      "date": "2026-09-25",
+      "title": "Why Trump Wants a Spy Tower in Your Backyard",
+      "url": "https://www.spectacles.news/spy-towers/"
+    },
+    {
+      "date": "2026-09-01",
+      "title": "How (Not) To Legalize Drugs",
+      "url": "https://www.spectacles.news/how-not-to-legalize-drugs/"
+    },
+    {
+      "date": "2026-08-11",
+      "title": "Why Stupid Politicians Feel Real",
+      "url": "https://www.spectacles.news/why-stupid-politicians-feel-real/"
+    },
+    {
+      "date": "2026-07-28",
+      "title": "The Odyssey isn't about the Trojan Horse.",
+      "url": "https://www.spectacles.news/the-odyssey-isnt-about-the-trojan-horse/"
+    },
+    {
+      "date": "2026-07-03",
+      "title": "Washington's Plot to Kidnap a Free Woman",
+      "url": "https://www.spectacles.news/washingtons-plot-to-kidnap-a-free-woman/"
+    },
+    {
+      "date": "2026-07-03",
+      "title": "New Series Announcement",
+      "url": "https://www.spectacles.news/tataw-announcement/",
+      "signals": [
+        "launch"
+      ]
+    }
+  ],
+  "fetch": {
+    "etag": "W/\"64ed1-8opV073/iR92npQGJ++DV8wFMew\""
+  }
+}

@@ -128,10 +128,10 @@ activity:
       event, confirmed OIDP/Athens/GDC/World Forum events still current
     url: https://www.peoplepowered.org
   sitemap:
-    date: 2026-11-23
+    date: 2026-12-11
     note: Page last modified (from sitemap)
     url: https://www.peoplepowered.org/sitemap.xml
-    checked: 2026-11-27
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 

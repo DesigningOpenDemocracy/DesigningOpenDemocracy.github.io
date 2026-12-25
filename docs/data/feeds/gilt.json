@@ -1,5 +1,9 @@
 {
   "feed": "https://www.gilt.at/feed",
   "latest": null,
-  "items": []
+  "items": [],
+  "fetch": {
+    "etag": "\"72a94416d5489e3cf23a04ab613923ee-gzip\"",
+    "last_modified": "Mon, 30 Sep 2024 12:00:49 GMT"
+  }
 }

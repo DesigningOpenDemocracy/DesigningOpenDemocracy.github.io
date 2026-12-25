@@ -1,0 +1,67 @@
+{
+  "feed": "https://slamnews.com.au/feed/",
+  "latest": "2026-12-19",
+  "span_days": 22,
+  "items": [
+    {
+      "date": "2026-12-19",
+      "title": "Is This The End Of The Two Party System?",
+      "url": "https://slamnews.com.au/2026/12/19/is-this-the-end-of-the-two-party-system/"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Is Minns’ Labor In Trouble?",
+      "url": "https://slamnews.com.au/2026/12/19/is-minns-labor-in-trouble/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Why Is Australia Under Cyberattack?",
+      "url": "https://slamnews.com.au/2026/12/12/why-is-australia-under-cyberattack/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Why Can’t Australia Get 4-Year Terms?",
+      "url": "https://slamnews.com.au/2026/12/10/why-cant-australia-get-4-year-terms/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "What Has Actually Changed This Year?",
+      "url": "https://slamnews.com.au/2026/12/10/what-has-actually-changed-this-year/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Australia’s Constitution Explained",
+      "url": "https://slamnews.com.au/2026/12/10/australias-constitution-explained/"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "The New Zealand Election Explained",
+      "url": "https://slamnews.com.au/2026/12/06/the-new-zealand-election-explained/"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "How The Greens Became The Opposition",
+      "url": "https://slamnews.com.au/2026/12/06/how-the-greens-became-the-opposition/",
+      "mentions": [
+        "The Australia Institute"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The Victorian State Election Explained",
+      "url": "https://slamnews.com.au/2026/12/02/the-victorian-state-election-explained/"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "LIVE: Victorian State Election Results 2026",
+      "url": "https://slamnews.com.au/2026/11/28/victorian-state-election-results-2026/",
+      "signals": [
+        "election or referendum"
+      ]
+    }
+  ],
+  "fetch": {
+    "etag": "W/\"0986110c305f46758d5d8f474c4ad5f0\"",
+    "last_modified": "Wed, 23 Dec 2026 10:01:53 GMT"
+  }
+}

@@ -57,7 +57,7 @@ activity:
     url: https://healthydemocracy.org
     checked: 2026-09-28
   rss:
-    checked: 2026-09-25
+    checked: 2026-12-25
     date: 2026-02-17
     note: 'Latest post: Want residents, not politicians, to find answers to LA’s thorniest
       problems? Try'

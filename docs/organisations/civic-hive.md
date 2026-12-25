@@ -64,7 +64,7 @@ activity:
     date: 2026-11-26
     note: 'Latest post: The Price of Free and Fair Elections in Nigeria'
     url: https://civichive.org/the-price-of-free-and-fair-elections-in-nigeria/?utm_source=rss&utm_medium=rss&utm_campaign=the-price-of-free-and-fair-elections-in-nigeria
-    checked: 2026-11-27
+    checked: 2026-12-25
   url: https://civichive.org/2026-osun-state-governorship-election/?utm_source=rss&utm_medium=rss&utm_campaign=2026-osun-state-governorship-election
 last_checked: '2026-09-16'
 ---

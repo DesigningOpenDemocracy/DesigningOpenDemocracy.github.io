@@ -27,6 +27,11 @@ activity:
     note: 'Latest video: How 5,000 Politicians Could Fix America'
     url: https://www.youtube.com/@spectacles-dm
     checked: 2026-12-23
+  rss:
+    date: 2026-09-25
+    note: 'Latest post: Why Trump Wants a Spy Tower in Your Backyard'
+    url: https://www.spectacles.news/spy-towers/
+    checked: 2026-12-25
 last_checked: '2026-12-23'
 ---
 

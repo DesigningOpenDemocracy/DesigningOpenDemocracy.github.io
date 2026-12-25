@@ -89,10 +89,10 @@ activity:
     url: https://efa.org.au
     checked: 2026-09-19
   rss:
-    date: 2026-11-24
-    note: 'Latest post: 2026 Victorian Election Digital Rights Scorecard'
-    url: https://efa.org.au/2026-victorian-election-digital-rights-scorecard/
-    checked: 2026-11-27
+    date: 2026-12-07
+    note: 'Latest post: Results of EFA 2026 Annual General Meeting'
+    url: https://efa.org.au/results-of-efa-2026-annual-general-meeting/
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 

@@ -41,22 +41,6 @@
       "signals": [
         "legal or legislative"
       ]
-    },
-    {
-      "date": "2026-06-20",
-      "title": "Essay prize webinar now online",
-      "url": "https://nzccl.org.nz/essay-prize-webinar-now-online/",
-      "signals": [
-        "award or recognition"
-      ],
-      "routine": [
-        "event reminder"
-      ]
-    },
-    {
-      "date": "2026-06-10",
-      "title": "Submission: Corrections (Management of Prisoners, and Prisoners’ Property) Amendment Bill",
-      "url": "https://nzccl.org.nz/submission-corrections-management-of-prisoners-and-prisoners-property-amendment-bill/"
     }
   ],
   "fetch": {

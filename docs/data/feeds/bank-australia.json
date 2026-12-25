@@ -1,270 +1,275 @@
 {
   "feed": "https://www.bankaust.com.au/blog/rss.xml",
-  "latest": "2026-11-27",
-  "span_days": 150,
+  "latest": "2026-12-18",
+  "span_days": 12,
   "items": [
     {
-      "date": "2026-11-27",
-      "title": "How best to avoid festive season scams, according to the experts",
-      "url": "https://www.bankaust.com.au/blog/how-best-to-avoid-festive-season-scams-according-to-the-experts"
+      "date": "2026-12-18",
+      "title": "Sustainable House Day 2026: Open homes across Australia | Bank Australia",
+      "url": "https://www.bankaust.com.au/blog/step-inside-were-supporting-sustainable-house-day-2026"
     },
     {
-      "date": "2026-11-26",
-      "title": "How to electrify your home: free expert support | Bank Australia",
-      "url": "https://www.bankaust.com.au/blog/how-to-electrify-your-home-with-free-expert-support"
+      "date": "2026-12-18",
+      "title": "Results from our Electrify Your Home pilot: supporting customers",
+      "url": "https://www.bankaust.com.au/blog/results-from-our-electrify-your-home-pilot"
     },
     {
-      "date": "2026-11-16",
-      "title": "The Housing Project Designed Around Neighbours, Not Just Homes | Bank Australia",
-      "url": "https://www.bankaust.com.au/blog/how-41-people-came-together-to-build-their-own-community"
+      "date": "2026-12-18",
+      "title": "My journey towards an electric home",
+      "url": "https://www.bankaust.com.au/blog/my-journey-towards-an-electric-home-with-simon-toohey"
     },
     {
-      "date": "2026-11-11",
-      "title": "Meet Matt: bringing a customer voice to our 2026 community customer grants evaluation committee",
-      "url": "https://www.bankaust.com.au/blog/meet-the-customer-who-helped-choose-this-years-community-grant-recipients"
+      "date": "2026-12-18",
+      "title": "Mastering induction cooking: top recipes and tips",
+      "url": "https://www.bankaust.com.au/blog/mastering-induction-cooking-top-recipes-and-tips-from-simon-toohey"
     },
     {
-      "date": "2026-11-06",
-      "title": "Meet our trainee Guilain",
-      "url": "https://www.bankaust.com.au/blog/meet-our-trainee-guilain"
+      "date": "2026-12-18",
+      "title": "Induction cooking: get the real story with Simon Toohey",
+      "url": "https://www.bankaust.com.au/blog/induction-cooking-get-the-real-story-with-simon-toohey"
     },
     {
-      "date": "2026-11-06",
-      "title": "How the Help to Buy Scheme helped one renter stay in the home she loved",
-      "url": "https://www.bankaust.com.au/blog/how-the-help-to-buy-scheme-helped-one-renter-stay-in-the-home-she-loved"
+      "date": "2026-12-18",
+      "title": "How Goodbye Gas is making home electrification easy",
+      "url": "https://www.bankaust.com.au/blog/how-goodbye-gas-is-making-home-electrification-easy"
     },
     {
-      "date": "2026-11-06",
-      "title": "How our Clean Energy Home Loan helped build a dream home",
-      "url": "https://www.bankaust.com.au/blog/how-our-clean-energy-home-loan-helped-build-a-dream-home"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "How a Culturally Safe Birth Program Is Reshaping Maternity Care for Aboriginal Mums",
-      "url": "https://www.bankaust.com.au/blog/how-this-culturally-safe-birth-program-is-reshaping-maternity-care-for-aboriginal-mums-and-our-next-generation"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "How Hervey Bay's Urraween Village is redefining disability housing in regional Australia",
-      "url": "https://www.bankaust.com.au/blog/these-hervey-bay-villas-are-helping-redefine-disability-housing-in-regional-australia"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Everything you need to know about Sustainable House Day 2024",
-      "url": "https://www.bankaust.com.au/blog/everything-you-need-to-know-about-sustainable-house-day-2024"
-    },
-    {
-      "date": "2026-10-27",
-      "title": "How does credit card interest work?",
-      "url": "https://www.bankaust.com.au/blog/how-does-credit-card-interest-work"
-    },
-    {
-      "date": "2026-10-09",
-      "title": "How Bank Australia is helping Meg and Pat get their house off gas",
-      "url": "https://www.bankaust.com.au/blog/how-bank-australia-is-helping-meg-and-pat-get-their-house-off-gas"
-    },
-    {
-      "date": "2026-10-08",
-      "title": "EV car loan Australia: what it is and how it works | Bank Australia",
-      "url": "https://www.bankaust.com.au/blog/what-is-an-ev-car-loan-australia"
-    },
-    {
-      "date": "2026-10-08",
-      "title": "4 ways to help Heal Country this NAIDOC Week | Blog",
-      "url": "https://www.bankaust.com.au/blog/4-ways-to-help-heal-country-this-naidoc-week"
-    },
-    {
-      "date": "2026-10-05",
-      "title": "You can watch ‘The Dreamlife of Georgie Stone’ on Netflix",
-      "url": "https://www.bankaust.com.au/blog/you-can-watch-the-dreamlife-of-georgie-stone-on-netflix"
-    },
-    {
-      "date": "2026-10-05",
-      "title": "Yass farmers lead by example",
-      "url": "https://www.bankaust.com.au/blog/yass-farmers-leading-the-charge-for-project-drawdown"
-    },
-    {
-      "date": "2026-10-05",
-      "title": "Why does a bank have a climate action strategy manager?",
-      "url": "https://www.bankaust.com.au/blog/why-does-a-bank-have-a-climate-action-strategy-manager"
-    },
-    {
-      "date": "2026-10-05",
-      "title": "What is Passive House (Passivhaus) design?",
-      "url": "https://www.bankaust.com.au/blog/what-is-passive-house-passivhaus-design-bank-australia"
-    },
-    {
-      "date": "2026-10-05",
-      "title": "Voice to Parliament",
-      "url": "https://www.bankaust.com.au/blog/voice-to-parliament",
-      "signals": [
-        "award or recognition",
-        "flagship event"
-      ]
-    },
-    {
-      "date": "2026-10-05",
-      "title": "The Big Sell 2022: supporting The Big Issue’s hardworking vendors",
-      "url": "https://www.bankaust.com.au/blog/the-big-sell-2022-supporting-the-big-issues-hardworking-vendors"
-    },
-    {
-      "date": "2026-10-05",
-      "title": "Meet the creative agency tackling systemic racism",
-      "url": "https://www.bankaust.com.au/blog/meet-the-creative-agency-tackling-systemic-racism"
-    },
-    {
-      "date": "2026-10-05",
-      "title": "Hold on, what does banking have to do with biodiversity?",
-      "url": "https://www.bankaust.com.au/blog/hold-on-what-does-banking-have-to-do-with-biodiversity"
-    },
-    {
-      "date": "2026-10-05",
+      "date": "2026-12-18",
       "title": "Handy tips from electrification expert Tim Forcey",
       "url": "https://www.bankaust.com.au/blog/tips-from-home-electrification-expert-tim-forcey"
     },
     {
-      "date": "2026-10-05",
-      "title": "H5 bird flu has arrived in Australia: what to do if you see a sick animal and what it means for nature",
-      "url": "https://www.bankaust.com.au/blog/h5-bird-flu-has-arrived-in-australia-what-to-do-if-you-see-a-sick-animal-and-what-it-means-for-nature"
+      "date": "2026-12-18",
+      "title": "Go electric: How to switch from gas at your home",
+      "url": "https://www.bankaust.com.au/blog/go-electric-how-to-switch-from-gas-at-your-home"
     },
     {
-      "date": "2026-10-05",
-      "title": "First Nations Recognition and Respect: Strategy update",
-      "url": "https://www.bankaust.com.au/blog/first-nations-recognition-and-respect-an-update-one-year-on-from-our-strategy-launch",
+      "date": "2026-12-16",
+      "title": "Sustainable apartment trends in 2026: An expert's guide",
+      "url": "https://www.bankaust.com.au/blog/sustainable-apartment-trends-an-experts-guide"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Meet Matt: bringing a customer voice to our 2026 community customer grants evaluation committee",
+      "url": "https://www.bankaust.com.au/blog/meet-the-customer-who-helped-choose-this-years-community-grant-recipients"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "How to stay warm (and keep bills down) this winter",
+      "url": "https://www.bankaust.com.au/blog/how-to-stay-warm-and-keep-bills-down-this-winter"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "How to cook without gas and cut energy bills | BankAustralia.com.au",
+      "url": "https://www.bankaust.com.au/blog/how-to-cook-without-gas-tips-and-tricks"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "How this Melbourne couple ‘cut their energy bills to $30 a month | Bank Australia",
+      "url": "https://www.bankaust.com.au/blog/how-this-melbourne-couple-cut-their-energy-bills-to-30-a-month"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Updates to our Privacy and credit reporting policy and Privacy Notification",
+      "url": "https://www.bankaust.com.au/blog/privacy-policy-updates"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Why bushfire recovery after fires is critical for wildlife and local landscapes",
+      "url": "https://www.bankaust.com.au/blog/why-bushfire-recovery-after-fires-is-critical-for-wildlife-and-local-landscapes"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "What is impact lending and why does Bank Australia do it?",
+      "url": "https://www.bankaust.com.au/blog/what-is-impact-lending-and-why-does-bank-australia-do-it"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "What To Do When Someone You Love Is Caught Up In a Romance Scam: Steps That Actually Help.",
+      "url": "https://www.bankaust.com.au/blog/what-to-do-when-someone-you-love-is-caught-up-in-a-romance-scam-steps-that-actually-help"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "We’re flying high: supporting the Australian Bird of the Year 2025",
+      "url": "https://www.bankaust.com.au/blog/supporting-australian-bird-of-the-year-2025"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Vulnerable Frog Species Heard: Growling Grass Frog At Wirey Swamp",
+      "url": "https://www.bankaust.com.au/blog/vulnerable-frog-species-heard-growling-grass-frog-at-wirey-swamp"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Victorian Aboriginal News is amplifying First Nations voices",
+      "url": "https://www.bankaust.com.au/blog/stories-of-strength-resilience-and-self-determination"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Updates to our terms and conditions",
+      "url": "https://www.bankaust.com.au/blog/updates-to-our-terms-and-conditions"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Updates to our Terms and Conditions",
+      "url": "https://www.bankaust.com.au/blog/updates-to-click-to-pay-terms-and-conditions"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Upcoming payment limit changes",
+      "url": "https://www.bankaust.com.au/blog/upcoming-payment-limit-changes"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Travel scams: How to protect your money overseas",
+      "url": "https://www.bankaust.com.au/blog/planning-on-heading-on-an-overseas-break-heres-how-to-avoid-being-stuck-without-access-to-your-money"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "The Housing Project Designed Around Neighbours, Not Just Homes | Bank Australia",
+      "url": "https://www.bankaust.com.au/blog/how-41-people-came-together-to-build-their-own-community"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "The Forktree Project explains rewilding | Blog | Bank Australia",
+      "url": "https://www.bankaust.com.au/blog/how-does-rewilding-in-australia-actually-work-the-forktree-project-explains",
+      "signals": [
+        "funding"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "The Aquarium of Tomorrow: turning plastic waste into art in Sydney",
+      "url": "https://www.bankaust.com.au/blog/turning-plastic-waste-into-art-in-sydney"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Supporting the Yoorrook Justice Commission’s Walk for Truth",
+      "url": "https://www.bankaust.com.au/blog/walking-together-toward-truth-supporting-the-yoorrook-justice-commissions-walk-for-truth"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Soft Plastics Recycling in Australia: What's Changed in 2026",
+      "url": "https://www.bankaust.com.au/blog/soft-plastics-recycling-is-back-in-australia-whats-changed-in-2026-and-how-to-use-it"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Road Trip Safety Tips | Bank Australia",
+      "url": "https://www.bankaust.com.au/blog/road-trip-safety-in-australia-tips-for-summer-easter-year-round-travel"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Respect and Protect – Combating financial and domestic abuse",
+      "url": "https://www.bankaust.com.au/blog/weve-signed-up-to-respect-and-protect"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Recognising First Nations leadership and Treaty in Victoria | Bank Australia",
+      "url": "https://www.bankaust.com.au/blog/recognising-first-nations-leadership-and-treaty-in-victoria"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "QR Code Scams in Australia: How to Spot 'Quishing' | Bank Australia",
+      "url": "https://www.bankaust.com.au/blog/qr-code-scams-are-rising-in-australia-heres-how-to-protect-yourself"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Protecting Customers from Online Scams",
+      "url": "https://www.bankaust.com.au/blog/protecting-customers-from-online-scams-"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Password security tips: how to protect your online accounts this spring",
+      "url": "https://www.bankaust.com.au/blog/could-your-password-already-be-exposed-a-quick-spring-clean-can-help-protect-your-accounts"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Partnering with purpose: Bank Australia and Muru Office Supplies",
+      "url": "https://www.bankaust.com.au/blog/partnering-with-purpose-bank-australia-and-muru-office-supplies"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Partnering with Environment Victoria to support household electrification",
+      "url": "https://www.bankaust.com.au/blog/supporting-household-electrification-with-environment-victoria"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Our MIFF 2025 watchlist is here – and it’s a good one",
+      "url": "https://www.bankaust.com.au/blog/our-miff-2025-watchlist-is-here",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Open Table is rescuing food waste and feeding the community",
+      "url": "https://www.bankaust.com.au/blog/open-table-is-rescuing-food-waste-and-feeding-the-community",
+      "signals": [
+        "funding"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "New year, new you: How to clean up your finances in 2026",
+      "url": "https://www.bankaust.com.au/blog/achieving-your-financial-resolutions-in-2026"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Native planting: Sustainability and biodiversity for your garden",
+      "url": "https://www.bankaust.com.au/blog/native-planting-sustainability-and-biodiversity-for-your-garden"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Money Mule Scams Australia: Risks & Penalties | Bank Australia",
+      "url": "https://www.bankaust.com.au/blog/someone-asked-me-to-transfer-money-or-transferring-money-for-someone-else-scam"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Meet the artist behind Bank Australia’s ‘Aquarium of Tomorrow’ discarded plastic installation",
+      "url": "https://www.bankaust.com.au/blog/aquarium-of-the-future-meet-the-artist",
       "signals": [
         "launch"
       ]
     },
     {
-      "date": "2026-10-05",
-      "title": "Ethical game changing subscriptions",
-      "url": "https://www.bankaust.com.au/blog/set-and-forget-these-ethical-subscriptions-are-game-changing"
-    },
-    {
-      "date": "2026-10-05",
-      "title": "7 Animals Who Make Our Conservation Reserve So Unique | Blog",
-      "url": "https://www.bankaust.com.au/blog/7-animals-who-make-our-conservation-reserve-so-unique"
-    },
-    {
-      "date": "2026-10-05",
-      "title": "12 ethical new year’s resolutions for 2025 | Blog",
-      "url": "https://www.bankaust.com.au/blog/12-ethical-new-years-resolutions-for-2025"
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Why becoming a B Corp means so much",
-      "url": "https://www.bankaust.com.au/blog/why-becoming-a-b-corp-means-so-much-to-us"
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Good chats: In conversation with Ttobie from 4 Pines",
-      "url": "https://www.bankaust.com.au/blog/good-chats-in-conversation-with-ttobie-from-4-pines"
-    },
-    {
-      "date": "2026-10-02",
-      "title": "B Corp Month is here! And it’s kind of a big deal | Blog",
-      "url": "https://www.bankaust.com.au/blog/b-corp-month-is-here-and-its-kind-of-a-big-deal"
-    },
-    {
-      "date": "2026-09-30",
-      "title": "Change your bank. Change the world.",
-      "url": "https://www.bankaust.com.au/blog/future"
-    },
-    {
-      "date": "2026-09-30",
-      "title": "5 New Year’s resolutions for the finance industry | Blog",
-      "url": "https://www.bankaust.com.au/blog/5-new-years-resolutions-for-the-finance-industry"
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Bank Australia and P&N Group to explore merger to create a leading national customer-owned bank",
-      "url": "https://www.bankaust.com.au/blog/pn-merger",
+      "date": "2026-12-06",
+      "title": "Meet Seed, leading the way on climate justice | Bank Australia",
+      "url": "https://www.bankaust.com.au/blog/meet-seed-the-first-nations-youth-movement-leading-the-fight-for-climate-justice",
       "signals": [
-        "organisational change"
+        "flagship event"
       ]
     },
     {
-      "date": "2026-09-24",
-      "title": "Why do interest rates go up and down? | Bank Australia",
-      "url": "https://www.bankaust.com.au/blog/what-is-the-rba-and-the-cash-rate-and-why-should-i-care"
+      "date": "2026-12-06",
+      "title": "Induction vs Gas Stoves: Which Boils Water Faster? (Test Results)",
+      "url": "https://www.bankaust.com.au/blog/induction-vs-gas-stoves-how-fast-does-induction-boil-water"
     },
     {
-      "date": "2026-09-24",
-      "title": "Why can't we just print more money?",
-      "url": "https://www.bankaust.com.au/blog/why-cant-we-just-print-more-money"
+      "date": "2026-12-06",
+      "title": "How wetland restoration is bringing nature back to south-east Australia",
+      "url": "https://www.bankaust.com.au/blog/how-nature-glenelg-trust-is-restoring-wetlands-helping-brolgas-frogs-and-other-native-species"
     },
     {
-      "date": "2026-09-24",
-      "title": "What is refinancing?",
-      "url": "https://www.bankaust.com.au/blog/what-is-refinancing"
+      "date": "2026-12-06",
+      "title": "How to electrify your home: free expert support | Bank Australia",
+      "url": "https://www.bankaust.com.au/blog/how-to-electrify-your-home-with-free-expert-support"
     },
     {
-      "date": "2026-09-24",
-      "title": "What is impact lending and why does Bank Australia do it?",
-      "url": "https://www.bankaust.com.au/blog/what-is-impact-lending-and-why-does-bank-australia-do-it"
+      "date": "2026-12-06",
+      "title": "How to Keep Your House Cool This Summer Without Raising Your Energy Bill",
+      "url": "https://www.bankaust.com.au/blog/how-to-keep-your-house-cool-this-summer---without-spiking-your-energy-bill"
     },
     {
-      "date": "2026-09-24",
-      "title": "Using equity to buy an investment property",
-      "url": "https://www.bankaust.com.au/blog/using-equity-to-buy-an-investment-property"
+      "date": "2026-12-06",
+      "title": "How the Help to Buy Scheme helped one renter stay in the home she loved",
+      "url": "https://www.bankaust.com.au/blog/how-the-help-to-buy-scheme-helped-one-renter-stay-in-the-home-she-loved"
     },
     {
-      "date": "2026-09-24",
-      "title": "Understanding home loan types and rates",
-      "url": "https://www.bankaust.com.au/blog/understanding-home-loan-types"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "Questions you might have about term deposits",
-      "url": "https://www.bankaust.com.au/blog/five-burning-questions-you-might-have-about-term-deposits"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "Questions to ask your lender",
-      "url": "https://www.bankaust.com.au/blog/questions-to-ask-your-lender"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "Plan smart. Travel safe and secure",
-      "url": "https://www.bankaust.com.au/blog/plan-smart-travel-safe-and-secure"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "Home loan features worth knowing about",
-      "url": "https://www.bankaust.com.au/blog/home-loan-features-worth-knowing-about"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "From plastic pollution to payment solution: The story behind our new bank cards",
-      "url": "https://www.bankaust.com.au/blog/the-story-behind-our-new-bank-cards"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "Facebook Marketplace & Gumtree scams are rising in Australia | Bank Australia",
-      "url": "https://www.bankaust.com.au/blog/facebook-marketplace-gumtree-scams-rising"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "Could you be unknowingly breaking the law by gambling online?",
-      "url": "https://www.bankaust.com.au/blog/could-you-be-unknowingly-breaking-the-law-by-gambling-online"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "7 easy spring cleaning jobs that won’t take all weekend",
-      "url": "https://www.bankaust.com.au/blog/7-small-jobs-for-a-calmer-home"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "5 schemes and grants for first home buyers in Australia | Blog",
-      "url": "https://www.bankaust.com.au/blog/5-schemes-that-can-make-buying-your-first-home-easier"
-    },
-    {
-      "date": "2026-09-22",
-      "title": "Help to Buy: How Jasper Bought His First Home in North Melbourne",
-      "url": "https://www.bankaust.com.au/blog/help-to-buy-how-the-australian-government-scheme-helped-jasper-buy-his-first-home"
+      "date": "2026-12-06",
+      "title": "How home accessibility and location matter | Blog | Bank Australia",
+      "url": "https://www.bankaust.com.au/blog/how-accessibility-and-location-matter"
     }
   ],
   "fetch": {
-    "last_modified": "Fri, 27 Nov 2026 11:52:06 GMT"
+    "last_modified": "Wed, 23 Dec 2026 20:54:28 GMT"
   }
 }

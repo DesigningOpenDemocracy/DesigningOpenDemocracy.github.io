@@ -66,10 +66,10 @@ activity:
     url: https://bonds.coop
     checked: 2026-09-27
   rss:
-    date: 2026-09-25
+    date: 2026-12-25
     note: RSS feed active
     url: https://bonds.coop/feed
-    checked: 2026-09-25
+    checked: 2026-12-25
   scrape:
     date: 2026-11-06
     note: Latest news page scraped

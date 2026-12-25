@@ -1,5 +1,24 @@
 {
   "feed": "https://nota.ca/feed",
-  "latest": "2025-01-28",
-  "items": []
+  "latest": "2026-12-18",
+  "span_days": 1750,
+  "items": [
+    {
+      "date": "2026-12-18",
+      "title": "Mississauga just rescinded its boulevard election sign ban after spending $150K enforcing it!",
+      "url": "https://nota.ca/mississauga-just-rescinded-its-boulevard-election-sign-ban-after-spending-150k-enforcing-it/",
+      "signals": [
+        "legal or legislative"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "CCF to defend free expression in Mississauga election sign ban case",
+      "url": "https://nota.ca/ccf-to-defend-free-expression-in-mississauga-election-sign-ban-case/"
+    }
+  ],
+  "fetch": {
+    "etag": "\"2c3bfa1e28240c0440275aab594999b0\"",
+    "last_modified": "Fri, 18 Dec 2026 05:53:10 GMT"
+  }
 }

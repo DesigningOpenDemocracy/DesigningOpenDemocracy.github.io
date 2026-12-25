@@ -32,6 +32,11 @@ activity:
     note: Channel feed lists a new explainer, Australia's Weird Political System
     url: https://www.youtube.com/watch?v=P4Q_iobj4mQ
     checked: 2026-12-22
+  rss:
+    date: 2026-12-19
+    note: 'Latest post: Is Minns’ Labor In Trouble?'
+    url: https://slamnews.com.au/2026/12/19/is-minns-labor-in-trouble/
+    checked: 2026-12-25
 last_checked: '2026-12-22'
 ---
 

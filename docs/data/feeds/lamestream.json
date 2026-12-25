@@ -1,8 +1,27 @@
 {
   "feed": "https://www.lamestream.com.au/rss",
-  "latest": "2026-12-18",
-  "span_days": 26,
+  "latest": "2026-12-23",
+  "span_days": 24,
   "items": [
+    {
+      "date": "2026-12-23",
+      "title": "What We Learned in 2026",
+      "url": "https://www.lamestream.com.au/what-we-learned-in-2026/"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "What We Got Right (And Wrong) In 2026. Plus, Our Predictions For Next Year!",
+      "url": "https://www.lamestream.com.au/episode-what-we-got-right-and-wrong-in-2026-plus-our-predictions-for/"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "What the Royal Commission Really Found. Plus, a New Battle Over Hate Speech and Guns",
+      "url": "https://www.lamestream.com.au/episode-what-the-royal-commission-really-found-plus-a-new-battle-ove/",
+      "signals": [
+        "legal or legislative",
+        "publication"
+      ]
+    },
     {
       "date": "2026-12-18",
       "title": "Royal Commission: Criticism of Israel not anti-Semitic, Jillian Segal’s demands rejected",
@@ -103,6 +122,6 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"dc09-DJKS2gRKC+gNo5pP++hQzF9vGuI\""
+    "etag": "W/\"d4bb-qyGjhambEpGwXS3/FDYOSR+GgCo\""
   }
 }

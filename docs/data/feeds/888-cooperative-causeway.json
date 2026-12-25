@@ -1,5 +1,9 @@
 {
   "feed": "https://www.888causeway.coop/feed",
   "latest": "2019-06-26",
-  "items": []
+  "span_days": 402,
+  "items": [],
+  "fetch": {
+    "last_modified": "Fri, 25 Dec 2026 05:16:17 GMT"
+  }
 }

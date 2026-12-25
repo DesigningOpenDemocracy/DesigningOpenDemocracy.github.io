@@ -1,5 +1,19 @@
 {
   "feed": "https://www.participatorybudgeting.org/feed",
-  "latest": "2026-03-05",
-  "items": []
+  "latest": "2026-11-09",
+  "span_days": 619,
+  "items": [
+    {
+      "date": "2026-11-09",
+      "title": "Mini-Podcast: The Growth of School Participatory Budgeting",
+      "url": "https://www.participatorybudgeting.org/mini-podcast-the-growth-of-school-participatory-budgeting/",
+      "signals": [
+        "publication"
+      ]
+    }
+  ],
+  "fetch": {
+    "etag": "W/\"f2c00d812812e06bfb45ffc48601e8ee\"",
+    "last_modified": "Fri, 11 Dec 2026 16:43:18 GMT"
+  }
 }

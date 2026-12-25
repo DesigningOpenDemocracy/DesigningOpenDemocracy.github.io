@@ -61,7 +61,7 @@ activity:
     url: https://reclaim.org.au/lpa-home/
     checked: 2026-09-14
   rss:
-    checked: 2026-09-25
+    checked: 2026-12-25
     date: 2026-02-09
     note: 'Latest post: Nearly four years after the NR Floods, the community is given
       a (small) chance t'
@@ -71,7 +71,7 @@ activity:
     note: 'Latest post: Gallery'
     url: https://reclaim.org.au/category/lpa-resources/
     hint: unreachable
-    checked: 2026-11-27
+    checked: 2026-12-25
 last_checked: '2026-09-14'
 ---
 

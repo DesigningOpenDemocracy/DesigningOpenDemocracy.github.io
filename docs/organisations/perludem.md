@@ -60,10 +60,11 @@ activity:
     url: https://perludem.or.id
     checked: 2026-09-19
   rss:
-    date: 2026-11-03
-    note: 'Latest post: Shaping Technology, Safeguarding Democracy'
-    url: https://perludem.or.id/shaping-technology-safeguarding-democracy/
-    checked: 2026-11-27
+    date: 2026-11-30
+    note: 'Latest post: Strengthening Open Data on Elections and Political Parties
+      and Ensuring the Prot'
+    url: https://perludem.or.id/strengthening-open-data-on-elections-and-political-parties-and-ensuring-the-protection-of-personal-data-ahead-of-the-2029-elections/
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 

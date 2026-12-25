@@ -1,8 +1,58 @@
 {
   "feed": "https://www.peoplepower21.org/feed",
-  "latest": "2026-12-18",
+  "latest": "2026-12-24",
   "span_days": 2,
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "[논평] 알뜰폰 정책 취지 악용한 ‘전광훈 알뜰폰’ 시정명령 조치, 이통사 책임 강화와 부당이득 환수 위한 제도개선 나서야",
+      "url": "https://peoplepower21.org/stablelife/%ED%86%B5%EC%8B%A0/2058393"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "2026 참여연대 활동 성과를 소개합니다✨",
+      "url": "https://peoplepower21.org/%5B%EB%A9%94%EC%9D%B8%ED%8E%B8%EC%A7%91%5D-Main%2A%2ADisplay/%5BMD%5D-section3/2029172"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "탄소와 전쟁의 상관관계 🪀 고소한 평화 딥토크 피스-타치오",
+      "url": "https://peoplepower21.org/%5B%EB%A9%94%EC%9D%B8%ED%8E%B8%EC%A7%91%5D-Main%2A%2ADisplay/2057763"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "[입법의견서] 정보의 신뢰 보장을 위해 AI 생성물 표시 의무화해야",
+      "url": "https://peoplepower21.org/publiclaw/2058388"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "[연속기고⑤] 고소장을 받아 든 공익제보자들",
+      "url": "https://peoplepower21.org/whistleblower/2058379"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "[토론회] 재생에너지 확보 없는 AI 데이터센터 유치는 충남 2045 탄소중립과 충돌",
+      "url": "https://peoplepower21.org/solidarity/2058331"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "[의견서] 끝없는 ‘온라인 주민등록번호’ 연계정보(CI) 유출, 헌법재판소의 신속한 위헌 판단 촉구",
+      "url": "https://peoplepower21.org/publiclaw/2058329"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "[논평] 할 수 있는 것만 하지말고 보다 과감한 구조 개혁 필요하다",
+      "url": "https://peoplepower21.org/stablelife/2058358"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "[K-피스칼럼] 한반도 평화라는 희망을 만들어가는 것",
+      "url": "https://peoplepower21.org/peace/2058347"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "[Column] Building Hope for Peace on the Korean Peninsula",
+      "url": "https://peoplepower21.org/english/2058356"
+    },
     {
       "date": "2026-12-18",
       "title": "대미 전략투자 2차 송금 중단 촉구 시민사회 기자회견 개최",
@@ -202,59 +252,9 @@
       "date": "2026-11-26",
       "title": "[공동성명] 국회 국방위원회 청해부대 파견연장수정동의안 의결 규탄한다",
       "url": "https://peoplepower21.org/peace/%ED%8C%8C%EB%B3%91/2057042"
-    },
-    {
-      "date": "2026-11-20",
-      "title": "대한축구협회·쿠팡, 갑질·불공정행위로 공정위 신고",
-      "url": "https://peoplepower21.org/stablelife/2056767"
-    },
-    {
-      "date": "2026-11-20",
-      "title": "[함께해요] 📢2026 K-DEX 반대 평화행동",
-      "url": "https://peoplepower21.org/peace/2056667"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "[연속기고②] 사학비리를 신고한 죄, 끝나지 않는 고소·고발과 소송",
-      "url": "https://peoplepower21.org/whistleblower/2056737"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "[성명] 한덕수 내란가담에 면죄부 준 대법원, 강력히 규탄한다",
-      "url": "https://peoplepower21.org/government/2056764"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "[성명] 서초구는 재건축부담금 조속히 부과·고지하라",
-      "url": "https://peoplepower21.org/stablelife/2056753"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "[배임죄 폐지 반대 연속기고④] 이재명 정부의 배임죄 폐지, 당최 이해가 안 갑니다",
-      "url": "https://peoplepower21.org/economy/2056742"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "[논평] 여론조사 공천개입 무죄, 국정농단에 면죄부 줘",
-      "url": "https://peoplepower21.org/judiciary/2056758"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "[논평] 부실한 공청회, 핵잠수함 필요성부터 재검토해야",
-      "url": "https://peoplepower21.org/peace/2056714"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "[기자회견] 국회는 청해부대 꼼수 파병안 부결하라!",
-      "url": "https://peoplepower21.org/peace/2056755"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "[공개질의] 이용철 후보자, 형사사법체계 안착 위한 방향 밝혀야",
-      "url": "https://peoplepower21.org/judiciary/%eb%b2%95%eb%ac%b4%ef%bc%86%ea%b2%80%ec%b0%b0%ec%9d%b8%ec%82%ac/2056727"
     }
   ],
   "fetch": {
-    "etag": "\"d251e86dfde229eae6c3192516003bd1-gzip\""
+    "etag": "\"3ab865fa05f18ca39872ea0dbce1be7f-gzip\""
   }
 }

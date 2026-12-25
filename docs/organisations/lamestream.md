@@ -58,11 +58,10 @@ activity:
     url: https://www.lamestream.com.au/
     checked: 2026-09-16
   rss:
-    date: 2026-12-18
-    note: 'Latest post: Royal Commission: Criticism of Israel not anti-Semitic, Jillian
-      Segal’s demands '
-    url: https://www.lamestream.com.au/royal-commission-criticism-of-israel-not-anti-semitic-jillian-segals-demands-rejected/
-    checked: 2026-12-18
+    date: 2026-12-23
+    note: 'Latest post: What We Learned in 2026'
+    url: https://www.lamestream.com.au/what-we-learned-in-2026/
+    checked: 2026-12-25
   sitemap:
     date: 2026-11-27
     note: Page last modified (from sitemap)

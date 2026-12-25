@@ -1,8 +1,18 @@
 {
   "feed": "https://www.sitra.fi/feed",
-  "latest": "2026-12-17",
-  "span_days": 17,
+  "latest": "2026-12-23",
+  "span_days": 21,
   "items": [
+    {
+      "date": "2026-12-23",
+      "title": "Mitä pitää silmällä vuonna 2027?",
+      "url": "https://www.sitra.fi/blog/2026/12/23/mita-pitaa-silmalla-vuonna-2027/"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Sitran lausunto valtioneuvoston ilmastovuosikertomuksesta 2026",
+      "url": "https://www.sitra.fi/blog/2026/12/21/sitran-lausunto-valtioneuvoston-ilmastovuosikertomuksesta-2026/"
+    },
     {
       "date": "2026-12-17",
       "title": "Sitra nimitti kolme johtajaa: Olli Kärkkäinen ja Nora Elers siirtyvät Sitraan, Kalle Nieminen strategiajohtajaksi",
@@ -242,20 +252,10 @@
       "date": "2026-10-08",
       "title": "Miten megatrendit kirittävät EU:ta uudistumaan?",
       "url": "https://www.sitra.fi/blogit/miten-megatrendit-kirittavat-euta-uudistumaan/"
-    },
-    {
-      "date": "2026-10-07",
-      "title": "Puolustusinnovaatioiden uusi toimintamalli rakentuu Suomessa",
-      "url": "https://www.sitra.fi/blogit/puolustusinnovaatioiden-uusi-toimintamalli-rakentuu-suomessa/"
-    },
-    {
-      "date": "2026-10-07",
-      "title": "Miten kuntien palvelut turvataan muutosten ajassa? Sitra avaa rahoitushaun uusille ratkaisuille",
-      "url": "https://www.sitra.fi/artikkelit/miten-kuntien-palvelut-turvataan-muutosten-ajassa-sitra-avaa-rahoitushaun-uusille-ratkaisuille/"
     }
   ],
   "fetch": {
-    "etag": "\"e6f13ab91234ca8ef262f4e8e4ccd723\"",
-    "last_modified": "Fri, 18 Dec 2026 08:57:16 GMT"
+    "etag": "\"f1061485a810dd363c963709266bf2ac\"",
+    "last_modified": "Fri, 25 Dec 2026 02:01:34 GMT"
   }
 }

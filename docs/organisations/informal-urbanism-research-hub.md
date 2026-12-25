@@ -40,7 +40,7 @@ activity:
     note: 'Latest post: InfUr Seminar | Catalina Ortiz —Southern Urbanism(s) and Urban
       Informality in Co'
     url: https://infur.msd.unimelb.edu.au/2026/11/03/infur-seminar-catalina-ortiz-southern-urbanisms-and-urban-informality-in-conversation/
-    checked: 2026-11-27
+    checked: 2026-12-25
 last_checked: 2026-09-30
 ---
 

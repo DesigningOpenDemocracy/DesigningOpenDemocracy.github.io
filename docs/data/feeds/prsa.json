@@ -1,5 +1,10 @@
 {
   "feed": "https://www.prsa.org.au/feed",
   "latest": "2020-07-09",
-  "items": []
+  "span_days": 111,
+  "items": [],
+  "fetch": {
+    "etag": "\"d35d15a6c354d5da6361245019508139\"",
+    "last_modified": "Fri, 29 Mar 2024 11:48:51 GMT"
+  }
 }

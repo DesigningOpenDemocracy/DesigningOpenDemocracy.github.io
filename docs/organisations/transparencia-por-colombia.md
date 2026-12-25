@@ -61,11 +61,10 @@ activity:
     url: https://transparenciacolombia.org.co
     checked: 2026-09-19
   rss:
-    date: 2026-11-25
-    note: 'Latest post: Balance del financiamiento de las campañas al Congreso de
-      la República 2026'
-    url: https://transparenciacolombia.org.co/balance-financiamiento-campanas-al-congreso-de-la-republica-2026/
-    checked: 2026-11-27
+    date: 2026-12-09
+    note: 'Latest post: Transparencia  Reconstruye Cuarto informe  de seguimiento.'
+    url: https://transparenciacolombia.org.co/transparencia-reconstruye-cuarto-informe-de-seguimiento/
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 

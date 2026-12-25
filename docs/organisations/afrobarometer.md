@@ -62,11 +62,11 @@ activity:
     url: https://www.afrobarometer.org
     checked: 2026-09-19
   rss:
-    date: 2026-12-17
-    note: 'Latest post: La Chine et la France sont perçues par les Ivoiriens comme
-      les principaux modèle'
-    url: https://www.afrobarometer.org/articles/la-chine-et-la-france-sont-percues-par-les-ivoiriens-comme-les-principaux-modeles-de-developpement-de-la-cote-divoire/
-    checked: 2026-12-18
+    date: 2026-12-24
+    note: 'Latest post: Zambians prefer a two-term limit on presidential mandates,
+      Afrobarometer survey '
+    url: https://www.afrobarometer.org/articles/zambians-prefer-a-two-term-limit-on-presidential-mandates-afrobarometer-survey-shows/
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 

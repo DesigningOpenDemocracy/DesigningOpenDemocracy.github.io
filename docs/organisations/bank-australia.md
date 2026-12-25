@@ -58,10 +58,11 @@ activity:
       all current.
     url: https://www.bankaust.com.au/about-us/customer-owned
   rss:
-    date: 2026-11-27
-    note: 'Latest post: How best to avoid festive season scams, according to the experts'
-    url: https://www.bankaust.com.au/blog/how-best-to-avoid-festive-season-scams-according-to-the-experts
-    checked: 2026-11-27
+    date: 2026-12-18
+    note: 'Latest post: Sustainable House Day 2026: Open homes across Australia |
+      Bank Australia'
+    url: https://www.bankaust.com.au/blog/step-inside-were-supporting-sustainable-house-day-2026
+    checked: 2026-12-25
 last_checked: '2026-09-26'
 ---
 

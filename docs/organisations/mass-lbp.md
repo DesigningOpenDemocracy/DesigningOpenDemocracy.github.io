@@ -58,10 +58,10 @@ activity:
     note: 'Latest video: What is MASS LBP?'
     url: https://www.youtube.com/watch?v=x-WbnLvrBBc
   sitemap:
-    date: 2026-11-25
+    date: 2026-12-15
     note: Page last modified (from sitemap)
     url: https://www.masslbp.com/sitemap.xml
-    checked: 2026-11-27
+    checked: 2026-12-25
 last_checked: '2026-09-20'
 ---
 

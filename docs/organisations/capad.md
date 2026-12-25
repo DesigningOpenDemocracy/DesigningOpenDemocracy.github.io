@@ -98,10 +98,10 @@ activity:
     url: https://canberra-alliance.org.au
     checked: 2026-09-26
   rss:
-    checked: 2026-09-25
-    date: 2026-01-03
-    note: 'Latest post: Redescribing Democracy: a Review'
-    url: https://canberra-alliance.org.au/redescribing-democracy-a-review/?utm_source=rss&utm_medium=rss&utm_campaign=redescribing-democracy-a-review
+    date: 2026-10-04
+    note: 'Latest post: From Campaigns to Community Power'
+    url: https://canberra-alliance.org.au/from-campaigns-to-community-power/?utm_source=rss&utm_medium=rss&utm_campaign=from-campaigns-to-community-power
+    checked: 2026-12-25
 last_checked: '2026-09-26'
 ---
 

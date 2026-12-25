@@ -51,10 +51,10 @@ activity:
     url: https://www.participatorybudgeting.org
     checked: 2026-09-20
   rss:
-    checked: 2026-09-25
-    date: 2026-03-05
-    note: 'Latest post: PB Grows in New Jersey'
-    url: https://www.participatorybudgeting.org/pb-seeds-eval/
+    date: 2026-11-09
+    note: 'Latest post: Mini-Podcast: The Growth of School Participatory Budgeting'
+    url: https://www.participatorybudgeting.org/mini-podcast-the-growth-of-school-participatory-budgeting/
+    checked: 2026-12-25
 last_checked: '2026-09-20'
 ---
 

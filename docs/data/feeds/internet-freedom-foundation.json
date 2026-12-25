@@ -1,5 +1,11 @@
 {
   "feed": "https://internetfreedom.in/rss",
   "latest": null,
-  "items": []
+  "items": [],
+  "failing": {
+    "error": "TOO_LARGE",
+    "since": "2026-12-25",
+    "count": 1,
+    "last": "2026-12-25"
+  }
 }

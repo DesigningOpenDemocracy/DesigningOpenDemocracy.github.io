@@ -40,7 +40,7 @@ activity:
     url: https://apolitical.co/
   sitemap:
     note: Sitemap found, no lastmod
-    checked: 2026-11-27
+    checked: 2026-12-25
 last_checked: '2026-09-16'
 ---
 

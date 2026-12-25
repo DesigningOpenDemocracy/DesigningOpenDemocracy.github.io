@@ -64,10 +64,10 @@ activity:
     url: https://www.loomio.com
     checked: 2026-09-21
   sitemap:
-    date: 2026-11-25
+    date: 2026-12-22
     note: Page last modified (from sitemap)
     url: https://www.loomio.com/marketing-sitemap.xml
-    checked: 2026-11-27
+    checked: 2026-12-25
 last_checked: '2026-09-21'
 ---
 

@@ -1,8 +1,46 @@
 {
   "feed": "https://goreeinstitut.org/feed",
-  "latest": "2026-09-25",
-  "span_days": 295,
+  "latest": "2026-12-24",
+  "span_days": 206,
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "RISE | Au Niger, les mécanismes traditionnels de paix attendent d’être mieux reconnus et valorisés",
+      "url": "https://goreeinstitut.org/au-niger-les-mecanismes-traditionnels-de-paix-tiennent-bon-mais-attendent-detre-mieux-reconnus/"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Au Sahel, les jeunes chercheurs passent de la recherche à l’action",
+      "url": "https://goreeinstitut.org/au-sahel-de-jeunes-chercheurs-passent-de-la-recherche-a-laction/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Lancement de RISE-Dialogue au Gorée Institute",
+      "url": "https://goreeinstitut.org/lancement-de-rise-dialogue-au-goree-institute/",
+      "signals": [
+        "launch"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "title": "RISE-Dialogue à Ouagadougou : bâtir la paix à partir de ce qui marche déjà",
+      "url": "https://goreeinstitut.org/rise-dialogue-a-ouagadougou-batir-la-paix-a-partir-de-ce-qui-marche-deja/"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "RISE-Dialogue à Nouakchott : la Mauritanie interroge les ressorts de sa stabilité",
+      "url": "https://goreeinstitut.org/rise-dialogue-a-nouakchott-la-mauritanie-interroge-les-ressorts-de-sa-stabilite/"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "RISE-Dialogue Sénégal : à Gorée, une réflexion exigeante sur les ressorts de la paix au Sénégal",
+      "url": "https://goreeinstitut.org/rise-dialogue-senegal-a-goree-une-reflexion-exigeante-sur-les-ressorts-de-la-paix-au-senegal/"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "Gorée Institute lance le projet RISE-Dialogue : une recherche-action participative pour la paix, la sécurité et la gouvernance inclusive en Afrique de l’Ouest et au Sahel",
+      "url": "https://goreeinstitut.org/goree-institute-lance-le-projet-rise-dialogue-une-recherche-action-participative-pour-la-paix-la-securite-et-la-gouvernance-inclusive-en-afrique-de-louest-et-au-sahel/"
+    },
     {
       "date": "2026-09-28",
       "title": "Phase 3 du programme Investir dans les jeunes chercheurs au Sahel : de la recherche à l’action",
@@ -20,17 +58,9 @@
       "date": "2026-09-07",
       "title": "Renforcement du dialogue stratégique entre le Sénégal et l’Allemagne autour des enjeux de paix, de sécurité et de gouvernance",
       "url": "https://goreeinstitut.org/renforcement-du-dialogue-strategique-entre-le-senegal-et-lallemagne-autour-des-enjeux-de-paix-de-securite-et-de-gouvernance/"
-    },
-    {
-      "date": "2026-06-01",
-      "title": "Lancement de l’étude sur la mise en œuvre de l’Agenda 1325 : après 25 ans de la Résolution, quel futur féministe pour la paix en Afrique de l’Ouest et au Sahel ?",
-      "url": "https://goreeinstitut.org/lancement-de-letude-sur-la-mise-en-oeuvre-de-lagenda-1325-apres-25-ans-de-la-resolution-quel-futur-feministe-pour-la-paix-en-afrique-de-louest-et-au-sahel/",
-      "signals": [
-        "launch"
-      ]
     }
   ],
   "fetch": {
-    "last_modified": "Sat, 10 Oct 2026 21:41:15 GMT"
+    "last_modified": "Thu, 24 Dec 2026 01:10:17 GMT"
   }
 }

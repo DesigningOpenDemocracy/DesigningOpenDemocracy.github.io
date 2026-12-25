@@ -1,8 +1,18 @@
 {
   "feed": "https://stocznia.org.pl/feed",
-  "latest": "2026-11-19",
-  "span_days": 183,
+  "latest": "2026-12-08",
+  "span_days": 190,
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "Porozmawiajmy o bezpiecznym internecie! Narada (w) Stoczni",
+      "url": "https://stocznia.org.pl/2026/12/08/porozmawiajmy-o-bezpiecznym-internecie-narada-w-stoczni/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Prawie pół miliona dzieci bez należnych alimentów",
+      "url": "https://stocznia.org.pl/2026/12/04/prawie-pol-miliona-dzieci-bez-naleznych-alimentow/"
+    },
     {
       "date": "2026-11-19",
       "title": "Jak naprawić internet? Rusza Ogólnopolska narada obywatelska",
@@ -22,30 +32,10 @@
       "date": "2026-10-29",
       "title": "Szkoła Nawigacji Społecznej – lepiej mądrze stać niż głupio biegać!",
       "url": "https://stocznia.org.pl/2026/10/29/szkola-nawigacji-spolecznej-lepiej-madrze-stac-niz-glupio-biegac/"
-    },
-    {
-      "date": "2026-06-25",
-      "title": "Wspólne oświadczenie polskich i ukraińskich organizacji, działaczy i działaczek społecznych",
-      "url": "https://stocznia.org.pl/2026/06/25/wspolne-oswiadczenie-polskich-i-ukrainskich-organizacji-dzialaczy-i-dzialaczek-spolecznych/"
-    },
-    {
-      "date": "2026-06-18",
-      "title": "List do Premiera o budowaniu społecznej odporności",
-      "url": "https://stocznia.org.pl/2026/06/18/list-do-premiera-o-budowaniu-spolecznej-odpornosci/"
-    },
-    {
-      "date": "2026-06-18",
-      "title": "13. Forum Praktyków Partycypacji: ponad 300 osób, 40 sesji i wspólne pytanie o miejsce partycypacji w demokracji",
-      "url": "https://stocznia.org.pl/2026/06/18/13-forum-praktykow-partycypacji-ponad-300-osob-40-sesji-i-wspolne-pytanie-o-miejsce-partycypacji-w-demokracji/"
-    },
-    {
-      "date": "2026-06-01",
-      "title": "Konkurs dotacyjny dla organizacji społecznych na wsparcie demokracji, praworządności i praw człowieka",
-      "url": "https://stocznia.org.pl/2026/06/01/konkurs-dotacyjny-dla-organizacji-spolecznych-na-wsparcie-demokracji-praworzadnosci-i-praw-czlowieka/"
     }
   ],
   "fetch": {
-    "etag": "W/\"cb530fd343ee87dcb2eee15f421bbb21\"",
-    "last_modified": "Wed, 25 Nov 2026 13:00:02 GMT"
+    "etag": "W/\"007af66b7f0f0fc1aaab152ba2e487dd\"",
+    "last_modified": "Tue, 15 Dec 2026 09:58:34 GMT"
   }
 }

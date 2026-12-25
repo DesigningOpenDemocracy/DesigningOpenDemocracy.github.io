@@ -1,8 +1,29 @@
 {
   "feed": "https://efa.org.au/feed/",
-  "latest": "2026-11-24",
-  "span_days": 47,
+  "latest": "2026-12-07",
+  "span_days": 31,
   "items": [
+    {
+      "date": "2026-12-07",
+      "title": "Results of EFA 2026 Annual General Meeting",
+      "url": "https://efa.org.au/results-of-efa-2026-annual-general-meeting/",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Victorian Human Rights Week 2026: What Protections do Australians Actually Have?",
+      "url": "https://efa.org.au/victorian-human-rights-week-2026/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Can Public Campaigns and Shareholder Pressure Protect Our Digital Rights?",
+      "url": "https://efa.org.au/shareholder-activism-digital-rights/",
+      "signals": [
+        "launch"
+      ]
+    },
     {
       "date": "2026-11-24",
       "title": "2026 Victorian Election Digital Rights Scorecard",
@@ -79,7 +100,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"7b851e902d279402019fdf034890ef93\"",
-    "last_modified": "Wed, 25 Nov 2026 06:27:06 GMT"
+    "etag": "W/\"d4e5774806143c819081fc1fb4df48ef\"",
+    "last_modified": "Tue, 15 Dec 2026 22:37:20 GMT"
   }
 }

@@ -58,7 +58,7 @@ activity:
     note: 'Latest post: National borgersamling om museer rådgiver om, hvordan fremtidens
       museer kan bliv'
     url: https://www.wedodemocracy.dk/national-borgersamling-om-museer-raadgiver-om-hvordan-fremtidens-museer-kan-blive-for-de-mange/
-    checked: 2026-11-27
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 

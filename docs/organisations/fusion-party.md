@@ -22,6 +22,7 @@ location:
   longitude: 146.0833
   name: Mansfield, Victoria, Australia
   precision: city
+rss_feed: https://www.fusionparty.org.au/rss
 related_orgs:
 - pirate-party-australia
 events:
@@ -61,6 +62,12 @@ activity:
       First alliance'
     url: https://www.fusionparty.org.au
     checked: 2026-09-19
+  rss:
+    date: 2026-10-08
+    note: 'Latest post: Submissions Lodged: Melton City Council Public Questions -
+      Fusion Party'
+    url: https://www.fusionparty.org.au/submission-melton-pq657/
+    checked: 2026-12-25
   sitemap:
     date: 2026-10-02
     note: Page last modified (from sitemap)

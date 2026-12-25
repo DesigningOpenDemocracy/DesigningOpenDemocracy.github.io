@@ -56,10 +56,10 @@ activity:
     url: https://kongra-star.org/eng/
     checked: 2026-09-21
   rss:
-    date: 2026-12-17
-    note: 'Latest post: Kongra Star 163 hezar û 403 îmze komkirin'
-    url: https://kongra-star.org/?p=35441
-    checked: 2026-12-18
+    date: 2026-12-25
+    note: 'Latest post: Rojnamevan: Zimanê nefretê dengê jinên rojnamevan dike hedef'
+    url: https://kongra-star.org/?p=35676
+    checked: 2026-12-25
 last_checked: '2026-09-21'
 ---
 

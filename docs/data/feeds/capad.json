@@ -1,5 +1,15 @@
 {
   "feed": "https://canberra-alliance.org.au/feed",
-  "latest": "2026-01-03",
-  "items": []
+  "latest": "2026-10-04",
+  "span_days": 666,
+  "items": [
+    {
+      "date": "2026-10-04",
+      "title": "From Campaigns to Community Power",
+      "url": "https://canberra-alliance.org.au/from-campaigns-to-community-power/"
+    }
+  ],
+  "fetch": {
+    "last_modified": "Thu, 24 Dec 2026 11:08:56 GMT"
+  }
 }

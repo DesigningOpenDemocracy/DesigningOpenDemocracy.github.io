@@ -1,8 +1,31 @@
 {
   "feed": "https://ok.org.br/feed",
-  "latest": "2026-11-12",
+  "latest": "2026-12-04",
   "span_days": 84,
   "items": [
+    {
+      "date": "2026-12-04",
+      "title": "OKBR lança metodologia do ODI Estados, elaborada em parceria com pesquisadores da FGV Cidades e Unifesp",
+      "url": "https://ok.org.br/noticia/okbr-lanca-metodologia-do-odi-estados-elaborada-em-parceria-com-pesquisadores-da-fgv-cidades-e-unifesp/",
+      "signals": [
+        "launch"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "OKBR reúne diferentes setores para discutir dados do Brasil na Semana Dados BR",
+      "url": "https://ok.org.br/noticia/okbr-reune-diferentes-setores-para-discutir-dados-do-brasil-na-semana-dados-br/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "OKBR promove Hackathon Codesinfo em parceria com Codesinfo e AJOR",
+      "url": "https://ok.org.br/noticia/okbr-promove-hackathon-codesinfo-em-parceria-com-codesinfo-e-ajor/"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Assembleia Geral da OKBR ocorre em 15 de dezembro; saiba como participar",
+      "url": "https://ok.org.br/noticia/assembleia-geral-da-okbr-ocorre-em-15-de-dezembro-saiba-como-participar/"
+    },
     {
       "date": "2026-11-12",
       "title": "Confira os vencedores do 8º Prêmio Cláudio Weber Abramo de Jornalismo de Dados",
@@ -68,7 +91,7 @@
     }
   ],
   "fetch": {
-    "etag": "\"b3361b91d1c9e32ecfee851184c369b0-gzip\"",
-    "last_modified": "Mon, 23 Nov 2026 20:31:10 GMT"
+    "etag": "\"5093edf2f513724bdcf13d825e830c16-gzip\"",
+    "last_modified": "Fri, 04 Dec 2026 20:43:31 GMT"
   }
 }

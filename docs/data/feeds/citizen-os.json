@@ -1,5 +1,9 @@
 {
   "feed": "https://citizenos.com/feed",
   "latest": null,
-  "items": []
+  "items": [],
+  "fetch": {
+    "etag": "\"9ef22833c007efb15dc052b67ccc0339-gzip\"",
+    "last_modified": "Tue, 12 May 2026 06:53:19 GMT"
+  }
 }

@@ -1,5 +1,11 @@
 {
   "feed": "https://www.aman-palestine.org/rss",
   "latest": null,
-  "items": []
+  "items": [],
+  "failing": {
+    "error": "UNPARSEABLE",
+    "since": "2026-12-25",
+    "count": 1,
+    "last": "2026-12-25"
+  }
 }

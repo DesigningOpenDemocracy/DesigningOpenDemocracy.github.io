@@ -1,8 +1,28 @@
 {
   "feed": "https://budgit.org/feed",
-  "latest": "2026-11-24",
-  "span_days": 64,
+  "latest": "2026-12-14",
+  "span_days": 21,
   "items": [
+    {
+      "date": "2026-12-14",
+      "title": "Taxed Monthly, Suffocated Daily",
+      "url": "https://budgit.org/taxed-monthly-suffocated-daily/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Numbers vs. Needs: Unpacking Equity and Inclusion in Nigeria’s 2026 Budget",
+      "url": "https://budgit.org/numbers-vs-needs-unpacking-equity-and-inclusion-in-nigerias-2026-budget/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Human Rights or Charity? How the Nigerian Government Plans for Persons With Disabilities",
+      "url": "https://budgit.org/human-rights-or-charity-how-the-nigerian-government-plans-for-persons-with-disabilities/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Why some data is missing from Bimi",
+      "url": "https://budgit.org/why-some-data-is-missing-from-bimi/"
+    },
     {
       "date": "2026-11-24",
       "title": "What five south-east states’ budgets taught me about priorities",
@@ -95,7 +115,7 @@
     }
   ],
   "fetch": {
-    "etag": "\"107de553630bef8ca1d736800ab8e93a-gzip\"",
-    "last_modified": "Fri, 27 Nov 2026 11:42:14 GMT"
+    "etag": "\"fa244063d026d5bfc8d1f95765d6d2fa-gzip\"",
+    "last_modified": "Thu, 17 Dec 2026 08:50:46 GMT"
   }
 }

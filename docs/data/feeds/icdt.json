@@ -1,8 +1,18 @@
 {
   "feed": "https://chinademocrats.org/?feed=rss2",
-  "latest": "2026-12-12",
-  "span_days": 19,
+  "latest": "2026-12-19",
+  "span_days": 21,
   "items": [
+    {
+      "date": "2026-12-19",
+      "title": "全球474名记者身陷囹圄，中国仍是最大“记者监狱”：无国界记者2026年度报告",
+      "url": "https://chinademocrats.org/?p=8227"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "AI 让独裁者的“眼睛”更锐利：自由之家谈如何保护人权捍卫者",
+      "url": "https://chinademocrats.org/?p=8224"
+    },
     {
       "date": "2026-12-12",
       "title": "林秦 | 全球民主人权事件（2026第三季度）",
@@ -245,20 +255,10 @@
       "date": "2026-10-02",
       "title": "金发女郎谬误：韩国核武角色未定边界",
       "url": "https://chinademocrats.org/?p=7275"
-    },
-    {
-      "date": "2026-10-02",
-      "title": "《外交事务》发文：为什么伊朗战争该继续打下去？",
-      "url": "https://chinademocrats.org/?p=7294"
-    },
-    {
-      "date": "2026-10-01",
-      "title": "人民币国际化是不是踢到铁板了？",
-      "url": "https://chinademocrats.org/?p=7268"
     }
   ],
   "fetch": {
-    "etag": "\"ccc7c1f4c089393d8a0a234b719f23e0\"",
-    "last_modified": "Fri, 18 Dec 2026 02:12:28 GMT"
+    "etag": "\"37a39bf0ae50559073b0f3d2ca975e06\"",
+    "last_modified": "Thu, 24 Dec 2026 22:43:25 GMT"
   }
 }

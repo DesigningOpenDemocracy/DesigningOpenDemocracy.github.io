@@ -1,5 +1,9 @@
 {
   "feed": "https://www.communityindependentsproject.org/blog/rss.xml",
   "latest": "2022-09-04",
-  "items": []
+  "span_days": 436,
+  "items": [],
+  "fetch": {
+    "etag": "W/\"b0e3167e9deca2c69f3e1577e0c5cbe7\""
+  }
 }

@@ -1,5 +1,9 @@
 {
   "feed": "https://anouslademocratie.fr/feed",
   "latest": "2025-07-15",
-  "items": []
+  "span_days": 1051,
+  "items": [],
+  "fetch": {
+    "last_modified": "Fri, 04 Sep 2026 17:16:26 GMT"
+  }
 }

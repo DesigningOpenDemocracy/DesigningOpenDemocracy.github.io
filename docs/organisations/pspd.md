@@ -58,10 +58,10 @@ activity:
     url: https://www.peoplepower21.org
     checked: 2026-09-19
   rss:
-    date: 2026-12-18
-    note: 'Latest post: 대미 전략투자 2차 송금 중단 촉구 시민사회 기자회견 개최'
-    url: https://peoplepower21.org/solidarity/2058250
-    checked: 2026-12-18
+    date: 2026-12-24
+    note: 'Latest post: 2026 참여연대 활동 성과를 소개합니다✨'
+    url: https://peoplepower21.org/%5B%EB%A9%94%EC%9D%B8%ED%8E%B8%EC%A7%91%5D-Main%2A%2ADisplay/%5BMD%5D-section3/2029172
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 

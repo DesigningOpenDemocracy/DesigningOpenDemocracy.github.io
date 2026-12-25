@@ -1,5 +1,10 @@
 {
   "feed": "https://healthydemocracy.org/feed",
   "latest": "2026-02-17",
-  "items": []
+  "span_days": 426,
+  "items": [],
+  "fetch": {
+    "etag": "\"976e3b7e1d83066ee7c95fb9be8dbe40-gzip\"",
+    "last_modified": "Wed, 29 Jul 2026 23:36:32 GMT"
+  }
 }

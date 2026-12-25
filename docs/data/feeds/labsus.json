@@ -1,8 +1,28 @@
 {
   "feed": "https://www.labsus.org/feed",
-  "latest": "2026-11-17",
+  "latest": "2026-12-15",
   "span_days": 70,
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "Una bibliografia in divenire sull’amministrazione condivisa",
+      "url": "https://www.labsus.org/2026/12/una-bibliografia-in-movimento-per-lamministrazione-condivisa/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Rigenerare il patrimonio culturale e le relazioni: le Terme del Corallo bene comune",
+      "url": "https://www.labsus.org/2026/12/rigenerare-il-patrimonio-culturale-e-le-relazioni-le-terme-del-corallo-bene-comune/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "La sicurezza è un bene comune",
+      "url": "https://www.labsus.org/2026/12/la-sicurezza-e-un-bene-comune-3/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Sussidiarietà orizzontale e diritto di prelazione nella finanza di progetto",
+      "url": "https://www.labsus.org/2026/12/sussidiarieta-orizzontale-e-diritto-di-prelazione-nella-finanza-di-progetto/"
+    },
     {
       "date": "2026-11-17",
       "title": "Tessere alleanze. Insieme per i beni comuni",

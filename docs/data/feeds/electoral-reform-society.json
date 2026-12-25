@@ -1,8 +1,26 @@
 {
   "feed": "https://www.electoral-reform.org.uk/feed/",
-  "latest": "2026-12-17",
-  "span_days": 14,
+  "latest": "2026-12-24",
+  "span_days": 15,
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "How we made the case for democratic reform in the media in 2026",
+      "url": "https://electoral-reform.org.uk/how-we-made-the-case-for-democratic-reform-in-the-media-in-2026/"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "How we helped shape new laws for a better democracy in 2026",
+      "url": "https://electoral-reform.org.uk/how-we-helped-shape-new-laws-for-a-better-democracy-in-2026/"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "All or nothing: First Past the Post is no longer a ‘no brainer’ for Labour or the Conservatives",
+      "url": "https://electoral-reform.org.uk/all-or-nothing-first-past-the-post-is-no-longer-a-no-brainer-for-labour-or-the-conservatives/",
+      "signals": [
+        "publication"
+      ]
+    },
     {
       "date": "2026-12-17",
       "title": "Prime Minister calls time on the House of Lords with plan for an elected Senate",
@@ -194,7 +212,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"a80020b47aebb0ee7aea421fbd9a871f\"",
-    "last_modified": "Thu, 17 Dec 2026 17:27:03 GMT"
+    "etag": "W/\"3bf596f3da5cc2c46da8358ac5a61beb\"",
+    "last_modified": "Thu, 24 Dec 2026 12:46:00 GMT"
   }
 }

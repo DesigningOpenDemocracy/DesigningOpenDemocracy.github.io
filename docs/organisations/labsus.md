@@ -64,10 +64,11 @@ activity:
     url: https://www.labsus.org
     checked: 2026-09-17
   rss:
-    date: 2026-11-17
-    note: 'Latest post: Tessere alleanze. Insieme per i beni comuni'
-    url: https://www.labsus.org/2026/11/tessere-alleanze-insieme-per-i-beni-comuni/
-    checked: 2026-11-27
+    date: 2026-12-15
+    note: 'Latest post: Rigenerare il patrimonio culturale e le relazioni: le Terme
+      del Corallo bene com'
+    url: https://www.labsus.org/2026/12/rigenerare-il-patrimonio-culturale-e-le-relazioni-le-terme-del-corallo-bene-comune/
+    checked: 2026-12-25
 last_checked: '2026-09-17'
 ---
 

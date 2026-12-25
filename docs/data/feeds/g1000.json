@@ -1,5 +1,10 @@
 {
   "feed": "https://www.g1000.org/rss.xml",
   "latest": "2022-10-02",
-  "items": []
+  "span_days": 68,
+  "items": [],
+  "fetch": {
+    "etag": "W/\"1798192892\"",
+    "last_modified": "Fri, 25 Dec 2026 10:01:32 GMT"
+  }
 }

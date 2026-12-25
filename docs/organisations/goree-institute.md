@@ -65,11 +65,11 @@ activity:
     url: https://goreeinstitut.org
     checked: 2026-09-17
   rss:
-    date: 2026-09-28
-    note: 'Latest post: Phase 3 du programme Investir dans les jeunes chercheurs au
-      Sahel : de la recher'
-    url: https://goreeinstitut.org/phase-3-du-programme-investir-dans-les-jeunes-chercheurs-au-sahel-de-la-recherche-a-laction/
-    checked: 2026-11-27
+    date: 2026-12-24
+    note: 'Latest post: RISE | Au Niger, les mécanismes traditionnels de paix attendent
+      d’être mieux rec'
+    url: https://goreeinstitut.org/au-niger-les-mecanismes-traditionnels-de-paix-tiennent-bon-mais-attendent-detre-mieux-reconnus/
+    checked: 2026-12-25
 last_checked: '2026-09-17'
 ---
 

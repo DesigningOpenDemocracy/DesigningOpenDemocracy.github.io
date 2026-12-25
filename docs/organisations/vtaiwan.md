@@ -64,7 +64,7 @@ activity:
     url: https://vtaiwan.tw
     checked: 2026-09-21
   rss:
-    checked: 2026-06-07
+    checked: 2026-12-25
     note: No feed found
   scrape:
     checked: 2026-06-08

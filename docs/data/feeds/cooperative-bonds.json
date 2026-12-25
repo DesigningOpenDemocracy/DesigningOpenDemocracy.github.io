@@ -1,5 +1,9 @@
 {
   "feed": "https://bonds.coop/feed",
   "latest": null,
-  "items": []
+  "items": [],
+  "fetch": {
+    "etag": "W/\"ea4857d12967492f56c19fae23d9ab24\"",
+    "last_modified": "Sun, 20 Dec 2026 04:33:33 GMT"
+  }
 }

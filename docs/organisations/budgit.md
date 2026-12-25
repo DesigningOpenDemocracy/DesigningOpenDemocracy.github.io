@@ -70,10 +70,11 @@ activity:
     url: https://budgit.org
     checked: 2026-09-20
   rss:
-    date: 2026-11-24
-    note: 'Latest post: What five south-east states’ budgets taught me about priorities'
-    url: https://budgit.org/what-five-south-east-states-budgets-taught-me-about-priorities/
-    checked: 2026-11-27
+    date: 2026-12-14
+    note: 'Latest post: Numbers vs. Needs: Unpacking Equity and Inclusion in Nigeria’s
+      2026 Budget'
+    url: https://budgit.org/numbers-vs-needs-unpacking-equity-and-inclusion-in-nigerias-2026-budget/
+    checked: 2026-12-25
 last_checked: '2026-09-20'
 ---
 

@@ -1,8 +1,18 @@
 {
   "feed": "https://perludem.or.id/feed",
-  "latest": "2026-11-03",
-  "span_days": 92,
+  "latest": "2026-11-30",
+  "span_days": 90,
   "items": [
+    {
+      "date": "2026-11-30",
+      "title": "Strengthening Open Data on Elections and Political Parties and Ensuring the Protection of Personal Data Ahead of the 2029 Elections",
+      "url": "https://perludem.or.id/strengthening-open-data-on-elections-and-political-parties-and-ensuring-the-protection-of-personal-data-ahead-of-the-2029-elections/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Regulating AI in Election Campaigns: Three Priority Recommendations for Artificial Intelligence Campaign Regulation Reform",
+      "url": "https://perludem.or.id/regulating-ai-in-election-campaigns-three-priority-recommendations-for-artificial-intelligence-campaign-regulation-reform/"
+    },
     {
       "date": "2026-11-03",
       "title": "Shaping Technology, Safeguarding Democracy",
@@ -15,6 +25,14 @@
       "signals": [
         "election or referendum",
         "flagship event"
+      ]
+    },
+    {
+      "date": "2026-09-17",
+      "title": "Perludem Audit Report for 2025",
+      "url": "https://perludem.or.id/perludem-audit-report-for-2025/",
+      "signals": [
+        "publication"
       ]
     },
     {
@@ -87,7 +105,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"9fb027f1df4fadb5bb7ea382c173d837\"",
-    "last_modified": "Tue, 03 Nov 2026 05:57:25 GMT"
+    "etag": "W/\"c3902803310262fa56a10e513cd9dc7d\"",
+    "last_modified": "Thu, 03 Dec 2026 09:13:39 GMT"
   }
 }

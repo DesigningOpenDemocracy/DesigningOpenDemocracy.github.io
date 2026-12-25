@@ -1,8 +1,40 @@
 {
   "feed": "https://www.afrobarometer.org/feed",
-  "latest": "2026-12-17",
-  "span_days": 8,
+  "latest": "2026-12-24",
+  "span_days": 13,
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "Zambians prefer a two-term limit on presidential mandates, Afrobarometer survey shows",
+      "url": "https://www.afrobarometer.org/articles/zambians-prefer-a-two-term-limit-on-presidential-mandates-afrobarometer-survey-shows/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Nigeria’s democratic confidence under pressure ahead of 2027 elections, Afrobarometer survey shows",
+      "url": "https://www.afrobarometer.org/articles/nigerias-democratic-confidence-under-pressure-ahead-of-2027-elections-afrobarometer-survey-shows/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Journée internationale des migrants : Les Africains en tête  des populations envisageant de migrer, selon un rapport phare d’Afrobarometer",
+      "url": "https://www.afrobarometer.org/articles/journee-internationale-des-migrants-les-africains-en-tete-des-populations-envisageant-de-migrer-selon-un-rapport-phare-dafrobarometer/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "International Migrants Day: Africans lead the way in looking to migrate, Afrobarometer flagship report shows",
+      "url": "https://www.afrobarometer.org/articles/international-migrants-day-africans-lead-the-way-in-looking-to-migrate-afrobarometer-flagship-report-shows/",
+      "signals": [
+        "publication"
+      ]
+    },
     {
       "date": "2026-12-17",
       "title": "La Chine et la France sont perçues par les Ivoiriens comme les principaux modèles de développement de la Côte d’Ivoire",
@@ -286,41 +318,9 @@
       "signals": [
         "publication"
       ]
-    },
-    {
-      "date": "2026-09-22",
-      "title": "Most East Africans support women’s autonomy in marriage and  childbearing decisions, endorse sexuality education in schools,  Afrobarometer report shows",
-      "url": "https://www.afrobarometer.org/articles/most-east-africans-support-womens-autonomy-in-marriage-and-childbearing-decisions-endorse-sexuality-education-in-schools-afrobarometer-report-shows/",
-      "signals": [
-        "publication"
-      ]
-    },
-    {
-      "date": "2026-09-22",
-      "title": "Moins de la moitié des Africains bénéficient d’une électricité fiable ; beaucoup se tournent vers des sources d’énergie alternatives, selon un nouveau rapport d’Afrobarometer",
-      "url": "https://www.afrobarometer.org/articles/moins-de-la-moitie-des-africains-beneficient-dune-electricite-fiable-beaucoup-se-tournent-vers-des-sources-denergie-alternatives-selon-un-nouveau-rapport-dafrobarometer/",
-      "signals": [
-        "publication"
-      ]
-    },
-    {
-      "date": "2026-09-22",
-      "title": "Fewer than half of Africans enjoy reliable electricity; many look to alternative energy sources, new Afrobarometer report shows",
-      "url": "https://www.afrobarometer.org/articles/fewer-than-half-of-africans-enjoy-reliable-electricity-many-look-to-alternative-energy-sources-new-afrobarometer-report-shows/",
-      "signals": [
-        "publication"
-      ]
-    },
-    {
-      "date": "2026-09-15",
-      "title": "Journée internationale de la démocratie : La demande  de démocratie s’affaiblit à travers l’Afrique, selon un nouveau rapport d’Afrobarometer",
-      "url": "https://www.afrobarometer.org/articles/journee-internationale-de-la-democratie-la-demande-de-democratie-saffaiblit-a-travers-lafrique-selon-un-nouveau-rapport-dafrobarometer/",
-      "signals": [
-        "publication"
-      ]
     }
   ],
   "fetch": {
-    "last_modified": "Thu, 17 Dec 2026 16:51:24 GMT"
+    "last_modified": "Thu, 24 Dec 2026 18:42:09 GMT"
   }
 }

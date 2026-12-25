@@ -1,8 +1,58 @@
 {
   "feed": "https://kongra-star.org/?feed=rss2",
-  "latest": "2026-12-17",
-  "span_days": 4,
+  "latest": "2026-12-25",
+  "span_days": 5,
   "items": [
+    {
+      "date": "2026-12-25",
+      "title": "Rojnamevan: Zimanê nefretê dengê jinên rojnamevan dike hedef",
+      "url": "https://kongra-star.org/?p=35676"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Kongra Star bi Boneya cejna Noelê gelên Asûrî,Suryanî,Keldanî û Ermenî pîroz kir",
+      "url": "https://kongra-star.org/?p=35671"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Kongra Star: Ji bo destûrkirina Zimanê Kurdî emê têkoşîna xwe bidomînin",
+      "url": "https://kongra-star.org/?p=35664"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Kongra Star şehîdên komkujiya Parîsê bi bîr anî",
+      "url": "https://kongra-star.org/?p=35661"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "YRJ’ê bi hevkariya Kongra Star derbarê raghandin û zimanê Kurdî panêlek lidarxist",
+      "url": "https://kongra-star.org/?p=35607"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Kongra Star dewreya perwerdeyê ya li ser taybetmendiyên qonaxa nû û entegrasyona demokratîk bi dawî kir",
+      "url": "https://kongra-star.org/?p=35641"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Pêşengeheke folklorî ji bo parastina ziman û çanda Kurdî hat li darxistin",
+      "url": "https://kongra-star.org/?p=35560"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Divê her Kurdek xwedî li Kurdîtiya xwe û zimanê xwe derkeve",
+      "url": "https://kongra-star.org/?p=35566"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Kongra Star bi helbest û stranên folklorî şevbuhêrkek li dar xist",
+      "url": "https://kongra-star.org/?p=35527"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Foruma Rojnamevanên Kurd li Sûriyê hat lidarxistin",
+      "url": "https://kongra-star.org/?p=35510"
+    },
     {
       "date": "2026-12-17",
       "title": "Kongra Star 163 hezar û 403 îmze komkirin",
@@ -202,60 +252,10 @@
       "date": "2026-11-05",
       "title": "​Konfransa Til Temirê tekezî li ser yekîtiya jınan di rûbirûbûna astengiyan kir",
       "url": "https://kongra-star.org/?p=34516"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Kongra star a Til Temir êrîşên li ser xwendekarên kurd şermezar kir",
-      "url": "https://kongra-star.org/?p=34538"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Kongra Star li bajarê Dêrikê konferansa xwe ya ji nû ve ava kirinê li dar xist",
-      "url": "https://kongra-star.org/?p=34462"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Wê jin bibin tamînata avakirina qonaxa nû û ji nûve ava kirinê",
-      "url": "https://kongra-star.org/?p=34406"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Kongra Star: Mafê perwerdehiya bi zimanê zikmakî xêzeke sor e",
-      "url": "https://kongra-star.org/?p=34457"
-    },
-    {
-      "date": "2026-11-01",
-      "title": "Kongra Star:Parastina Kobanê parastina hafizaya dîrokî, îradeya civakî û wateya azadiyê ye",
-      "url": "https://kongra-star.org/?p=34302"
-    },
-    {
-      "date": "2026-11-01",
-      "title": "Kongra Star a bajarê Amûdê konferansa  xwe ji nû ve avakirinê destpêkirina qonaxeke nû lidarxist",
-      "url": "https://kongra-star.org/?p=34312"
-    },
-    {
-      "date": "2026-11-01",
-      "title": "Kongra Star Bajarê Amûdê :Kobanê bi berxwedaniya xwe ya dîrokî bû sembola azadî û rûmetê",
-      "url": "https://kongra-star.org/?p=34308"
-    },
-    {
-      "date": "2026-11-01",
-      "title": "Berxwedana Kobanê bû Keleha Berxwedana Giştî Rojava",
-      "url": "https://kongra-star.org/?p=34398"
-    },
-    {
-      "date": "2026-10-31",
-      "title": "Kongra Star a Hesekê Roja Cîhanî ya Berxwedana Kobanê pîroz kir",
-      "url": "https://kongra-star.org/?p=34293"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Jı Kongra Star ya bajarê Qamişlo li dijî madeyên hişbirê banga hişyariyê li civakê kir",
-      "url": "https://kongra-star.org/?p=34222"
     }
   ],
   "fetch": {
-    "etag": "W/\"74f5b412a836a59d6905e41ada9eae62\"",
-    "last_modified": "Thu, 17 Dec 2026 14:50:44 GMT"
+    "etag": "W/\"3380124f9dd3bae3e18b4df82edd3716\"",
+    "last_modified": "Fri, 25 Dec 2026 09:27:47 GMT"
   }
 }

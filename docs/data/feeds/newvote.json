@@ -1,5 +1,9 @@
 {
   "feed": "https://newvote.org/blog/rss.xml",
   "latest": "2019-11-11",
-  "items": []
+  "span_days": 115,
+  "items": [],
+  "fetch": {
+    "etag": "W/\"9ed4abbc394a19d532c2a73cae109981\""
+  }
 }

@@ -1,5 +1,10 @@
 {
   "feed": "https://reclaim.org.au/feed",
   "latest": "2026-02-09",
-  "items": []
+  "span_days": 562,
+  "items": [],
+  "fetch": {
+    "etag": "\"ffd823c24f1e89060c9f695a87ad446f\"",
+    "last_modified": "Fri, 15 May 2026 01:52:27 GMT"
+  }
 }

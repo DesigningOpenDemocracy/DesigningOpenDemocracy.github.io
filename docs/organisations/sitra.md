@@ -57,11 +57,10 @@ activity:
     url: https://www.sitra.fi/en/
     checked: 2026-09-19
   rss:
-    date: 2026-12-17
-    note: 'Latest post: Sitra nimitti kolme johtajaa: Olli Kärkkäinen ja Nora Elers
-      siirtyvät Sitraan, K'
-    url: https://www.sitra.fi/blog/2026/12/17/sitra-nimitti-kolme-johtajaa-olli-karkkainen-ja-nora-elers-siirtyvat-sitraan-kalle-nieminen-strategiajohtajaksi/
-    checked: 2026-12-18
+    date: 2026-12-23
+    note: 'Latest post: Mitä pitää silmällä vuonna 2027?'
+    url: https://www.sitra.fi/blog/2026/12/23/mita-pitaa-silmalla-vuonna-2027/
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 

@@ -1,5 +1,9 @@
 {
   "feed": "https://www.democracy-international.org/rss.xml",
   "latest": null,
-  "items": []
+  "items": [],
+  "fetch": {
+    "etag": "\"1798130637-gzip\"",
+    "last_modified": "Thu, 24 Dec 2026 16:43:57 GMT"
+  }
 }

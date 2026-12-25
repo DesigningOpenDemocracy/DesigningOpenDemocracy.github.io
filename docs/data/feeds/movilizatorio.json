@@ -1,8 +1,21 @@
 {
   "feed": "https://www.movilizatorio.org/feed",
-  "latest": "2026-09-30",
-  "span_days": 365,
+  "latest": "2026-12-21",
+  "span_days": 376,
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "Informe de gestión 2025",
+      "url": "https://www.movilizatorio.org/informe-2025/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "title": "COP31: dejar de fingir",
+      "url": "https://www.movilizatorio.org/cop31-dejar-de-fingir/"
+    },
     {
       "date": "2026-09-30",
       "title": "Un mensaje desde el corazón del mundo sobre la inteligencia artificial",
@@ -15,7 +28,7 @@
     }
   ],
   "fetch": {
-    "etag": "\"77c41f45667be91e286ff0ecb0addbe8-gzip\"",
-    "last_modified": "Thu, 19 Nov 2026 16:22:38 GMT"
+    "etag": "\"e30f5c1f294ccb3f775c09f24b522634-gzip\"",
+    "last_modified": "Thu, 24 Dec 2026 00:39:05 GMT"
   }
 }

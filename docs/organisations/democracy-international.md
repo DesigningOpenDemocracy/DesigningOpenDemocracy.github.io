@@ -133,15 +133,15 @@ activity:
     url: https://www.democracy-international.org
     checked: 2026-09-28
   rss:
-    checked: 2026-09-25
-    date: 2026-09-25
+    date: 2026-12-25
     note: RSS feed active
     url: https://www.democracy-international.org/rss.xml
+    checked: 2026-12-25
   scrape:
-    date: 2026-12-02
+    date: 2026-12-18
     note: Latest news page scraped
     url: https://www.democracy-international.org/news
-    checked: 2026-12-18
+    checked: 2026-12-25
 last_checked: '2026-09-28'
 ---
 

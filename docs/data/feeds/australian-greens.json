@@ -1,8 +1,59 @@
 {
   "feed": "https://greens.org.au/rss.xml",
-  "latest": "2026-11-26",
-  "span_days": 3143,
+  "latest": "2026-12-25",
+  "span_days": 3172,
   "items": [
+    {
+      "date": "2026-12-25",
+      "title": "Voting Rights Town Hall – Who Gets a Say in Canberra?",
+      "url": "https://greens.org.au/node/3046389",
+      "signals": [
+        "legal or legislative"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Sturt Election Campaign Committee Meeting (StECC)",
+      "url": "https://greens.org.au/node/3046388"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Fancy Fundraiser",
+      "url": "https://greens.org.au/node/3046387",
+      "routine": [
+        "fundraising"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Intro To The Greens",
+      "url": "https://greens.org.au/node/3046383"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Greens Phonebank & Pub Trivia",
+      "url": "https://greens.org.au/node/3046377"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Thank You Supporters Party, Ballaarat and District Greens",
+      "url": "https://greens.org.au/node/3046371"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Sturt Election Campaign Committee Meeting (StECC)",
+      "url": "https://greens.org.au/node/3046376"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Sturt Election Campaign Committee Meeting (StECC)",
+      "url": "https://greens.org.au/node/3046375"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Local Government Election Doorknock - Glenunga",
+      "url": "https://greens.org.au/node/3046373"
+    },
     {
       "date": "2026-11-26",
       "title": "top end branch meeting - december",
@@ -158,7 +209,7 @@
     }
   ],
   "fetch": {
-    "etag": "\"1795779927\"",
-    "last_modified": "Fri, 27 Nov 2026 11:45:27 GMT"
+    "etag": "\"1798191944\"",
+    "last_modified": "Fri, 25 Dec 2026 09:45:44 GMT"
   }
 }

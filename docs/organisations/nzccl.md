@@ -62,7 +62,7 @@ activity:
     date: 2026-11-26
     note: 'Latest post: Meeting dates for 2027'
     url: https://nzccl.org.nz/meeting-dates-for-2027/
-    checked: 2026-11-27
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 

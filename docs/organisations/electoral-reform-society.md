@@ -78,16 +78,16 @@ activity:
     note: Site loads fine (electoral-reform.org.uk, 200), confirmed active
     url: https://www.electoral-reform.org.uk
   rss:
-    date: 2026-12-17
-    note: 'Latest post: Prime Minister calls time on the House of Lords with plan
-      for an elected Senate'
-    url: https://electoral-reform.org.uk/prime-minister-rightly-calls-time-on-the-house-of-lords-with-plan-for-an-elected-senate/
-    checked: 2026-12-18
+    date: 2026-12-24
+    note: 'Latest post: How we made the case for democratic reform in the media in
+      2026'
+    url: https://electoral-reform.org.uk/how-we-made-the-case-for-democratic-reform-in-the-media-in-2026/
+    checked: 2026-12-25
   scrape:
-    date: 2026-12-17
+    date: 2026-12-24
     note: Latest news page scraped
     url: https://www.electoral-reform.org.uk/latest-news-and-research/blog/
-    checked: 2026-12-18
+    checked: 2026-12-25
 last_checked: '2026-09-21'
 ---
 

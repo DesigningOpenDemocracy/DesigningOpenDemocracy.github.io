@@ -84,7 +84,7 @@ activity:
     url: https://www.prsa.org.au
     checked: 2026-09-15
   rss:
-    checked: 2026-09-25
+    checked: 2026-12-25
     date: 2020-07-09
     note: 'Latest post: Orders in Council gazetted for single-councillor wards have
       taken effect'

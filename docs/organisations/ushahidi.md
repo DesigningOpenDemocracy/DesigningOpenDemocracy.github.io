@@ -56,7 +56,7 @@ activity:
     date: 2025-10-25
     note: Latest news page scraped
     url: https://www.ushahidi.com/about/blog
-    checked: 2026-12-18
+    checked: 2026-12-25
   sitemap:
     note: Sitemap found, no lastmod
     checked: 2026-12-18

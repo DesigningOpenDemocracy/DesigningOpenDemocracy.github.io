@@ -66,11 +66,11 @@ activity:
     url: https://nota.ca
     checked: 2026-09-15
   rss:
-    checked: 2026-09-25
-    date: 2025-01-28
-    note: 'Latest post: None of the Above Party Calls for Referendum on Trump Tariffs,
-      Strategic Voting '
-    url: https://nota.ca/none-of-the-above-party-calls-for-referendum-on-trump-tariffs/
+    date: 2026-12-18
+    note: 'Latest post: Mississauga just rescinded its boulevard election sign ban
+      after spending $150K '
+    url: https://nota.ca/mississauga-just-rescinded-its-boulevard-election-sign-ban-after-spending-150k-enforcing-it/
+    checked: 2026-12-25
 last_checked: '2026-09-15'
 ---
 

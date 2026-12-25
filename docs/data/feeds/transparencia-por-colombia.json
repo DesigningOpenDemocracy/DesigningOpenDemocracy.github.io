@@ -1,8 +1,36 @@
 {
   "feed": "https://transparenciacolombia.org.co/feed",
-  "latest": "2026-11-25",
-  "span_days": 98,
+  "latest": "2026-12-09",
+  "span_days": 33,
   "items": [
+    {
+      "date": "2026-12-09",
+      "title": "Transparencia  Reconstruye Cuarto informe  de seguimiento.",
+      "url": "https://transparenciacolombia.org.co/transparencia-reconstruye-cuarto-informe-de-seguimiento/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Recomendaciones en materia de transparencia y lucha contra la corrupción para la construcción del Pnd 2026-2030",
+      "url": "https://transparenciacolombia.org.co/recomendaciones-de-transparencia-y-lucha-contra-la-corrupcion-construccion-pnd-2026-2030/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Seis empresas, un mismo reto: fortalecer la integridad en conjunto",
+      "url": "https://transparenciacolombia.org.co/seis-empresas-un-reto-fortalecer-la-integridad-en-conjunto/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Kit de integridad prácticas para la gestión de conflictos de interés",
+      "url": "https://transparenciacolombia.org.co/kit-integridad-practicas-para-gestion-conflictos-de-interes/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "¿Cómo avanza la investigación judicial de la corrupción 2026?",
+      "url": "https://transparenciacolombia.org.co/como-avanza-la-investigacion-judicial-de-la-corrupcion-2026/"
+    },
     {
       "date": "2026-11-25",
       "title": "Balance del financiamiento de las campañas al Congreso de la República 2026",
@@ -20,6 +48,14 @@
       "date": "2026-11-20",
       "title": "Caso de estudio El multimillonario show de Castaño y sus «marionetas»",
       "url": "https://transparenciacolombia.org.co/caso-de-estudio-castano-y-sus-marionetas/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Transparencia  Reconstruye Tercer informe  de seguimiento",
+      "url": "https://transparenciacolombia.org.co/transparencia-reconstruye-tercer-informe-de-seguimiento/",
+      "signals": [
+        "publication"
+      ]
     },
     {
       "date": "2026-11-06",
@@ -101,7 +137,7 @@
     }
   ],
   "fetch": {
-    "etag": "\"b6b56a4d2f5fecb1941b00589ca966b1\"",
-    "last_modified": "Thu, 26 Nov 2026 18:23:35 GMT"
+    "etag": "\"5eaff0f93545c9c13571a8b6bea28685\"",
+    "last_modified": "Mon, 21 Dec 2026 15:27:22 GMT"
   }
 }

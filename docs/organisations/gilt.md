@@ -65,10 +65,10 @@ activity:
     url: https://www.gilt.at
     checked: 2026-09-28
   rss:
-    date: 2026-09-25
+    date: 2026-12-25
     note: RSS feed active
     url: https://www.gilt.at/feed
-    checked: 2026-09-25
+    checked: 2026-12-25
 last_checked: '2026-09-28'
 ---
 

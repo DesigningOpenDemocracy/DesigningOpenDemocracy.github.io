@@ -63,7 +63,7 @@ activity:
       2025 Candidates section current; contact info unchanged.
     url: https://www.communityindependentsproject.org
   rss:
-    checked: 2026-09-25
+    checked: 2026-12-25
     date: 2022-09-04
     note: 'Latest post: The second national Community Independents Convention, August
       2022'

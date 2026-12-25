@@ -71,7 +71,7 @@ activity:
     url: https://ethelo.com
     checked: 2026-09-28
   rss:
-    checked: 2026-09-25
+    checked: 2026-12-25
     date: 2026-03-30
     note: 'Latest post: Engaged California Program'
     url: https://ethelo.com/case-study/engaged-california-program/

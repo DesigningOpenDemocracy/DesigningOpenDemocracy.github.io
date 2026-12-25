@@ -65,12 +65,12 @@ activity:
     url: https://citizenos.com
     checked: 2026-09-26
   rss:
-    date: 2026-09-25
+    date: 2026-12-25
     note: RSS feed active
     url: https://citizenos.com/feed
-    checked: 2026-09-25
+    checked: 2026-12-25
   scrape:
-    checked: 2026-12-18
+    checked: 2026-12-25
     date: 2023-06-19
     note: Latest news page scraped
     url: https://citizenos.com/news/

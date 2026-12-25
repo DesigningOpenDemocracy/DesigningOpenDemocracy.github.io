@@ -60,11 +60,11 @@ activity:
     url: https://ok.org.br
     checked: 2026-09-19
   rss:
-    date: 2026-11-12
-    note: 'Latest post: Confira os vencedores do 8º Prêmio Cláudio Weber Abramo de
-      Jornalismo de Dados'
-    url: https://ok.org.br/noticia/confira-os-vencedores-do-8o-premio-claudio-weber-abramo-de-jornalismo-de-dados/
-    checked: 2026-11-27
+    date: 2026-12-04
+    note: 'Latest post: OKBR lança metodologia do ODI Estados, elaborada em parceria
+      com pesquisadores d'
+    url: https://ok.org.br/noticia/okbr-lanca-metodologia-do-odi-estados-elaborada-em-parceria-com-pesquisadores-da-fgv-cidades-e-unifesp/
+    checked: 2026-12-25
 last_checked: '2026-09-19'
 ---
 
