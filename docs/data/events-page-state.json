@@ -9,13 +9,7 @@
     "checked": "2026-12-28"
   },
   "democracyco": {
-    "checked": "2026-12-16",
-    "failing": {
-      "count": 1,
-      "error": "NETWORK_ERROR",
-      "last": "2026-12-22",
-      "since": "2026-12-22"
-    }
+    "checked": "2026-12-29"
   },
   "designing-open-democracy": {
     "checked": "2026-12-28"
