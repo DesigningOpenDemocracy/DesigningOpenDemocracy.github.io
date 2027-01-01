@@ -75,7 +75,7 @@ activity:
     date: 2026-11-04
     note: Latest news page scraped
     url: https://www.hkdc.us/news
-    checked: 2026-12-25
+    checked: 2027-01-01
   sitemap:
     date: 2026-12-01
     note: Page last modified (from sitemap)

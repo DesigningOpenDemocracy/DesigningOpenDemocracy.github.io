@@ -58,10 +58,10 @@ activity:
     url: https://www.lamestream.com.au/
     checked: 2026-09-16
   rss:
-    date: 2026-12-23
-    note: 'Latest post: What We Learned in 2026'
-    url: https://www.lamestream.com.au/what-we-learned-in-2026/
-    checked: 2026-12-25
+    date: 2026-12-30
+    note: 'Latest post: The Biggest Pop Culture Moments of 2026'
+    url: https://www.lamestream.com.au/the-biggest-pop-culture-moments-of-2026/
+    checked: 2027-01-01
   sitemap:
     date: 2026-11-27
     note: Page last modified (from sitemap)

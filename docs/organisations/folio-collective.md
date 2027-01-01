@@ -102,6 +102,11 @@ activity:
       Sept 24 virtual event confirmed live with registration open
     url: https://www.folio.org.au
     checked: 2026-09-19
+  rss:
+    date: 2027-01-01
+    note: RSS feed active
+    url: https://www.folio.org.au/events/RSS
+    checked: 2027-01-01
 last_checked: '2026-09-19'
 ---
 

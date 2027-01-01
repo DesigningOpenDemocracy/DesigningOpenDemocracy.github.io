@@ -62,7 +62,7 @@ activity:
     note: 'Latest post: Sustainable House Day 2026: Open homes across Australia |
       Bank Australia'
     url: https://www.bankaust.com.au/blog/step-inside-were-supporting-sustainable-house-day-2026
-    checked: 2026-12-25
+    checked: 2027-01-01
 last_checked: '2026-09-26'
 ---
 

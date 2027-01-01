@@ -56,10 +56,10 @@ activity:
     url: https://kongra-star.org/eng/
     checked: 2026-09-21
   rss:
-    date: 2026-12-25
-    note: 'Latest post: Rojnamevan: Zimanê nefretê dengê jinên rojnamevan dike hedef'
-    url: https://kongra-star.org/?p=35676
-    checked: 2026-12-25
+    date: 2026-12-31
+    note: 'Latest post: Ji Kongra Star peyama pîrozbahiya sala nû'
+    url: https://kongra-star.org/?p=35745
+    checked: 2027-01-01
 last_checked: '2026-09-21'
 ---
 

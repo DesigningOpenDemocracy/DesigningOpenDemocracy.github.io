@@ -57,10 +57,11 @@ activity:
       network active
     url: https://flacso.org/pa%C3%ADs/cuba
   rss:
-    date: 2026-11-19
-    note: 'Latest post: FLACSO celebra su Comité Directivo en Quito'
-    url: https://www.flacso.org/2026/11/19/flacso-celebra-su-comite-directivo-en-quito-2026/
-    checked: 2026-12-04
+    date: 2026-12-11
+    note: 'Latest post: Ceremonia de Entrega Doctorado Honoris Causa a la Dra. Teresa
+      Valdés'
+    url: https://www.flacso.org/2026/12/11/ceremonia-de-entrega-doctorado-honoris-causa-a-la-dra-teresa-valdes/
+    checked: 2027-01-01
   sitemap:
     checked: 2026-09-25
     note: Sitemap found, no lastmod

@@ -62,10 +62,11 @@ activity:
     url: https://www.espaciopublico.cl
     checked: 2026-09-17
   rss:
-    date: 2026-11-26
-    note: 'Latest post: ¿Tiene futuro la socialdemocracia?'
-    url: https://espaciopublico.cl/tiene-futuro-la-socialdemocracia/
-    checked: 2026-12-04
+    date: 2026-12-30
+    note: 'Latest post: Declaración pública de la Mesa Ampliada de la Sociedad Civil
+      (MASC) en EITI Chil'
+    url: https://espaciopublico.cl/declaracion-publica-de-la-mesa-ampliada-de-la-sociedad-civil-masc-en-eiti-chile/
+    checked: 2027-01-01
 last_checked: '2026-09-17'
 ---
 

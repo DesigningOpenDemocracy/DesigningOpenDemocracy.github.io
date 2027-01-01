@@ -58,10 +58,10 @@ activity:
     url: https://www.peoplepower21.org
     checked: 2026-09-19
   rss:
-    date: 2026-12-24
-    note: 'Latest post: 2026 참여연대 활동 성과를 소개합니다✨'
-    url: https://peoplepower21.org/%5B%EB%A9%94%EC%9D%B8%ED%8E%B8%EC%A7%91%5D-Main%2A%2ADisplay/%5BMD%5D-section3/2029172
-    checked: 2026-12-25
+    date: 2026-12-31
+    note: 'Latest post: [공동성명] 안창호 국가인권위원회 위원장을 청와대 주최 신년인사회에 초청하는 이재명 정부를 규탄한다!'
+    url: https://peoplepower21.org/solidarity/2058477
+    checked: 2027-01-01
 last_checked: '2026-09-19'
 ---
 

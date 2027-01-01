@@ -1,8 +1,37 @@
 {
   "feed": "https://represent.us/feed",
-  "latest": "2026-12-01",
-  "span_days": 56,
+  "latest": "2026-12-18",
+  "span_days": 38,
   "items": [
+    {
+      "date": "2026-12-18",
+      "title": "NPR: Will Congress finally tackle government corruption?",
+      "url": "https://represent.us/news/npr-will-congress-finally-tackle-government-corruption/",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Who Is Howard Lutnick, and Why Are People Asking about His Kids’ Business Deals?",
+      "url": "https://represent.us/news/who-is-howard-lutnick-and-why-are-people-asking-about-his-kids-business-deals/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Congress Continues to Push Sham Stock Trading Ban",
+      "url": "https://represent.us/news/congress-continues-to-push-sham-stock-trading-ban/",
+      "signals": [
+        "flagship event"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Congress Should Pass a Real Ban on Congressional Stock Trading",
+      "url": "https://represent.us/news/congress-should-pass-a-real-ban-on-congressional-stock-trading/",
+      "signals": [
+        "flagship event"
+      ]
+    },
     {
       "date": "2026-12-01",
       "title": "Taxpayer Money Shouldn’t Profit the President’s Family",
@@ -134,7 +163,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"c79a78301a7c367e26a2f6356674c254\"",
-    "last_modified": "Thu, 03 Dec 2026 20:15:39 GMT"
+    "etag": "W/\"64fa05736eb0b13f2ada79b4fa9655c1\"",
+    "last_modified": "Thu, 24 Dec 2026 02:30:24 GMT"
   }
 }

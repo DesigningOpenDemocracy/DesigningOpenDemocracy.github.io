@@ -1,5 +1,15 @@
 {
   "feed": "https://www.yourparty.uk/feed",
-  "latest": null,
-  "items": []
+  "latest": "2026-11-19",
+  "items": [
+    {
+      "date": "2026-11-19",
+      "title": "Protected: Your Party Holds Anti-Racism Event in Birmingham",
+      "url": "https://www.yourparty.uk/your-party-holds-anti-racism-summit-in-birmingham/"
+    }
+  ],
+  "fetch": {
+    "etag": "\"2183cb557336ac55ff352847ba4eebcd-gzip\"",
+    "last_modified": "Wed, 23 Dec 2026 17:36:48 GMT"
+  }
 }

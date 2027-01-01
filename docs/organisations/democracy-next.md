@@ -66,7 +66,7 @@ activity:
     date: 2026-12-06
     note: Latest news page scraped
     url: https://www.demnext.org/news
-    checked: 2026-12-25
+    checked: 2027-01-01
   sitemap:
     date: 2026-12-18
     note: Page last modified (from sitemap)

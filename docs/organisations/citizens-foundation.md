@@ -71,6 +71,11 @@ activity:
     note: 'Latest post: The Power of Citizen Engagement: Why “Your Priorities” is
       the World’s Leading Pl'
     url: https://citizens.is/2023/10/01/the-power-of-citizen-engagement-why-your-priorities-is-the-worlds-leading-platform/
+  sitemap:
+    date: 2026-06-13
+    note: Page last modified (from sitemap)
+    url: https://citizens.is/sitemap.xml
+    checked: 2027-01-01
 last_checked: '2026-09-21'
 ---
 

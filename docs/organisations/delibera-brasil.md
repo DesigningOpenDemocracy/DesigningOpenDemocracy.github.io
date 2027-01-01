@@ -66,10 +66,10 @@ activity:
     url: https://deliberabrasil.org
     checked: 2026-09-17
   rss:
-    date: 2026-10-02
+    date: 2027-01-01
     note: RSS feed active
     url: https://deliberabrasil.org/feed
-    checked: 2026-10-02
+    checked: 2027-01-01
 last_checked: '2026-09-17'
 ---
 

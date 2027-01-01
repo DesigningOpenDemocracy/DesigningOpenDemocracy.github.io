@@ -1,8 +1,13 @@
 {
   "feed": "https://grattan.edu.au/feed",
-  "latest": "2026-11-22",
-  "span_days": 1656,
+  "latest": "2026-12-06",
+  "span_days": 1617,
   "items": [
+    {
+      "date": "2026-12-06",
+      "title": "Shake up the NDIS to better support disabled Australians",
+      "url": "https://grattan.edu.au/shake-up-the-ndis-to-better-support-disabled-australians-2/"
+    },
     {
       "date": "2026-11-22",
       "title": "Act now to protect Australians from future fuel shocks",
@@ -38,7 +43,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"60a1a5c3ad6c2b9875f63c895523d4c5\"",
-    "last_modified": "Wed, 02 Dec 2026 23:52:13 GMT"
+    "etag": "W/\"70a12753d099892ec5ecbd14e3e420af\"",
+    "last_modified": "Mon, 21 Dec 2026 22:49:44 GMT"
   }
 }

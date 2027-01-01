@@ -63,7 +63,7 @@ activity:
     date: 2026-12-17
     note: Latest news page scraped
     url: https://liqd.net/en/blog/
-    checked: 2026-12-25
+    checked: 2027-01-01
   sitemap:
     date: 2026-12-19
     note: Page last modified (from sitemap)

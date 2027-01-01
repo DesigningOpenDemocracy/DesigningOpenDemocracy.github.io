@@ -1,8 +1,18 @@
 {
   "feed": "https://flacso.org/feed",
-  "latest": "2026-11-19",
-  "span_days": 64,
+  "latest": "2026-12-11",
+  "span_days": 50,
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "Ceremonia de Entrega Doctorado Honoris Causa a la Dra. Teresa Valdés",
+      "url": "https://www.flacso.org/2026/12/11/ceremonia-de-entrega-doctorado-honoris-causa-a-la-dra-teresa-valdes/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Carmen en Santiago centro: la democracia a dos velocidades – Opinión",
+      "url": "https://www.flacso.org/2026/12/07/la-democracia-a-dos-velocidades/"
+    },
     {
       "date": "2026-11-19",
       "title": "FLACSO celebra su Comité Directivo en Quito",
@@ -122,6 +132,6 @@
     }
   ],
   "fetch": {
-    "last_modified": "Thu, 19 Nov 2026 21:52:06 GMT"
+    "last_modified": "Fri, 18 Dec 2026 02:38:09 GMT"
   }
 }

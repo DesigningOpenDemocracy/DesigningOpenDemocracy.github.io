@@ -60,7 +60,7 @@ activity:
     date: 2026-12-23
     note: 'Latest post: Mitä pitää silmällä vuonna 2027?'
     url: https://www.sitra.fi/blog/2026/12/23/mita-pitaa-silmalla-vuonna-2027/
-    checked: 2026-12-25
+    checked: 2027-01-01
 last_checked: '2026-09-19'
 ---
 

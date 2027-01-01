@@ -1,8 +1,23 @@
 {
   "feed": "https://chinademocrats.org/?feed=rss2",
-  "latest": "2026-12-19",
-  "span_days": 21,
+  "latest": "2026-12-28",
+  "span_days": 24,
   "items": [
+    {
+      "date": "2026-12-28",
+      "title": "《中国民主季刊》文章的一点澄清",
+      "url": "https://chinademocrats.org/?p=8304"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "赢下选举之后：民主重建的四条教训",
+      "url": "https://chinademocrats.org/?p=8275"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "卡拉-穆尔扎：没有自由，就没有和平",
+      "url": "https://chinademocrats.org/?p=8278"
+    },
     {
       "date": "2026-12-19",
       "title": "全球474名记者身陷囹圄，中国仍是最大“记者监狱”：无国界记者2026年度报告",
@@ -240,25 +255,10 @@
       "date": "2026-10-05",
       "title": "世界正滑向“黑帮天堂”，怀旧越来越不现实",
       "url": "https://chinademocrats.org/?p=7334"
-    },
-    {
-      "date": "2026-10-04",
-      "title": "福山重读《历史的终结》：被误读的不是胜利，而是“最后的人”",
-      "url": "https://chinademocrats.org/?p=7317"
-    },
-    {
-      "date": "2026-10-03",
-      "title": "美国的竞争性威权主义 — 《民主季刊》",
-      "url": "https://chinademocrats.org/?p=7308"
-    },
-    {
-      "date": "2026-10-02",
-      "title": "金发女郎谬误：韩国核武角色未定边界",
-      "url": "https://chinademocrats.org/?p=7275"
     }
   ],
   "fetch": {
-    "etag": "\"37a39bf0ae50559073b0f3d2ca975e06\"",
-    "last_modified": "Thu, 24 Dec 2026 22:43:25 GMT"
+    "etag": "\"a6707c5a9de40531907a2b32463c7654\"",
+    "last_modified": "Thu, 31 Dec 2026 21:34:11 GMT"
   }
 }

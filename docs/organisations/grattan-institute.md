@@ -74,10 +74,10 @@ activity:
     url: https://grattan.edu.au
     checked: 2026-09-19
   rss:
-    date: 2026-11-22
-    note: 'Latest post: Act now to protect Australians from future fuel shocks'
-    url: https://grattan.edu.au/act-now-to-protect-australians-from-future-fuel-shocks/
-    checked: 2026-12-04
+    date: 2026-12-06
+    note: 'Latest post: Shake up the NDIS to better support disabled Australians'
+    url: https://grattan.edu.au/shake-up-the-ndis-to-better-support-disabled-australians-2/
+    checked: 2027-01-01
 last_checked: '2026-09-19'
 ---
 

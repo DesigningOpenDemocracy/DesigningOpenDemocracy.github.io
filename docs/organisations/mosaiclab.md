@@ -119,10 +119,10 @@ activity:
     url: https://mosaiclab.com.au
     checked: 2026-09-15
   sitemap:
-    date: 2026-11-30
+    date: 2026-12-18
     note: Page last modified (from sitemap)
     url: https://mosaiclab.com.au/sitemap.xml
-    checked: 2026-12-04
+    checked: 2027-01-01
 last_checked: '2026-09-15'
 ---
 

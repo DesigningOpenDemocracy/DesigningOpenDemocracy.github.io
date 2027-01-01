@@ -54,11 +54,10 @@ activity:
     url: https://fundacionsolon.org
     checked: 2026-09-28
   rss:
-    date: 2026-11-27
-    note: 'Latest post: Territorios afectados por la minería rechazan el nuevo Código
-      Minero'
-    url: https://fundacionsolon.org/territorios-afectados-por-la-mineria-rechazan-el-nuevo-codigo-minero-y-denuncian-amenazas-en-sus-jurisdicciones/
-    checked: 2026-12-04
+    date: 2026-12-17
+    note: 'Latest post: La minería depredadora y la muerte del río Chaqueti'
+    url: https://fundacionsolon.org/la-mineria-depredadora-y-la-muerte-del-rio-chaqueti/
+    checked: 2027-01-01
 last_checked: '2026-09-28'
 ---
 

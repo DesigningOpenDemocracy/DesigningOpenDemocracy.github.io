@@ -1,8 +1,33 @@
 {
   "feed": "https://kongra-star.org/?feed=rss2",
-  "latest": "2026-12-25",
-  "span_days": 5,
+  "latest": "2026-12-31",
+  "span_days": 8,
   "items": [
+    {
+      "date": "2026-12-31",
+      "title": "Ji Kongra Star peyama pîrozbahiya sala nû",
+      "url": "https://kongra-star.org/?p=35745"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Kongra Star: Em li kêleka gelê Kubayê ne",
+      "url": "https://kongra-star.org/?p=35741"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Dema ku jin tê kuştin, civak bêdeng dimîne",
+      "url": "https://kongra-star.org/?p=35738"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Ji Kongra Star ji bo malbata Yadê Direxşan peyama sersaxiyê",
+      "url": "https://kongra-star.org/?p=35707"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Bi diruşmeya “Kenê we hêviya me ye, pêşeroja me bi we geş dibe” şahiyek hat li darxistin",
+      "url": "https://kongra-star.org/?p=35717"
+    },
     {
       "date": "2026-12-25",
       "title": "Rojnamevan: Zimanê nefretê dengê jinên rojnamevan dike hedef",
@@ -12,6 +37,11 @@
       "date": "2026-12-25",
       "title": "Kongra Star bi Boneya cejna Noelê gelên Asûrî,Suryanî,Keldanî û Ermenî pîroz kir",
       "url": "https://kongra-star.org/?p=35671"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Di çalakiya Pêngava Zagrosane de banga parastina jîngehê hate kirin",
+      "url": "https://kongra-star.org/?p=35681"
     },
     {
       "date": "2026-12-23",
@@ -222,40 +252,10 @@
       "date": "2026-11-17",
       "title": "Kongra Star a bajarê Dêrikê: ji bo mafê zimanê xwe dengê xwe bilind bikin ne sûc e!",
       "url": "https://kongra-star.org/?p=34687"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Kongra Star a bajarê Dirbêsiyê giringiya têkoşîna li dij tundiyê kir mijara civînê",
-      "url": "https://kongra-star.org/?p=34693"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Munteha Mahmûd: Jina zana û birêxistinkirî dikare xwe ji her cure tudiyê rizgar bike",
-      "url": "https://kongra-star.org/?p=34562"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Kongra Star: Tundiya li dijî jinan pirsgirêkeke mirovî û civakî ye,pêdivî bi têkoşîneke hevpar heye",
-      "url": "https://kongra-star.org/?p=34556"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "Remziye Mihemed: Yekîtiya jinan û misogerkirina mafên wan di destûra Sûriyê de bingeha têkoşîna li dijî tundiyê ye",
-      "url": "https://kongra-star.org/?p=34553"
-    },
-    {
-      "date": "2026-11-08",
-      "title": "Platforma Çalakiyên Hevbeş a Tevger û Rêxistina Jinan starta çalakiyên 25`ê Mijdarê ragihand",
-      "url": "https://kongra-star.org/?p=34550"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "​Konfransa Til Temirê tekezî li ser yekîtiya jınan di rûbirûbûna astengiyan kir",
-      "url": "https://kongra-star.org/?p=34516"
     }
   ],
   "fetch": {
-    "etag": "W/\"3380124f9dd3bae3e18b4df82edd3716\"",
-    "last_modified": "Fri, 25 Dec 2026 09:27:47 GMT"
+    "etag": "W/\"9922761f11cbb8761b43e0dc5e0a10c5\"",
+    "last_modified": "Thu, 31 Dec 2026 20:02:14 GMT"
   }
 }

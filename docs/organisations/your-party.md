@@ -65,10 +65,10 @@ activity:
     note: 'Latest tweet: police accountability post'
     url: https://x.com/thisisyourparty
   rss:
-    date: 2026-09-27
-    note: RSS feed active
-    url: https://www.yourparty.uk/feed
-    checked: 2026-09-27
+    date: 2026-11-19
+    note: 'Latest post: Protected: Your Party Holds Anti-Racism Event in Birmingham'
+    url: https://www.yourparty.uk/your-party-holds-anti-racism-summit-in-birmingham/
+    checked: 2027-01-01
 last_checked: '2026-09-16'
 ---
 

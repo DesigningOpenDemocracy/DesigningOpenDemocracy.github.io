@@ -92,7 +92,7 @@ activity:
     date: 2026-12-07
     note: 'Latest post: Results of EFA 2026 Annual General Meeting'
     url: https://efa.org.au/results-of-efa-2026-annual-general-meeting/
-    checked: 2026-12-25
+    checked: 2027-01-01
 last_checked: '2026-09-19'
 ---
 

@@ -62,6 +62,11 @@ activity:
     date: 2026-05-24
     note: 'Latest post: We took part in a Facebook Q&A'
     url: https://www.democrats.org.au/posts/6v15DUfhxyWNVoSqBBFje4/we-took-part-in-a-facebook-q-a
+  sitemap:
+    date: 2026-11-26
+    note: Page last modified (from sitemap)
+    url: https://www.democrats.org.au/sitemap-index.xml
+    checked: 2027-01-01
 last_checked: '2026-09-26'
 ---
 

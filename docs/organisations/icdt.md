@@ -72,10 +72,10 @@ activity:
     url: https://chinademocrats.org/en
     checked: 2026-09-28
   rss:
-    date: 2026-12-19
-    note: 'Latest post: 全球474名记者身陷囹圄，中国仍是最大“记者监狱”：无国界记者2026年度报告'
-    url: https://chinademocrats.org/?p=8227
-    checked: 2026-12-25
+    date: 2026-12-28
+    note: 'Latest post: 《中国民主季刊》文章的一点澄清'
+    url: https://chinademocrats.org/?p=8304
+    checked: 2027-01-01
 last_checked: '2026-09-28'
 ---
 

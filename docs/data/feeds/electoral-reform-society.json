@@ -1,8 +1,26 @@
 {
   "feed": "https://www.electoral-reform.org.uk/feed/",
-  "latest": "2026-12-24",
-  "span_days": 15,
+  "latest": "2026-12-30",
+  "span_days": 17,
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "A watershed year for Welsh democracy: Our work in Wales in 2026",
+      "url": "https://electoral-reform.org.uk/a-watershed-year-for-welsh-democracy-our-work-in-wales-in-2026/"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "What our research revealed about multi-party Britain in 2026",
+      "url": "https://electoral-reform.org.uk/what-our-research-revealed-about-multi-party-britain-in-2026/"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Five parties over 15%: The end of two-party politics is decades in the making",
+      "url": "https://electoral-reform.org.uk/five-parties-over-15-the-end-of-two-party-politics-is-decades-in-the-making/",
+      "signals": [
+        "publication"
+      ]
+    },
     {
       "date": "2026-12-24",
       "title": "How we made the case for democratic reform in the media in 2026",
@@ -212,7 +230,7 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"3bf596f3da5cc2c46da8358ac5a61beb\"",
-    "last_modified": "Thu, 24 Dec 2026 12:46:00 GMT"
+    "etag": "W/\"b5eea345d00653958ed25c0b8d618b71\"",
+    "last_modified": "Wed, 30 Dec 2026 12:54:00 GMT"
   }
 }

@@ -64,7 +64,7 @@ activity:
     date: 2026-12-09
     note: 'Latest post: Transparencia  Reconstruye Cuarto informe  de seguimiento.'
     url: https://transparenciacolombia.org.co/transparencia-reconstruye-cuarto-informe-de-seguimiento/
-    checked: 2026-12-25
+    checked: 2027-01-01
 last_checked: '2026-09-19'
 ---
 

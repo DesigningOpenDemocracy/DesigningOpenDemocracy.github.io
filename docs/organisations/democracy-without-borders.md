@@ -65,10 +65,10 @@ activity:
     url: https://www.democracywithoutborders.org
     checked: 2026-09-19
   rss:
-    date: 2026-09-25
-    note: RSS feed active
-    url: https://www.democracywithoutborders.org/feed
-    checked: 2026-09-25
+    date: 2026-12-14
+    note: 'Latest post: New campaign pushes for a global citizens’ assembly on AI'
+    url: https://www.democracywithoutborders.org/46406/new-campaign-pushes-for-a-global-citizens-assembly-on-ai/
+    checked: 2027-01-01
 last_checked: '2026-09-19'
 ---
 

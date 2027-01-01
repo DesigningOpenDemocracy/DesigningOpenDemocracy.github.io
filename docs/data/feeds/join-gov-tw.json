@@ -1,0 +1,9 @@
+{
+  "feed": "https://join.gov.tw/?feed=rss2",
+  "failing": {
+    "error": "UNPARSEABLE",
+    "since": "2027-01-01",
+    "count": 1,
+    "last": "2027-01-01"
+  }
+}

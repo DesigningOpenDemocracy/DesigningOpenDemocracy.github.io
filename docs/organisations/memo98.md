@@ -59,7 +59,7 @@ activity:
     date: 2026-09-05
     note: Latest news page scraped
     url: https://memo98.sk/articles/blog
-    checked: 2026-12-25
+    checked: 2027-01-01
   sitemap:
     date: 2026-12-24
     note: Page last modified (from sitemap)

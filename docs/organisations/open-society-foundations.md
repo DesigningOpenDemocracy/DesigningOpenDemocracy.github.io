@@ -65,7 +65,7 @@ activity:
     date: 2026-12-21
     note: Latest news page scraped
     url: https://www.opensocietyfoundations.org/newsroom
-    checked: 2026-12-25
+    checked: 2027-01-01
 last_checked: '2026-09-20'
 ---
 

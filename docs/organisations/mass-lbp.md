@@ -61,7 +61,7 @@ activity:
     date: 2026-12-15
     note: Page last modified (from sitemap)
     url: https://www.masslbp.com/sitemap.xml
-    checked: 2026-12-25
+    checked: 2027-01-01
 last_checked: '2026-09-20'
 ---
 

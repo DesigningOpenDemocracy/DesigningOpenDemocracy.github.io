@@ -56,10 +56,10 @@ activity:
     url: https://www.ettemedia.com/
     checked: 2026-09-16
   rss:
-    date: 2026-12-22
-    note: 'Latest post: The Booklette: all the books we recommended in 2026'
-    url: https://www.ettemedia.com/best-books-2026/
-    checked: 2026-12-25
+    date: 2026-12-28
+    note: 'Latest post: How to resist the innocuous ways AI is being forced on you'
+    url: https://www.ettemedia.com/how-to-resist-the-innocuous-ways-ai-is-being-forced-on-you/
+    checked: 2027-01-01
 last_checked: '2026-09-16'
 contributors:
 - BrianKhuu

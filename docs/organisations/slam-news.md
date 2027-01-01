@@ -36,7 +36,7 @@ activity:
     date: 2026-12-19
     note: 'Latest post: Is Minns’ Labor In Trouble?'
     url: https://slamnews.com.au/2026/12/19/is-minns-labor-in-trouble/
-    checked: 2026-12-25
+    checked: 2027-01-01
 last_checked: '2026-12-22'
 ---
 

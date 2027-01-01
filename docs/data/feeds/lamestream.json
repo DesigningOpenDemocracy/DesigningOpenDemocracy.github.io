@@ -1,8 +1,13 @@
 {
   "feed": "https://www.lamestream.com.au/rss",
-  "latest": "2026-12-23",
-  "span_days": 24,
+  "latest": "2026-12-30",
+  "span_days": 28,
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "The Biggest Pop Culture Moments of 2026",
+      "url": "https://www.lamestream.com.au/the-biggest-pop-culture-moments-of-2026/"
+    },
     {
       "date": "2026-12-23",
       "title": "What We Learned in 2026",
@@ -122,6 +127,6 @@
     }
   ],
   "fetch": {
-    "etag": "W/\"d4bb-qyGjhambEpGwXS3/FDYOSR+GgCo\""
+    "etag": "W/\"c980-vjS+BiL4IKpE57D4lKp4Jh2Gfzs\""
   }
 }

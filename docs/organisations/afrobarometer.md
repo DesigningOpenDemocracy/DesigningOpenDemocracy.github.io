@@ -66,7 +66,7 @@ activity:
     note: 'Latest post: Zambians prefer a two-term limit on presidential mandates,
       Afrobarometer survey '
     url: https://www.afrobarometer.org/articles/zambians-prefer-a-two-term-limit-on-presidential-mandates-afrobarometer-survey-shows/
-    checked: 2026-12-25
+    checked: 2027-01-01
 last_checked: '2026-09-19'
 ---
 

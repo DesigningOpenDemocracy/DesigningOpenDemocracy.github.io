@@ -62,7 +62,7 @@ activity:
     date: 2026-12-22
     note: 'Latest post: Election reform in the news, 2026'
     url: https://fairvote.org/election-reform-in-the-news-2026/
-    checked: 2026-12-25
+    checked: 2027-01-01
 last_checked: '2026-11-20'
 ---
 

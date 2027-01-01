@@ -1,0 +1,109 @@
+{
+  "feed": "https://www.democracywithoutborders.org/feed",
+  "latest": "2026-12-14",
+  "span_days": 48,
+  "items": [
+    {
+      "date": "2026-12-14",
+      "title": "New campaign pushes for a global citizens’ assembly on AI",
+      "url": "https://www.democracywithoutborders.org/46406/new-campaign-pushes-for-a-global-citizens-assembly-on-ai/",
+      "signals": [
+        "deliberative process",
+        "publication"
+      ],
+      "mentions": [
+        "Democracy International"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "What is plurilateralism and can it deliver for democracy?",
+      "url": "https://www.democracywithoutborders.org/46366/what-is-plurilateralism-and-can-it-deliver-for-democracy/",
+      "signals": [
+        "publication"
+      ],
+      "mentions": [
+        "International IDEA",
+        "Open Government Partnership"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Living the Earth together: in pursuit of the universal",
+      "url": "https://www.democracywithoutborders.org/46312/living-the-earth-together-in-pursuit-of-the-universal/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "African parliamentarians call for “continental strategy” on UN reform",
+      "url": "https://www.democracywithoutborders.org/46261/african-parliamentarians-call-for-continental-strategy-on-un-reform/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "title": "Berlin Freedom Week brings together defenders of democracy",
+      "url": "https://www.democracywithoutborders.org/46150/berlin-freedom-week-brings-together-defenders-of-democracy/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Proposed UN regulation of AI needs democratic input and oversight",
+      "url": "https://www.democracywithoutborders.org/46046/proposed-un-regulation-of-ai-needs-democratic-input-and-oversight/",
+      "signals": [
+        "deliberative process",
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "An International Constitutional Court: a dream that will come true",
+      "url": "https://www.democracywithoutborders.org/45940/an-international-constitutional-court-a-dream-that-will-come-true/",
+      "signals": [
+        "legal or legislative",
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "title": "Democracy and its international protection debated in Prague",
+      "url": "https://www.democracywithoutborders.org/45922/democracy-and-its-international-protection-debated-in-prague/",
+      "signals": [
+        "publication"
+      ],
+      "mentions": [
+        "International IDEA",
+        "Open Society Foundations"
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "title": "Freedom for political prisoners should be a global priority, appeal says",
+      "url": "https://www.democracywithoutborders.org/45892/freedom-for-political-prisoners-should-be-a-global-priority-appeal-says/",
+      "signals": [
+        "publication"
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "title": "Panel in Gaborone examines global citizen participation",
+      "url": "https://www.democracywithoutborders.org/45814/panel-in-gaborone-examines-global-citizen-participation/",
+      "signals": [
+        "flagship event",
+        "publication"
+      ],
+      "mentions": [
+        "Democracy International"
+      ]
+    }
+  ],
+  "fetch": {
+    "etag": "\"ca54a3a46e7c63e2cb01b3f39826b7e1-gzip\"",
+    "last_modified": "Tue, 22 Dec 2026 10:52:27 GMT"
+  }
+}

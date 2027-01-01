@@ -1,8 +1,13 @@
 {
   "feed": "https://www.ettemedia.com/feed",
-  "latest": "2026-12-22",
-  "span_days": 23,
+  "latest": "2026-12-28",
+  "span_days": 27,
   "items": [
+    {
+      "date": "2026-12-28",
+      "title": "How to resist the innocuous ways AI is being forced on you",
+      "url": "https://www.ettemedia.com/how-to-resist-the-innocuous-ways-ai-is-being-forced-on-you/"
+    },
     {
       "date": "2026-12-22",
       "title": "The Booklette: all the books we recommended in 2026",
@@ -305,14 +310,9 @@
       "date": "2026-10-16",
       "title": "Ettention Please: the stories you might have missed this week",
       "url": "https://www.ettemedia.com/ettention-please-the-stories-you-might-have-missed-this-week-17-october/"
-    },
-    {
-      "date": "2026-10-15",
-      "title": "Editors beware: your latest pitch might be coming from an AI agent",
-      "url": "https://www.ettemedia.com/editors-beware-your-latest-pitch-might-be-coming-from-an-ai-agent/"
     }
   ],
   "fetch": {
-    "etag": "W/\"116ae-CGm23ULgTZSk9H5RDjvfohLYQKU\""
+    "etag": "W/\"edfa-lbMntXjoUbcALqTPjFevJPKW0M8\""
   }
 }

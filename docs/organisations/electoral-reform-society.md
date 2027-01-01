@@ -78,16 +78,16 @@ activity:
     note: Site loads fine (electoral-reform.org.uk, 200), confirmed active
     url: https://www.electoral-reform.org.uk
   rss:
-    date: 2026-12-24
-    note: 'Latest post: How we made the case for democratic reform in the media in
+    date: 2026-12-30
+    note: 'Latest post: A watershed year for Welsh democracy: Our work in Wales in
       2026'
-    url: https://electoral-reform.org.uk/how-we-made-the-case-for-democratic-reform-in-the-media-in-2026/
-    checked: 2026-12-25
+    url: https://electoral-reform.org.uk/a-watershed-year-for-welsh-democracy-our-work-in-wales-in-2026/
+    checked: 2027-01-01
   scrape:
-    date: 2026-12-24
+    date: 2026-12-30
     note: Latest news page scraped
     url: https://www.electoral-reform.org.uk/latest-news-and-research/blog/
-    checked: 2026-12-25
+    checked: 2027-01-01
 last_checked: '2026-09-21'
 ---
 

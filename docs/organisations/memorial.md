@@ -56,10 +56,10 @@ activity:
     url: https://www.memorial.de
     checked: 2026-09-21
   scrape:
-    date: 2026-12-18
+    date: 2026-12-31
     note: Latest news page scraped
     url: https://www.memorial.de/nachrichten
-    checked: 2026-12-25
+    checked: 2027-01-01
   sitemap:
     checked: 2026-12-18
     date: 2026-06-05

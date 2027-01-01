@@ -53,10 +53,10 @@ activity:
     url: https://represent.us
     checked: 2026-09-20
   rss:
-    date: 2026-12-01
-    note: 'Latest post: Taxpayer Money Shouldn’t Profit the President’s Family'
-    url: https://represent.us/news/taxpayer-money-shouldnt-profit-the-presidents-family/
-    checked: 2026-12-04
+    date: 2026-12-18
+    note: 'Latest post: NPR: Will Congress finally tackle government corruption?'
+    url: https://represent.us/news/npr-will-congress-finally-tackle-government-corruption/
+    checked: 2027-01-01
 last_checked: '2026-09-20'
 ---
 

@@ -1,8 +1,23 @@
 {
   "feed": "https://fundacionsolon.org/feed",
-  "latest": "2026-11-27",
-  "span_days": 38,
+  "latest": "2026-12-17",
+  "span_days": 41,
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "La minería depredadora y la muerte del río Chaqueti",
+      "url": "https://fundacionsolon.org/la-mineria-depredadora-y-la-muerte-del-rio-chaqueti/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Un código que no obliga a los mineros a prevenir y remediar el daño ambiental",
+      "url": "https://fundacionsolon.org/un-codigo-que-no-obliga-a-los-mineros-a-prevenir-y-remediar-el-dano-ambiental/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Contratos mineros: alerta antes de aprobarlos",
+      "url": "https://fundacionsolon.org/contratos-mineros-alerta-antes-de-aprobarlos/"
+    },
     {
       "date": "2026-11-27",
       "title": "Territorios afectados por la minería rechazan el nuevo Código Minero",
@@ -129,7 +144,7 @@
     }
   ],
   "fetch": {
-    "etag": "\"24d4c4444a6a9412fa3344b25abd692e\"",
-    "last_modified": "Mon, 30 Nov 2026 15:52:24 GMT"
+    "etag": "\"0731f3a012a37bbed83c572abd607d48\"",
+    "last_modified": "Fri, 18 Dec 2026 21:07:29 GMT"
   }
 }

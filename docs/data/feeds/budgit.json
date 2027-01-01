@@ -1,8 +1,16 @@
 {
   "feed": "https://budgit.org/feed",
-  "latest": "2026-12-14",
-  "span_days": 21,
+  "latest": "2026-12-28",
+  "span_days": 35,
   "items": [
+    {
+      "date": "2026-12-28",
+      "title": "Fiscal Realities Beneath the Numbers: A Closer Look at Nigeria’s Q2 2026 Budget Implementation Report",
+      "url": "https://budgit.org/fiscal-realities-beneath-the-numbers-a-closer-look-at-nigerias-q2-2026-budget-implementation-report/",
+      "signals": [
+        "publication"
+      ]
+    },
     {
       "date": "2026-12-14",
       "title": "Taxed Monthly, Suffocated Daily",
@@ -115,7 +123,7 @@
     }
   ],
   "fetch": {
-    "etag": "\"fa244063d026d5bfc8d1f95765d6d2fa-gzip\"",
-    "last_modified": "Thu, 17 Dec 2026 08:50:46 GMT"
+    "etag": "\"b16bde688fc82adca89c35a30c85fd3e-gzip\"",
+    "last_modified": "Mon, 28 Dec 2026 17:24:00 GMT"
   }
 }

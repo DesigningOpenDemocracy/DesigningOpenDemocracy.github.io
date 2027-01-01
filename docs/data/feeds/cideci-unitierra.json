@@ -6,5 +6,11 @@
   "fetch": {
     "etag": "\"56fa553a700181afc647ef122a153156\"",
     "last_modified": "Mon, 05 Aug 2019 23:06:33 GMT"
+  },
+  "failing": {
+    "error": "NETWORK_ERROR",
+    "since": "2027-01-01",
+    "count": 1,
+    "last": "2027-01-01"
   }
 }

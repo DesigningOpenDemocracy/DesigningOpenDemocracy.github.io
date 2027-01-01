@@ -70,11 +70,11 @@ activity:
     url: https://budgit.org
     checked: 2026-09-20
   rss:
-    date: 2026-12-14
-    note: 'Latest post: Numbers vs. Needs: Unpacking Equity and Inclusion in Nigeria’s
-      2026 Budget'
-    url: https://budgit.org/numbers-vs-needs-unpacking-equity-and-inclusion-in-nigerias-2026-budget/
-    checked: 2026-12-25
+    date: 2026-12-28
+    note: 'Latest post: Fiscal Realities Beneath the Numbers: A Closer Look at Nigeria’s
+      Q2 2026 Budget '
+    url: https://budgit.org/fiscal-realities-beneath-the-numbers-a-closer-look-at-nigerias-q2-2026-budget-implementation-report/
+    checked: 2027-01-01
 last_checked: '2026-09-20'
 ---
 
