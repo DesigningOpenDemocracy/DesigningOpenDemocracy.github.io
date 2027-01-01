@@ -80,10 +80,10 @@ elections:
     level: state
     title: New South Wales state election
     date_status: fixed
-    url: https://en.wikipedia.org/wiki/2027_New_South_Wales_state_election
+    url: https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election
     date_note: "The fourth-Saturday-in-March default would fall on Holy Saturday in 2027, so the government announced the fortnight earlier date instead."
-    quote: "A state general election is scheduled to be held on 13 March 2027 to elect members of the 59th Parliament of New South Wales."
-    url_checked: 2026-09-02
+    quote: "The 2027 NSW State Election will be held on Saturday, 13 March 2027."
+    url_checked: 2027-01-01
 
   - date: 2028-05-20
     country: AU

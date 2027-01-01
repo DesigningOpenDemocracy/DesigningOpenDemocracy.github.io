@@ -78,7 +78,7 @@ Democracy Without Borders (DWB) is an international nongovernmental organization
 
 The organisation grew out of the Committee for a Democratic UN, founded in 2003, and is led by co-founder Andreas Bummel. Its core proposal is a United Nations Parliamentary Assembly — initially a consultative body whose powers could grow as public support rises — on which DWB coordinates a campaign backed by over 1,600 current and former members of parliament from around 150 countries.[^unpa]
 
-[^unpa]: "Democracy Without Borders coordinates the campaign for a UNPA supported by numerous civil society organizations, as well as individuals from 150 countries, among them over 1,600 current and former members of parliament" [Campaign for a UN Parliamentary Assembly](https://www.democracywithoutborders.org/unpa-campaign/), Democracy Without Borders.
+[^unpa]: "Democracy Without Borders coordinates the campaign for a UNPA that has been endorsed by numerous civil society organizations, as well as individuals from 150 countries, among them over 1,600 current and former members of parliament" [Campaign for a UN Parliamentary Assembly](https://www.democracywithoutborders.org/unpa-campaign/), Democracy Without Borders.
 
 Its second flagship proposal, a UN World Citizens' Initiative, would let citizens place proposals directly on the UN General Assembly's agenda once endorsed by enough global citizens — modelled on transnational citizens' initiative instruments. In 2021 both campaigns were folded into the "We The Peoples" campaign for inclusive global governance, co-convened with Democracy International and CIVICUS, which adds a third demand: a UN Civil Society Envoy.
 

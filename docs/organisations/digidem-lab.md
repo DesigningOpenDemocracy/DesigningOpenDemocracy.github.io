@@ -25,17 +25,16 @@ location:
   precision: city
 rss_feed: https://digidemlab.org/feed
 events:
-- date: '2017-01-01'
+- date: '2016-01-01'
   title: Founded in Gothenburg to design and implement digital participatory democracy
     processes
-  url: https://digidemlab.org/en/about/
-  quote: Digidem Lab is an independent democracy lab that supports neighbourhoods,
-    municipalities and public institutions in conducting effective and inclusive citizen
-    dialogues.
-  note: The About page confirms the organisation's activity and (via its contact address)
-    Gothenburg location, but doesn't state the 2017 founding year directly.
+  url: https://cecop.coop/stories/digidem-lab-sweden
+  quote: Originally established in 2016 as a non-profit, and officially founded as
+    a cooperative in 2019
+  note: From CECOP's 2021 profile of the cooperative, based on an interview with its
+    co-founder Petter Joelson. Only the year is published, so the day is a placeholder.
   proof_level: high
-  url_checked: '2026-08-12'
+  url_checked: '2027-01-01'
   notable: true
   notable_reason: Founding of the organisation
   kind: news

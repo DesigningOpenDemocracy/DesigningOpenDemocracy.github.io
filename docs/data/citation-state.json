@@ -856,6 +856,26 @@
     ],
     "last_modified": "Fri, 27 Nov 2026 23:03:13 GMT"
   },
+  "https://cecop.coop/stories/digidem-lab-sweden": {
+    "checked": "2027-01-01",
+    "document_sha256": "4b77efea42fc15114d1049b5ea8f177145fe87659ffe0dc8ab723ff5f05ff8fe",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2027-01-01",
+        "context": {
+          "prefix": "ased in Gothenburg, Sweden. We had the chance to sit down with Petter Joelson, Co-founder and current Director, who shared with us their story.",
+          "sha256": "4909844f69fa660bbe0138b32e4ce554b602bc572032c99906320ff15cd7bedb",
+          "suffix": ", Digidem Lab focuses on offering services that design inclusive processes for citizen participation. The idea comes from wanting to find online",
+          "text": "Originally established in 2016 as a non-profit, and officially founded as a cooperative in 2019, Digidem Lab focuses on offering services that design inclusive processes for citizen participation."
+        },
+        "id": "c98ebc663a173db2fad3f308f5cd0f2486c17e828d04e5014c52afbd1dd394c5",
+        "quote": "Originally established in 2016 as a non-profit, and officially founded as a cooperative in 2019",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
   "https://chinademocrats.org/en": {
     "archive_checked": "2026-11-06",
     "archive_sha256": "067fb62ae8191082c7038c3e4ff637ed0892be5b3a8c5433252318b929cf3a50",
@@ -2077,6 +2097,26 @@
         },
         "id": "94e44b79c1177089838a9a9aca33579c8c93455d486fd2c61f9902c0766dfa3a",
         "quote": "Join the official launch of DemocracyNext on 15 September 2022, the International Day of Democracy.",
+        "verified": true
+      }
+    ],
+    "last_modified": null
+  },
+  "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election": {
+    "checked": "2027-01-01",
+    "document_sha256": "827f0c68d09dfead25b810a7926c492aff188abee3c5d250603f6abd9439a22f",
+    "etag": null,
+    "evidence": [
+      {
+        "checked": "2027-01-01",
+        "context": {
+          "prefix": "oral expenditure disclosures due for period ending 30 June 2027 Work at this election add",
+          "sha256": "c209983385882decd42e3f639f9961f552a4e6c13025f76432fb5f07ac06419d",
+          "suffix": "We are looking for people to work at this election, including people who have never worked at an election before. Expressions of interest are now ope",
+          "text": "The 2027 NSW State Election will be held on Saturday, 13 March 2027. We are looking for people to work at this election, including people who have never worked at an election before. Expressions of interest are now open."
+        },
+        "id": "e9af0d3ae0b323fde296054c896ab725b21427171942f19401f0a8440822d1c7",
+        "quote": "The 2027 NSW State Election will be held on Saturday, 13 March 2027.",
         "verified": true
       }
     ],
@@ -10268,6 +10308,18 @@
         "id": "f3acc276560f31593bce73c168b1eb91e110b59bb2d9f29ab84f33e98db09549",
         "quote": "Democracy Without Borders coordinates the campaign for a UNPA supported by numerous civil society organizations, as well as individuals from 150 countries, among them over 1,600 current and former members of parliament",
         "verified": false
+      },
+      {
+        "checked": "2027-01-01",
+        "context": {
+          "prefix": "its democratic character increases. Eventually it would become a real world parliament. Join the global campaign",
+          "sha256": "4db0b1768a5151242cc8419f9159e36b2d9b0058657b3ae8e3823022add7368f",
+          "suffix": "and numerous distinguished personalities from all walks of life. Join them here. Civil society statement",
+          "text": "Democracy Without Borders coordinates the campaign for a UNPA that has been endorsed by numerous civil society organizations, as well as individuals from 150 countries, among them over 1,600 current and former members of parliament and numerous distinguished personalities from all walks of life. Join them here."
+        },
+        "id": "4048ad0f7bf81180a9779eea6523655f6ea6ac2cc993c256908396d57df2ceef",
+        "quote": "Democracy Without Borders coordinates the campaign for a UNPA that has been endorsed by numerous civil society organizations, as well as individuals from 150 countries, among them over 1,600 current and former members of parliament",
+        "verified": true
       }
     ],
     "last_modified": null

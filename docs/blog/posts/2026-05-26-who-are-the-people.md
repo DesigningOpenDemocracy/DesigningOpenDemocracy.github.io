@@ -110,7 +110,7 @@ That is, in some ways, what DOD's landscape is about: the ongoing argument, acro
 
 [^metics]: "They had no role in the political community but might be completely integrated into the social and economic life of the city." "Metics typically shared the burdens of citizenship without any of its privileges. Like citizens, they had to perform military service and, if wealthy enough, were subject to the special tax contributions (eisphora)..." "[M]etics did not become citizens unless the city chose to bestow citizenship on them as a gift. This was rarely done." [Metic](https://en.wikipedia.org/wiki/Metic), Wikipedia.
 
-[^athens-women]: "Participation was open to adult, free male citizens (i.e., not minors, metics, women or slaves)." [Athenian democracy](https://en.wikipedia.org/wiki/Athenian_democracy), Wikipedia.
+[^athens-women]: "Participation was open to free, adult male citizens (i.e., not minors, metics, women or slaves)." [Athenian democracy](https://en.wikipedia.org/wiki/Athenian_democracy), Wikipedia.
 
 [^aristotle-politics]: Aristotle asserts that a citizen is anyone entitled to participate in office, deliberative or judicial. "This excludes honorary citizens, resident aliens, slaves, women, foreigners even if they have some access to the legal system through commercial treaties, boys too young for military service, or people who have been exiled or stripped of their citizenship." [Politics (Aristotle)](https://en.wikipedia.org/wiki/Politics_(Aristotle)), Wikipedia.
 
